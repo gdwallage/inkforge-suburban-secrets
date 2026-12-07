@@ -4,6 +4,7 @@ name: Vance, Julian
 first_name: Julian
 surname: Vance
 title: Dr.
+nickname: ''
 age: '52'
 role: Senior Partner, Oakridge Health Centre
 public_face: 'Physical Presence: 52, 6''1", broad rigid shoulders, iron-grey temples
@@ -57,7 +58,11 @@ arc: 'Book 1: Extorted by Roger Sterling over Sanctuary photographs and framed/a
   foundation.'
 ---
 
-# Dr. Julian Vance
+# Vance, Julian (Dr.)
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 1. Origins, Childhood, and the Family Dynasty
 

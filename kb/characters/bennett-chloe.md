@@ -66,7 +66,8 @@ arc: 'Book 1 (The Clean Slate): Exhausted and evasive at the surgery; Gemma resc
 # Bennett, Chloe (Nurse — "VelvetNurse_UK")
 
 ## Autobiography / Source Material
-<!-- Paste or edit raw character bio directly in GitHub here, then tap "✨ Elaborate Tabs" in InkForge Studio to refresh Public Face, Secret Life, Voice & Arc automatically -->
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 ### 1. Origins, Childhood, and the Pressure of Expectations
 

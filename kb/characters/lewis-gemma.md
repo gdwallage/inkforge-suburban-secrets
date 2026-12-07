@@ -3,6 +3,8 @@ id: lewis-gemma
 name: Lewis, Gemma
 first_name: Gemma
 surname: Lewis
+title: ''
+nickname: ''
 age: '35'
 role: Protagonist — Practice Manager, Oakridge Health Centre
 public_face: 'Physical Presence & Role: 35, Practice Manager (elevated to Executive
@@ -64,7 +66,11 @@ arc: 'Book 1 (Recognising Victimhood): Breaks domestic freeze, solves Roger Ster
   single mother and sovereign kink queen.'
 ---
 
-# Gemma Lewis
+# Lewis, Gemma
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 Engaged for three years to Mark Davies. Their romantic life has shrunk to 10-minute Sunday logistics. Because she manages Oakridge Health Centre's EMIS records, prescriptions, and rotas, people talk around her without noticing how much she retains.
 

@@ -3,6 +3,7 @@ id: pendelton-arthur
 name: Pendelton, Arthur
 first_name: Arthur
 surname: Pendelton
+title: ''
 nickname: Artie
 age: '58'
 role: The Nocturnal Sentry — Retired Precision Tooling Engineer; Number 7 The Wickets
@@ -65,7 +66,11 @@ arc: 'Book 1: Quietly hands Gemma his nocturnal surveillance log of Sterling''s 
   he is made of both silk and Coventry steel.'
 ---
 
-# Arthur "Artie" Pendelton
+# Pendelton, Arthur ("Artie")
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 1. Origins, Childhood, and the Precision of Metal
 

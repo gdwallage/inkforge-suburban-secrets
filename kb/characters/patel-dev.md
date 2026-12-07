@@ -3,6 +3,8 @@ id: patel-dev
 name: Patel, Dev
 first_name: Dev
 surname: Patel
+title: ''
+nickname: ''
 age: 40s
 role: Co-Proprietor, Oakridge High Street Post Office & General Stores; Co-Coordinator,
   The Gilded Circle
@@ -19,7 +21,11 @@ arc: Suburban shopkeeper -> turns to Gemma in Book 3 when Arthur Kingsley is mur
   for Gemma.
 ---
 
-# Dev Patel
+# Patel, Dev
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 Co-proprietor of the Oakridge High Street Post Office & General Stores alongside his wife Sunita. Behind their pillar-of-the-community facade, Dev manages the venue logistics, vetting, and financial discretion of *The Gilded Circle* at Highfields Hall (Staffordshire).
 

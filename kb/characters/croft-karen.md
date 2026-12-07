@@ -4,6 +4,7 @@ name: Croft, Karen
 first_name: Karen
 surname: Croft
 title: Detective Inspector (DI)
+nickname: ''
 age: ''
 role: Senior Investigating Officer
 public_face: 'Physical Presence: 48, hardened, broad-shouldered Black Country native
@@ -53,6 +54,12 @@ arc: 'Book 1: Enters Oakridge with a Section 19 PACE warrant; dismantled and imp
   Book 5: Leads the armed breach at Typhoo Wharf, arrests Hollis and 32 syndicate
   figures, and celebrates in a sovereign, equal partnership with Gemma.'
 ---
+
+# Croft, Karen (Detective Inspector (DI))
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 Chronic overwork, burdened by systemic issues
 

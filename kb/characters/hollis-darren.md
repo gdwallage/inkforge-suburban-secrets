@@ -3,6 +3,8 @@ id: hollis-darren
 name: Hollis, Darren
 first_name: Darren
 surname: Hollis
+title: ''
+nickname: ''
 age: '46'
 role: Antagonist — Leader of the Hollis Syndicate
 public_face: 'Flashy Birmingham nightlife promoter and venue owner.
@@ -24,7 +26,11 @@ arc: 'Untouchable underworld boss -> outmanoeuvred by Gemma using Mark''s own le
   From businessman to criminal kingpin'
 ---
 
-# Darren Hollis
+# Hollis, Darren
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 Relies on Mark's spreadsheets to stay invisible to HMRC and the NCA. Underestimates Gemma completely until she weaponises his own financial betrayal against his rivals.
 

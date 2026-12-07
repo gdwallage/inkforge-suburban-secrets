@@ -3,6 +3,8 @@ id: campbell-maria
 name: Campbell, Maria
 first_name: Maria
 surname: Campbell
+title: ''
+nickname: ''
 age: '44'
 role: Catalyst, Confidante & Intelligence Chief — Owner-Operator, Sparkle & Shine
   Cleaning Services; Co-Founder, Campbell & Lewis Solutions
@@ -76,7 +78,11 @@ arc: 'Book 1 (The Clean Slate): Fishes the Sanctuary extortion note from Dr. Van
   Lewis Solutions (Bird Street, Lichfield) with Gemma.'
 ---
 
-# Maria Campbell
+# Campbell, Maria
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 Maria Campbell: An Autobiography of the Unseen
 

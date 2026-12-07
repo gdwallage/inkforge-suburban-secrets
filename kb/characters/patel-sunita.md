@@ -3,6 +3,8 @@ id: patel-sunita
 name: Patel, Sunita
 first_name: Sunita
 surname: Patel
+title: ''
+nickname: ''
 age: 40s
 role: Co-Proprietor, Oakridge High Street Post Office & General Stores; Co-Coordinator,
   The Gilded Circle; Gemma's Sensual Mentor
@@ -27,7 +29,11 @@ arc: 'Book 1: Quietly tips Gemma behind the Post Office about Barclays Escrow Ac
   to Spain.'
 ---
 
-# Sunita Patel
+# Patel, Sunita
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 Co-proprietor of Oakridge High Street Post Office & General Stores and the magnetic co-hostess of *The Gilded Circle* at Highfields Hall. Sunita possesses razor-sharp intuition about both local finances and adult desire.
 

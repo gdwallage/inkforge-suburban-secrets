@@ -3,6 +3,8 @@ id: davies-mark
 name: Davies, Mark
 first_name: Mark
 surname: Davies
+title: ''
+nickname: ''
 age: '37'
 role: Independent Financial Advisor (Davies Wealth Management, Coleshill); Gemma's
   Fiancé (evicted Book 4)
@@ -59,7 +61,11 @@ arc: 'Book 1: Exposed to Gemma via his burner phone, Tanya Davies''s vape-shop f
   plea deal securing financial immunity for Gemma and the children.'
 ---
 
-# Mark Davies
+# Davies, Mark
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
 1. Origins, Childhood, and the Thirst for Pedigree
 

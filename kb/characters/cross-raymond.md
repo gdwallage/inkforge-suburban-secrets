@@ -15,4 +15,10 @@ arc: Taught Maria about police investigation techniques and the complexities of 
   politics, contributing to her understanding of the underworld.
 ---
 
+# Cross, Raymond (Detective Inspector (DI) — "Ray")
+
+## Autobiography / Source Material
+<!-- Paste or edit full character biography/autobiography directly in GitHub below.
+     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
+
 Met Maria through a cleaning contract at a police division headquarters and developed a mature, respectful relationship that ended when he retired and moved to Barbados.
