@@ -1,10 +1,16 @@
 ---
+id: gemma-lewis-arthur-artie-pendelton
+from_type: character
+from_id: lewis-gemma
+relation: personal_bond
+to_type: character
+to_id: pendelton-arthur
+status: active
 character_a: Gemma Lewis
 character_b: Arthur 'Artie' Pendelton
 public_bond: Neighbors
 secret_dynamic: Artie provides technical support and surveillance
 power_balance: Artie's unique position gives him significant leverage
-id: gemma-lewis-arthur-artie-pendelton
 ---
 
 Artie's cross-dressing and nocturnal activities reveal hidden dynamics

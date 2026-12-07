@@ -1,4 +1,11 @@
 ---
+id: maria-campbell-raymond-cross
+from_type: character
+from_id: campbell-maria
+relation: personal_bond
+to_type: character
+to_id: cross-raymond
+status: active
 character_a: Maria Campbell
 character_b: Raymond Cross
 public_bond: Maria and Raymond had a discreet romantic relationship while Maria was
@@ -9,7 +16,6 @@ secret_dynamic: Raymond provided Maria with an investigator's eye and taught her
 power_balance: Raymond held a position of authority as a senior detective, but Maria's
   power comes from her knowledge and discretion, which she has maintained even after
   their relationship ended.
-id: maria-campbell-raymond-cross
 ---
 
 Their relationship was sophisticated and sensual, and they remain fond friends, with Raymond now retired and living in Barbados.

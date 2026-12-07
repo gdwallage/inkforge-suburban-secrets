@@ -1,4 +1,11 @@
 ---
+id: mark-davies-darren-hollis
+from_type: character
+from_id: davies-mark
+relation: personal_bond
+to_type: character
+to_id: hollis-darren
+status: active
 character_a: Mark Davies
 character_b: Darren Hollis
 public_bond: Professional relationship
@@ -12,7 +19,6 @@ power_balance: 'Darren holds power over Mark
 
   Darren has the power to threaten and coerce, while Mark holds the financial leverage
   to manage the money flow'
-id: mark-davies-darren-hollis
 ---
 
 Mark's role as money launderer for the Hollis Syndicate

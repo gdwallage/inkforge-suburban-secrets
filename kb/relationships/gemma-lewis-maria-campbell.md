@@ -1,4 +1,11 @@
 ---
+id: gemma-lewis-maria-campbell
+from_type: character
+from_id: lewis-gemma
+relation: personal_bond
+to_type: character
+to_id: campbell-maria
+status: active
 character_a: Gemma Lewis
 character_b: Maria Campbell
 public_bond: 'Cleaning service client and employee
@@ -18,7 +25,6 @@ power_balance: 'Equal as they both have unique access to information and resourc
   Maria holds significant power through her knowledge of the community and her ability
   to gather information discreetly. Gemma is initially in a weaker position but gains
   strength and confidence with Maria''s support.'
-id: gemma-lewis-maria-campbell
 ---
 
 Established through Maria's cleaning service and Gemma's curiosity
