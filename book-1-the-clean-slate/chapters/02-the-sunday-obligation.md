@@ -12,23 +12,23 @@ active_secrets:
 
 # Chapter 2: The Sunday Obligation
 
-Sunday morning arrived at Number 4 The Wickets not with the hopeful chirp of a dawn chorus, but with the muted, industrial sigh of the central heating manifold firing up in the utility cupboard. It was a sound of reliable, predictable infrastructure, a low, rhythmic click that announced the start of another perfectly calibrated day.
+Sunday morning arrived at Number 4 The Wickets not with the hopeful chirp of a dawn chorus, but with the low, grinding sigh of the boiler kicking in in the utility cupboard. It was the sound of reliable, predictable infrastructure, a steady, rhythmic click announcing the start of another perfectly ordinary day.
 
-Through the gaps in the slate-blue blackout curtains, the November light was the colour of skimmed milk—a diffuse, melancholic sheen that promised warmth but delivered only a sterile illumination. Beside Gemma, the super-king mattress barely dipped. Mark slept on his back, perfectly aligned with the edge of the frame, breathing through his nose with a thin, dry whistle. Even in repose, Mark occupied space with cautious, studied economy. He did not sprawl, he did not kick off the duvet, and he never reached across the expansive sweep of the Egyptian cotton to touch her waist. Their intimacy, when it occurred, was a scheduled, lights-out affair, a transaction of muscle memory and mutual, exhausted compliance.
+Through the gaps in the slate-blue blackout curtains, the November light was the colour of skimmed milk—a diffuse, melancholic sheen that promised warmth but delivered only a sterile wash. Beside Gemma, the super-king mattress barely dipped. Mark slept on his back, perfectly aligned with the edge of the frame, breathing through his nose with a thin, dry whistle. Even in repose, Mark took up space with a careful, studied economy. He didn't sprawl, he didn't kick off the duvet, and he never reached across the expanse of the Egyptian cotton to touch her waist. Their intimacy, when it happened, was a scheduled, lights-out affair, a routine of muscle memory and mutual, exhausted compliance.
 
-Gemma lay motionless on her left side, watching the digital numbers on the bedside radio flip from 06:59 to 07:00. Her body felt heavy, cold, and fundamentally numb—the familiar morning paralysis of her domestic freeze. For eight years, Sunday had followed an unvarying architectural sequence: tea in bed, children’s cartoons downstairs, the Sunday papers spread across the kitchen island, roast chicken in the fan-assisted oven by eleven, and the meticulous pressing of the week’s school uniforms before five.
+Gemma lay motionless on her left side, watching the digital numbers on the bedside radio flip from 06:59 to 07:00. Her body felt heavy, cold, and fundamentally numb—the familiar morning paralysis of her domestic freeze. For eight years, Sunday had followed an unvarying sequence: tea in bed, children’s cartoons downstairs, the Sunday papers spread across the kitchen island, roast chicken in the fan-assisted oven by eleven, and the meticulous pressing of the week’s school uniforms before five.
 
-It was an orderly life. It was a respectable life. It was the life her mother, Margaret, had spent thirty years praying Gemma would achieve—a life devoid of the jagged, unpredictable chaos that seemed to cling to the lower reaches of Digbeth, the sort of chaos she, Gemma, was trained to filter out through hyperfocus and clinical detachment. And every Sunday morning, Gemma woke up feeling as though someone had poured cold, wet concrete behind her ribs.
+It was an orderly life. It was a respectable life. It was the life her mother, Margaret, had spent thirty years praying Gemma would achieve—a life devoid of the jagged, unpredictable chaos that seemed to cling to the lower reaches of Digbeth, the sort of mess she, Gemma, was trained to filter out through hyperfocus and clinical detachment. And every Sunday morning, Gemma woke up feeling as though she had swallowed a handful of cold, wet concrete.
 
-The memory of the last such mandated physical connection was precise. It had been Friday night, a lights-out mission where the sheets were cool and the act itself was efficient, lacking the messy, unpredictable texture of real desire. It was a performance of commitment, quiet and contained, like a well-executed surgical procedure. She remembered the precise pressure, the necessary rhythm, the clinical lack of emotional inflection that defined their routine. She remembered the sensation of the heavy duvet settling back into place, the perfect, quiet closure of the event.
+The memory of the last mandated physical connection was precise. It had been Friday night, a lights-out mission where the sheets were cool and the act itself was efficient, lacking the messy, unpredictable texture of real desire. It was a performance of commitment, quiet and contained, like a well-executed routine. She remembered the precise pressure, the necessary rhythm, the clinical lack of emotional inflection that defined their routine. She remembered the sensation of the heavy duvet settling back into place, the perfect, quiet closure of the event.
 
 Then, the disruption.
 
-From deep inside his tailored overcoat, hanging meticulously in the downstairs cloakroom, a faint, rhythmic vibration had pulsed against the wall. A cheap, plastic burner mobile, wedged beneath the lining of his briefcase. A glitch in the pristine architecture of her life.
+From deep inside his tailored overcoat, hanging meticulously in the downstairs cloakroom, a faint, rhythmic vibration had pulsed against the wall. A cheap, plastic burner mobile, wedged beneath the lining of his briefcase. A glitch in the pristine order of her life.
 
-Gemma shivered, a full-body ripple of anxiety that was completely out of proportion to the cold air. Her mind, trained for diagnostic pattern recognition, immediately fixated on the anomaly. A pattern existed: predictable sleep, predictable routine, predictable physical engagement. This vibration was statistical noise. It had no place.
+Gemma shivered, a full-body ripple of anxiety that was completely out of proportion to the cold air. Her mind, trained for diagnostic pattern recognition, immediately fixated on the anomaly. A pattern existed: predictable sleep, predictable routine, predictable physical engagement. This vibration was noise. It didn't belong.
 
-She gently shifted her weight, carefully easing herself up onto one elbow, making sure not to disturb Mark’s pristine corner. The chill of the bedroom air bit at her shoulders, sharp and unforgiving. She slipped out from under the duvet, landing soundlessly on the thick carpet, taking care not to mar the clean, ordered surface.
+She gently shifted her weight, carefully easing herself up onto one elbow, making sure not to disturb Mark’s neat corner. The chill of the bedroom air bit at her shoulders, sharp and unforgiving. She slipped out from under the duvet, landing soundlessly on the thick carpet, taking care not to mar the clean, ordered surface.
 
 Down the hallway, the soft pad of small bare feet sounded against the carpet. The bedroom door creaked open, admitting a slice of pale hall light.
 
@@ -62,7 +62,7 @@ Across the dark, wet tarmac of The Wickets, the bay window of Number 7 was veile
 
 How many years has Artie sat at that window, Gemma wondered, watching us pretend to be normal?
 
-The pressure inside the house—the low, steady hum of their meticulously curated domesticity—was immense. It felt like a perfectly polished mahogany veneer over something rotten. The memory of the plastic burner phone, wedged deep within Mark’s expensive overcoat lining, still vibrated faintly in her mind, a phantom signal against the backdrop of last night’s routine: the fast, clinical, lights-out embrace, a brief, numb transaction that had felt more like a compliance check than intimacy. It was a fugue state, a somatic dissociation she used to navigate the overwhelming noise of expectation, the kind of quiet mental shutdown that allowed her to operate under the perpetual hum of anxiety.
+The pressure inside the house—the low, steady hum of their meticulously curated domesticity—was immense. It felt like a perfectly polished veneer over something rotten. The memory of the plastic burner phone, wedged deep within Mark’s expensive overcoat lining, still vibrated faintly in her mind, a phantom signal against the backdrop of last night’s routine: the fast, clinical, lights-out embrace, a brief, numb transaction that felt more like a compliance check than intimacy. It was a fugue state, a mental shutdown she used to navigate the overwhelming noise of expectation, the kind of quiet that let her function under the perpetual hum of anxiety.
 
 The click of the kitchen door latch broke the silence.
 
@@ -80,33 +80,33 @@ He didn't touch her. He didn't kiss her cheek. He stood eighteen inches away, se
 
 "Kids eaten?" Mark asked, his gaze still glued to a fluctuating column of red and green stock indices.
 
-"Toast is on," Gemma said, moving to the toaster with the practiced efficiency of a machine. "Leo is managing rail traffic. Daisy wants the park later if the rain holds off."
+"Toast is on," Gemma said, moving to the toaster with a practiced, almost mechanical efficiency. "Leo’s managing rail traffic. Daisy wants the park later if the rain holds off."
 
-Mark took a sip of his espresso, the warmth visibly relaxing the tension around his jaw, but only infinitesimally. "Can't do the park today, Gem. I’ve got three hours of portfolio reconciliations to run in the study before lunch. Client meetings in Digbeth first thing tomorrow."
+Mark took a sip of his espresso, the warmth doing nothing to ease the tension around his jaw. "Can't do the park today, Gem. I’ve got three hours of portfolio reconciliations to run in the study before lunch. Client meetings in Digbeth first thing tomorrow."
 
 Digbeth.
 
-The word struck Gemma’s ear like a dissonant chord, a sudden, sharp frequency that instantly pulled her out of the low-power hum of dissociation. Her mind, which had been processing the texture of the morning light and the precise shade of the lambswool, snapped into hyperfocus, engaging its pattern-recognition circuitry.
+The word hit Gemma like a sudden, jarring noise, pulling her out of the low, humming dissociation. Her mind, which had been focused on the texture of the morning light and the precise shade of the lambswool, snapped into sharp focus.
 
-On Friday, Maria had whispered, her voice a low, vivid current of coded intelligence, about the clubs tucked behind the old silver-plating shops, the ones that operated just outside the purview of the formal economy. And the extortion note in Dr. Vance’s rubbish bin, which Maria had spotted, had detailed cash drops beneath the A38 flyover, near the canals. Digbeth was the industrial gut of Birmingham—the maze of warehouses, the scrap yards, the rail arches, the perfect camouflage for a syndicate’s money. Independent Financial Advisors from the pristine, tree-lined estates of Oakridge Green did not, by any reasonable definition of commercial acumen, have client meetings in Digbeth on a Monday morning.
+On Friday, Maria had whispered, her voice a low current of coded intelligence, about the clubs tucked behind the old silver-plating shops—the ones that operated outside the formal economy. And the extortion note in Dr. Vance’s bin, which Maria had spotted, detailed cash drops beneath the A38 flyover, near the canals. Digbeth was the industrial guts of Birmingham—the maze of warehouses, the scrap yards, the rail arches, the perfect camouflage for a syndicate’s money. Independent Financial Advisors from the pristine, tree-lined estates of Oakridge Green did not, by any reasonable definition of commercial acumen, have client meetings in Digbeth on a Monday morning.
 
-"What kind of client in Digbeth needs tax planning at eight in the morning?" Gemma asked, keeping her voice perfectly modulated, casual, as she buttered Daisy’s toast into circular, neat rounds.
+"What kind of client in Digbeth needs tax planning at eight in the morning?" Gemma asked, keeping her voice perfectly modulated, casual, as she buttered Daisy’s toast into neat circles.
 
-Mark’s thumb froze on the glass screen. He didn't flinch, but the muscle along his jaw pulsed—a barely perceptible tremor, like a high-tension wire about to snap. When he looked up, his face was smooth, bland, and utterly devoid of error. The perfected mask of the corporate professional slid into place.
+Mark’s thumb froze on the glass screen. He didn't flinch, but the muscle along his jaw pulsed—a barely perceptible tremor, like a high-tension wire. When he looked up, his face was smooth, bland, and utterly error-free. The perfected mask of the corporate professional settled into place.
 
 "Commercial leisure, darling. Late-night hospitality operators. Nightclubs, licensed venues, security logistics. They don't adhere to nine-to-five hours. You know that." He set his empty espresso cup in the sink with a sharp, definitive tap. "I told you to let me worry about the corporate book. It’s what pays for the conservatory blinds and Leo’s tuition."
 
-The patronizing bite was subtle, perfectly wrapped in the smooth flannel of marital chivalry. It was the professional dismissal of her concerns, the calculated refusal to acknowledge her capacity for rigorous logic. A month ago, Gemma would have swallowed it, nodded, retreating into the safe, muffled silence of her domestic routine. Today, the words tasted like stale tin, sharp and metallic on her tongue. The illusion of safety was thinning, becoming porous, like the net curtains in the neighbouring houses.
+The patronizing bite was subtle, wrapped in the smooth flannel of marital chivalry. It was the professional dismissal of her concerns, the calculated refusal to acknowledge her capacity for rigorous logic. A month ago, Gemma would have swallowed it, nodded, retreating into the safe, muffled silence of her domestic routine. Today, the words tasted like stale tin, sharp and metallic. The illusion of safety was thinning, becoming porous, like the net curtains in the neighbouring houses.
 
 Mark glanced at the kids in the family room, then stepped closer to Gemma, his posture shifting from the sterile efficiency of the financier to the intimate, controlling proximity of the husband. He lowered his voice, making the sound private, conspiratorial, and dangerous.
 
-"Leo’s occupied with his trains," Mark murmured, his hand resting flat against the small of her back. His palm was dry, polite, and entirely devoid of heat—a touch that felt less like affection and more like a possessive physical boundary enforcement. "Come upstairs for twenty minutes before I get into the study."
+"Leo’s occupied with his trains," Mark murmured, his hand resting flat against the small of her back. His palm was dry, polite, and entirely devoid of heat—a touch that felt less like affection and more like a possessive boundary enforcement. "Come upstairs for twenty minutes before I get into the study."
 
 Mark glanced at the kids in the family room, then stepped closer to Gemma, his posture shifting from the sterile efficiency of the financier to the intimate, controlling proximity of the husband. He lowered his voice, making the sound private, conspiratorial, and dangerous.
 
-"Leo’s occupied with his trains," Mark murmured, his hand resting flat against the small of her back. His palm was dry, polite, and entirely devoid of heat—a touch that felt less like affection and more like a possessive physical boundary enforcement. "Come upstairs for twenty minutes before I get into the study."
+"Leo’s occupied with his trains," Mark murmured, his hand resting flat against the small of her back. His palm was dry, polite, and entirely devoid of heat—a touch that felt less like affection and more like a possessive boundary enforcement. "Come upstairs for twenty minutes before I get into the study."
 
-Gemma’s stomach dropped, a small, sickening lurch that had become a familiar, low-grade arrhythmia over the last four weeks. The Sunday obligation. It was a ritual, a box in his mental spreadsheet marked ‘Marital Maintenance’ that was perpetually overdue for a satisfactory checkmark. If she declined, if she voiced the exhaustion that was settling deep into her bones, there would be three days of sullen sighs, clipped answers over the dinner table about the state of the house, and passive-aggressive comments about how hard he worked to provide for this perfect, stable family while she chose to withdraw.
+Gemma’s stomach dropped, a small, sickening lurch that had become a familiar, low-grade arrhythmia over the last four weeks. The Sunday obligation. It was a ritual, a box in his mental spreadsheet marked ‘Marital Maintenance’ that was perpetually overdue for a satisfactory checkmark. If she declined, if she voiced the exhaustion settling deep into her bones, there would be three days of sullen sighs, clipped answers over the dinner table about the state of the house, and passive-aggressive comments about how hard he worked to provide for this perfect, stable family while she chose to withdraw.
 
 "Mark, the roast—" she started, the mundane reality of the Sunday meal—the predictable, comforting rhythm of a life built on routine—offering a momentary lifeline.
 
@@ -142,25 +142,23 @@ Mark paused, propped on one elbow above her. His eyes were shadowed in the dim r
 
 He didn't wait for her consent. He shifted his weight, pressing her onto her back, his body heavy and unyielding as he pushed her knees apart with the hard, familiar pressure of his thigh.
 
-Gemma closed her eyes, engaging the coping mechanism that her brain had perfected. The internal noise—the constant, low-level white noise of her own anxiety—was too loud, too chaotic, and she needed the absolute, immovable rigidity of a singular point of focus.
+Gemma closed her eyes, engaging the coping mechanism her brain had perfected. The internal noise—the constant, low-level white noise of her own anxiety—was too loud, too chaotic, and she needed the absolute, immovable rigidity of a singular point of focus.
 
 The ceiling above her was painted Farrow & Ball Wimborne White, a shade of muted, predictable perfection. In the corner, where the wall met the plaster cornice, there was a hairline fracture in the paint—three inches long, branching into two tiny forks like the delta of a river.
 
-She fixed her gaze on that fracture. It was a microscopic imperfection in the otherwise flawless architecture of her life. She studied the geometry of it: the subtle deviation of the plaster, the way the white paint had flaked away to expose the rougher, slightly yellowish substrate beneath, the precise angle of the branching cracks. It was a pattern. A flawed pattern.
+She fixed her gaze on that fracture. It was a tiny flaw in the otherwise perfect picture of her life. She studied the geometry of it: the subtle deviation of the plaster, the way the white paint had flaked to expose the rougher, yellowish substrate beneath, the precise angle of the branching cracks. It was a pattern. A flawed one.
 
-Mark entered her with a dry, awkward thrust. There was no foreplay; there was no lubrication except the artificial friction of routine, the polished, predictable cadence of habit. He began to move against her—a rapid, uninspired, mechanical rhythm, a metronome ticking off the seconds until his next commercial engagement. One, two, three, four.
+Mark entered her with a dry, awkward thrust. There was no foreplay; no lubrication save the artificial friction of routine, the polished, predictable rhythm of habit. He began to move against her—a rapid, uninspired, mechanical beat, like a metronome ticking off the seconds until his next commercial engagement. One, two, three, four.
 
 Gemma lay entirely motionless beneath him.
 
-Her AuDHD brain, starved of the specific dopamine release that came from novel sensory input and overwhelmed by the suffocating predictability of the moment, detached completely from her flesh. She felt her consciousness float upward, not in panic, but in cold, crystalline clarity, hovering somewhere near the plaster cornice.
+Her AuDHD brain, starved of the specific dopamine release that came from novel sensory input and overwhelmed by the suffocating predictability of the moment, detached completely from her flesh. She felt her consciousness float upwards, not in panic, but in cold, sharp clarity, hovering somewhere near the plaster cornice.
 
-She observed the scene with clinical detachment: an attractive, thirty-five-year-old woman lying on a five-thousand-pound bed in a four-bedroom house in Little Aston, being used as an appliance by a man whose internal world was entirely governed by quarterly projections. She catalogued the evidence: the dry friction, the scent of starch and espresso, the specific, predictable wobble of the fracture in the plaster. It was a performance, beautifully staged, utterly empty, and beneath the immaculate surface, it was beginning to show the first, hairline cracks.
-
-She observed the scene with clinical detachment: an attractive, thirty-five-year-old woman lying on a five-thousand-pound bed in a four-bedroom house in Little Aston, being used as an appliance by a man whose internal world was entirely governed by quarterly projections. She catalogued the evidence: the dry friction, the scent of starch and espresso, the specific, predictable wobble of the fracture in the plaster. It was a performance, beautifully staged, utterly empty, and beneath the immaculate surface, it was beginning to show the first, hairline cracks.
+She observed the scene with clinical detachment: an attractive, thirty-five-year-old woman lying on a five-thousand-pound bed in a four-bedroom house in Little Aston, being used as an appliance by a man whose internal world was entirely governed by quarterly projections. She catalogued the evidence: the dry friction, the scent of starch and espresso, the specific, predictable wobble of the fracture in the plaster. It was a performance, beautifully staged, utterly empty, and beneath the immaculate surface, the first hairline cracks were showing.
 
 *Is this it?* her mind asked, the thought echoing cold and clear in the sudden, heavy silence. *Is this the prize for being good? For being quiet? For being respectable?*
 
-The thought was a systemic query, a diagnostic flag flashing in the background hum of her consciousness. She was running a pattern recognition subroutine on her own life, and the data points—the polite dinners, the career advancement, the quiet agreement to the suburban contract—were all pointing to a massive, unrecoverable deficit.
+The thought was a sudden, sharp query, a flag flashing in the background hum of her consciousness. She was running a pattern recognition subroutine on her own life, and the data points—the polite dinners, the career advancement, the quiet agreement to the suburban contract—were all pointing to a massive, unrecoverable deficit.
 
 Mark’s breathing quickened, shifting from the measured, controlled cadence of a man presenting a Q3 risk assessment to a guttural, shallow rhythm. His hand gripped her shoulder, his fingers digging into the muscle with sudden, clumsy force. He gave three rapid, shuddering thrusts, a mechanical repetition that was all business and no romance. He let out a low, muffled grunt against the hollow of her neck, a sound quickly absorbed by the pillows, and went suddenly limp.
 
@@ -214,9 +212,7 @@ Gemma slipped inside the cloakroom and pulled the heavy door shut until it click
 
 The space was tight, smelling of damp wool, clean soap, and the slight, metallic tang of old leather. Her breath hitched, not in fear, but in the pure, sharp jolt of discovery. She slid her right hand inside the heavy black overcoat. Her fingers reached past the smooth, silk-twill viscose lining into the deep interior breast pocket.
 
-Gemma slipped inside the cloakroom and pulled the heavy door shut until it clicked firmly on the magnetic catch. The sudden isolation felt like a necessary quarantine—a temporary, soundproofed pocket of silence from the echoing domestic theatre she had just performed.
-
-The space was tight, smelling of damp wool, the sharp, industrial scent of the cleaning fluids Maria used on the estate, and the faint, metallic tang of old leather from Mark’s expensive luggage. Her breath hitched, not in fear, but in the pure, sharp, almost electric jolt of discovery—the sudden, undeniable friction of the unknown against the perfectly calibrated surface of her routine.
+The space was tight, smelling of damp wool, the sharp, industrial scent of the cleaning fluids Maria used on the estate, and the faint, metallic tang of old leather from Mark’s expensive luggage. Her breath caught—not from fear, but from the sudden, sharp friction of the unknown against the perfectly calibrated surface of her routine.
 
 She slid her right hand inside the heavy black cashmere overcoat. Her fingers reached past the smooth, silk-twill viscose lining into the deep, tailored breast pocket, searching for the source of the rhythmic pulse. Her fingertips struck cold, hard plastic.
 
@@ -224,9 +220,9 @@ Gemma drew it out.
 
 It was an unregistered Nokia 105—a thirty-pound burner phone with a rubberized alphanumeric keypad and a hairline crack running across its monochrome screen. The plastic felt alien in her palm, rough and cheap against the expensive, finely spun wool of Mark’s coat.
 
-The small screen was illuminated with a pale, sickly cyan backlight, flashing with an incoming message notification. The notification was a blunt, unavoidable interruption to the structured, dull rhythm of the last few weeks—the nights spent in the marital bed, the sterile, lights-out, purely physical routine that had felt less like intimacy and more like a scheduled, somatic dissociation. A routine where emotion was too dangerous, too messy, and therefore, absent.
+The small screen was illuminated with a pale, sickly cyan backlight, flashing with an incoming message notification. The notification was a blunt, unavoidable interruption to the structured, dull rhythm of the last few weeks—the nights spent in the marital bed, the sterile, lights-out routine that felt less like intimacy and more like a scheduled, physical dissociation. A routine where emotion was too dangerous, too messy, and therefore, absent.
 
-Gemma’s thumb hovered over the navigation button. Her heart was hammering against her ribs, not in a frantic panic, but in the highly focused, rapid-fire rhythm of a system suddenly detecting an anomaly. Her AuDHD hyperfocus locked onto the device with razor-sharp intensity. The world outside the small, muffled cloakroom vanished; there was only the plastic, the cold light, and the three-line screen.
+Gemma’s thumb hovered over the navigation button. Her heart was hammering against her ribs, not in frantic panic, but in the highly focused, rapid-fire rhythm of a system detecting an anomaly. Her attention locked onto the device with razor-sharp intensity. The world outside the small, muffled cloakroom vanished; there was only the plastic, the cold light, and the three-line screen.
 
 She pressed the central key.
 
@@ -240,23 +236,23 @@ Gemma read the words three times.
 
 *Lumina.* The media production company; the place where Chloe Bennett worked, pale and anxious, her eyes always darting toward the clinic door. *Trent.* Marcus Trent, the soft-spoken director with the velvet-smooth charm that hid a viper’s strike. *The nurse's contract.* Chloe. Her own senior practice nurse, who had spent the last two weeks looking utterly terrified in the staff treatment room, jumping every time the surgery courier arrived.
 
-A cold shockwave raced down her spine, a physical sensation that bypassed the intellectual centre and went straight to the visceral.
+A cold shock raced down her spine, a physical jolt that bypassed the intellectual centre.
 
 *Darren.* Darren Hollis. The name that even the GP partners whispered about when discussing late-night violence on Broad Street, the head of that awful Hollis Syndicate that seemed to operate out of the industrial pockets of Aston and Digbeth.
 
 Mark wasn't just managing tax portfolios for wealthy commercial clients, shuffling paper through Davies Wealth Management. His veneer of corporate competence, his predictable adherence to the rules of the middle-class life, was a flawless, terrifying mask. He was the bookkeeper, the gatekeeper, the quiet ledger-keeper for an extortion racket operating inside the very community she managed. The financial advisor who lectured her on ‘commercial acumen’ was laundering the spoils of violence.
 
-The sheer, crystalline pattern of the information—the specific mention of *Lumina*, the *flagged accounts*, the *Digbeth lockup*—was too precise to be coincidence. It was the same kind of systemic, hidden infrastructure she had spotted before when the Controlled Drugs register had failed to reconcile with the physical batch manifest. The error in the paper trail, the minute discrepancy, had been the trigger.
+The crystalline pattern of the information—the specific mention of *Lumina*, the *flagged accounts*, the *Digbeth lockup*—was too precise to be coincidence. It was the same kind of systemic, hidden infrastructure she had spotted before when the Controlled Drugs register had failed to reconcile with the physical batch manifest. The error in the paper trail, the minute discrepancy, had been the trigger.
 
-A sudden, heavy sound cut through the silence of her hyperfocus.
+A sudden, heavy sound cut through the silence of her focus.
 
 Click.
 
 Upstairs, the study door creaked open. Mark’s heavy, deliberate footsteps sounded on the landing, followed by the specific, rhythmic squeak of his Italian moccasins descending the timber stairs. He was coming back.
 
-Gemma’s breath, which had been held captive in a tight, sharp knot in her chest, released in a silent, controlled puff. The shift was instantaneous, brutal, and absolute. The hyperfocus snapped off, and the mask slid into place—seamless, polished, and utterly impenetrable.
+Gemma’s breath, which had been held tight in her chest, released in a silent, controlled puff. The shift was instantaneous, brutal, and absolute. The focus snapped off, and the mask slid into place—seamless, polished, and utterly impenetrable.
 
-She didn't panic. Panic was a luxury she could not afford.
+She didn't panic. Panic was a luxury she couldn't afford.
 
 With swift, silent precision, she pressed the button to clear the screen, sliding the Nokia back deep into the lining of the cashmere overcoat, letting the cheap plastic settle against the expensive wool. She smoothed the lapels, adjusting the drape of the coat until the pocket looked exactly as it should: undisturbed, empty. She picked up an empty wire coat hanger, its metal cool and unremarkable.
 
