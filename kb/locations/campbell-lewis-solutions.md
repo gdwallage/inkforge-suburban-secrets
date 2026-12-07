@@ -1,3 +1,7 @@
+---
+id: campbell-lewis-solutions
+---
+
 # Campbell & Lewis Solutions (Bird Street, Lichfield)
 - **Type:** Restored Georgian townhouse office on Bird Street, Lichfield.
 - **Brass Plate:** *Campbell & Lewis Solutions: Discreet Inquiries & Corporate Compliance.*

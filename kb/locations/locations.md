@@ -1,3 +1,7 @@
+---
+id: locations
+---
+
 # Key Locations — Suburban Secrets
 
 1. **Oakridge Health Centre:** The town's hub of secrets—confidential EMIS records, FP10 controlled prescription pads, anxious patients, supply closets, and consultation rooms behind closed blinds.
