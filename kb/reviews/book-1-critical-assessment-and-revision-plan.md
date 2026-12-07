@@ -19,7 +19,7 @@ status: open
 - [x] `03-the-prescription-audit`: Explicitly log missing FP10 serial batch `OAK-8840`–`OAK-8879` and Brenda Higgins's forged initials on the dispensary key sign-out sheet; stage a tense encounter with sweating, panicked Arthur Cross in squeaking Tod's Gommino loafers (and seed Cross/Mark buying matching pairs at the Mailbox).
 - [x] `04-the-cleaning-network`: Add a brief Tod's Gommino / *Solv-Strip Forty* supply-chain detail alongside Sterling's locker extortion list and Cross's panic.
 - [x] `05-the-silk-talisman`: Ground the Madame Vionnet bodysuit explicitly as **22-momme** compressive silk armour, and detail the Chippendale bureau's magnetic plinth joinery (foreshadowing Artie's craftsmanship) and blue burner-phone LED.
-- [ ] `06-the-fall-at-wayside-drive`: Foreshadow the missing hexagonal steel tyre lever from Sterling's Jaguar E-Type tool rack at 'The Laurels', note *Solv-Strip Forty* requires an Aston commercial trade depot account, and show Mark arriving home around 11:30 p.m. with a hot ticking engine and damp trouser cuffs.
+- [x] `06-the-fall-at-wayside-drive`: Foreshadow the missing hexagonal steel tyre lever from Sterling's Jaguar E-Type tool rack at 'The Laurels', note *Solv-Strip Forty* requires an Aston commercial trade depot account, and show Mark arriving home around 11:30 p.m. with a hot ticking engine and damp trouser cuffs.
 
 ## Act II: The Institutional Grip (`07`–`14`)
 - [ ] `07-the-copper-with-the-scars`: Ensure Croft presents a formal **Section 19 PACE** evidence preservation notice and notices the silk collar beneath Gemma's cardigan against her rain-soaked steerhide leather presence.

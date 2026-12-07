@@ -12,153 +12,183 @@ active_secrets:
 
 # Chapter 6: The Fall at Wayside Drive
 
-The gates of "The Laurels" stood wide open, their black wrought-iron spears dripping with cold rain under the glare of mobile police floodlights.
+The wrought-iron gates of "The Laurels" stood wide open, their black spears dripping with cold rain under the harsh, theatrical glare of the mobile police floodlights.
 
-Wayside Drive was usually one of the quietest thoroughfares in Little Aston—a private, unadopted gravel avenue flanked by mature Scots pines and six-foot-tall rhododendron screens where the only evening sounds were the crunch of radial tires on pea shingle and the distant purr of automatic security gates. Tonight, the avenue was clogged with emergency vehicles: two marked West Midlands Police diesel estates, an incident command van, a forensic science services transit, and an ambulance whose diesel engine hummed at idle, its blue beacons casting rhythmic sapphire pulses through the sodden boughs above.
+Wayside Drive was usually a sanctuary of oppressive, curated quiet—a private, unadopted gravel avenue flanked by mature Scots pines and six-foot-tall rhododendron screens. Here, the evening soundtrack was reliably composed of the crunch of radial tires on pea shingle and the barely audible, satisfied purr of automatic security gates. Tonight, the avenue was a choking, discordant knot of emergency vehicles: two West Midlands Police diesel estates, an incident command van, a forensic science services transit, and an ambulance whose engine hummed at a dull, insistent rhythm, its blue beacons casting rhythmic, sapphire pulses through the sodden canopy above.
 
-Gemma Lewis parked her Skoda estate fifty yards down the avenue, tucked onto the grass verge beneath the pine shadows.
+Gemma Lewis parked her Skoda estate fifty yards down the avenue, tucking the car onto the grass verge beneath the oppressive shadow of a pine.
 
-She turned off the ignition. The sudden quiet inside the car was thick, broken only by the steady drum of rain on the roof and the rapid thump of her own heart.
+She turned off the ignition. The sudden, heavy quiet inside the car was thick, a velvet blanket interrupted only by the steady, insistent drum of rain on the roof and the rapid, nervous thump of her own heart. Beneath her camel wool coat and cream silk blouse, the emerald plunge lace pressed against her ribs—a tight, electric band of silk that felt both thrilling and profoundly false, reminding her skin that she was awake, alert, and entirely transformed, despite the wreckage of her ordinary life.
 
-Beneath her camel wool coat and cream silk blouse, the emerald plunge lace pressed against her ribs—a tight, electric band of silk reminding her skin that she was awake, alert, and entirely transformed.
+A sudden, visceral image flashed behind her eyes: Mark, arriving home barely an hour ago, his Vauxhall engine running hot and ticking like a disturbed clockwork mechanism, the damp cuff of his trousers suggesting a clandestine stop somewhere near the canal. The tension in the house, the silent accusation in his eyes, the way he was suddenly protective of his phone—it all settled into the background, a low-grade hum of domestic failure, while the catastrophe outside provided the immediate, sharp focus.
 
-Her mobile buzzed on the passenger seat.
+Her mobile buzzed sharply on the passenger seat.
 
-It was Maria:
+It was Maria.
 
-I'm by the postbox on the corner. Walk up the verge. Look like a concerned neighbour, not a spectator.
+*I’m by the postbox on the corner. Walk up the verge. Look like a concerned neighbour, not a spectator.*
 
-Gemma stepped out into the November drizzle. The air smelled of damp pine needles, exhaust fumes, and wet gravel. She pulled her wool coat around herself, turning up the collar against the chill, and walked slowly toward the glow of the floodlights.
+Gemma gathered herself, pulling the wool coat around her, the fabric a dense shield against the late November drizzle. She stepped out into the air, which tasted of damp pine needles, stale petrol fumes, and wet gravel. She walked slowly toward the gathering light, her boots crunching deliberately on the rough surface.
 
-Maria Campbell was leaning against the brick boundary pillar of Number 10, carrying an umbrella in one hand and an insulated coffee flask in the other. She had changed out of her royal blue cleaning tabard into a dark waterproof parka and black knit beanie, her gold hoop earrings catching the harsh white halogen light spilling from the drive.
+Maria Campbell was leaning against the brick boundary pillar of Number 10, a beacon of contained kinetic energy. She had shed the royal blue industrial tabard for a dark waterproof parka and a black knit beanie, but the thick, polished eighteen-karat gold hoop earrings still caught the harsh white halogen light spilling from the drive, illuminating the sharp, intelligent set of her jaw.
 
-"You took your time," Maria murmured as Gemma stepped under the rim of the umbrella.
+"You took your time," Maria murmured as Gemma stepped under the umbrella's rim, the sound of the plastic canopy rustling against the rain.
 
-"Traffic was backed up at the Roman Road junction," Gemma whispered, her eyes fixed on the entrance of Number 12. "What happened?"
+"Traffic was backed up at the Roman Road junction," Gemma whispered, her voice catching slightly, her focus already locked on the dark mass of Number 12, the golf club. "What happened?"
 
-"Pavel, the kitchen porter from the golf club," Maria said, keeping her voice pitched low beneath the hum of the command generator. "Sterling left the clubhouse just after nine last night, four brandies deep and ranting about council planning dockets. His housekeeper, Mrs. Gable, arrived at seven this morning to do the laundry. She opened the side kitchen door and found him lying in the central hall. Neck snapped like a dry twig at the bottom of the gallery staircase."
+"Pavel, the kitchen porter from the golf club," Maria said, keeping her voice pitched low, a measured counterpoint to the rhythmic wail of the command generator. "Sterling left the clubhouse just after nine last night. Four brandies deep, if I’m being honest, and ranting about council planning dockets. He was high on his own perceived importance."
 
-Gemma felt a cold prickle of adrenaline crawl up her spine.
+She paused, letting the clinical reality of the statement sink in.
 
-Last night.
+"His housekeeper, Mrs. Gable, arrived at seven this morning to do the laundry. She opened the side kitchen door and found him lying in the central hall. Neck snapped like a dry twig at the bottom of the gallery staircase."
 
-Twelve hours ago, she had been standing in Sterling’s private locker, holding his extortion ledger, reading the names of Dr. Julian Vance and Arthur Kingsley while Sterling’s slurred laughter echoed down the parquet aisle.
+A cold, electric prickle of adrenaline crawled up Gemma’s spine. It wasn't fear; it was the sudden, startling recognition of a pattern—the kind of microscopic misalignment that made her hyperfocus lock onto a problem. The fall.
 
-"Did he fall?" Gemma asked.
+Last night, twelve hours ago, she had been inside Sterling’s private locker, the stale, expensive air thick with the smell of old leather and arrogance. She had been holding the extortion ledger, running her finger across the names of Dr. Julian Vance and Arthur Kingsley, while Sterling’s slurred, drunken laughter echoed down the parquet aisle. The names were leverage, beautiful, fragile bits of dirt.
 
-"That's what the paramedics thought at first," Maria said, taking a sip from her flask. "Drank half a bottle of malt, tripped on his own slippers, tumbled down fourteen oak risers. Happens to rich old men every winter."
+"Did he fall?" Gemma asked, the question feeling too small, too prosaic for the gravity of the scene.
 
-Maria turned her head, her dark eyes flashing with sharp, grim focus. "Except the ambulance crew found an empty tumblers glass on the landing that hadn't shattered, and Mrs. Gable told the first constable on scene that the front security latch was on the latch. Sterling never left that latch off. He was terrified of someone coming through the gardens."
+"That's what the paramedics thought at first," Maria replied, taking a deliberate sip from her flask. "Drank half a bottle of malt, tripped on his own slippers, tumbled down fourteen oak risers. Happens to rich old men every winter."
 
-A sudden hush fell over the uniform constables guarding the yellow crime scene tape stretched across the driveway.
+She shifted her weight against the cold brick, her dark eyes flashing with a sharp, grim focus that was far more than simple observation; it was professional analysis. "Except the ambulance crew found an empty tumbler glass on the landing—a clean one—that hadn't shattered. And Mrs. Gable told the first constable on scene that the front security latch was on the latch. Sterling never left that latch off. He was genuinely terrified of someone coming through the gardens."
 
-A plain, unmarked dark blue Ford Mondeo crunched up the gravel, its headlights sweeping across the crowd of murmuring neighbours who had gathered in quilted Barbour jackets and wellington boots along the verges.
+Maria’s gaze swept the periphery of the crime scene, not at the vehicles, but at the invisible boundaries of the property. "That tells you something. The man who fell wasn't just a drunk; he was paranoid. He was waiting for something, or someone, to come through that front door."
+
+Gemma’s mind snapped back to the tool rack in Sterling’s Jaguar E-Type, visible through a high window near the entrance. She remembered the heavy, hexagonal steel tyre lever, an innocuous piece of bespoke equipment, lying abandoned on the leather floor mat. She remembered the smell of the solvent—*Solv-Strip Forty*—that she had noted in the club's maintenance logs; a chemical that required a specific Aston commercial trade depot account for purchase.
+
+"He was worried about being *found*," Gemma murmured, the theory forming instantly in her mind.
+
+Maria nodded slowly, a ghost of a knowing smile touching her lips. "Or about who was *looking* for him. Look at the tape, Gemma. It's neat. Too neat for a simple drunk fall. The police will write it off as a tragic accident, a rich man taking his final, clumsy stumble down the stairs. They always do."
+
+A sudden, heavy hush fell over the uniformed constables guarding the yellow crime scene tape stretched across the driveway. DI Karen Croft, positioned near the incident command van, was a monolith of controlled, blunt authority, her dark silhouette etched against the metallic glare of the lights. She watched them all with the fixed, cynical stare of a woman who had seen too much of the suburban facade crack.
+
+Tape, Gemma. It's neat. Too neat for a simple drunk fall. The police will write it off as a tragic accident, a rich man taking his final, clumsy stumble down the stairs. They always do."
+
+A sudden, heavy hush fell over the uniformed constables guarding the yellow crime scene tape stretched across the gravel driveway of Number 12, "The Laurels." The air, thick with the metallic tang of wet earth and expensive petrol fumes, felt pressurized, as if the quiet veneer of the affluent commuter belt had finally ruptured. DI Karen Croft, positioned near the incident command van, was a monolith of controlled, blunt authority, her dark silhouette etched against the harsh, metallic glare of the floodlights. She watched the murmuring neighbours—the wellington boots, the quilted Barbour jackets, the collective, fearful curiosity—with the fixed, cynical stare of a woman who had seen too much of the suburban facade crack to be fooled by a single tragedy.
+
+A plain, unmarked dark blue Ford Mondeo crunched up the gravel, the tires spitting small, wet stones. Its headlights swept across the huddled crowd, a brief, indifferent illumination of the local gossips.
 
 The driver’s door swung open.
 
-Detective Inspector Karen Croft stepped out into the rain.
+Croft stepped out into the rain. She wore no umbrella. She was forty-eight years old, broad-shouldered and solid, a presence built for the industrial grit of the Black Country, not the pristine lawns of Little Aston. Scuffed black leather boots, dark charcoal trousers, and a heavy, battered black leather biker jacket with the collar turned up against the damp chill. Her copper-auburn hair was cropped short, damp with rain, clinging to the weathered planes of a square jawline that looked as though it had been carved out of coal.
 
-She didn't carry an umbrella. She was forty-eight years old, broad-shouldered and solid, wearing scuffed black leather boots, dark charcoal trousers, and a heavy, battered black leather biker jacket with the collar turned up against the elements. Her copper-auburn hair was cropped short, damp with rain, clinging to the weathered planes of a square jawline that looked as though it had been carved out of Black Country coal.
+Maria watched her move, a coiled spring of professional vigilance. Gemma stood beside her, absorbing the scene through a hyperfocus lens, cataloguing the micro-expressions of the surrounding populace.
 
-Croft didn't look at the gathered neighbours. She ducked beneath the police tape with a fluid, dismissive grace, nodding once to the uniform sergeant standing by the pillar.
+Croft didn't spare a glance for the neighbours. She ducked beneath the yellow tape with a fluid, dismissive grace, nodding once to the uniformed sergeant standing by the stately pillar.
 
-"Who’s SIO?" Croft’s voice cut through the damp air—a low, raspy Black Country drawl, dry as gravel, carrying the unhurried authority of a woman who had spent nearly three decades in interrogation rooms.
+"Who’s SIO?" Croft’s voice cut through the damp air—a low, raspy Black Country drawl, dry as gravel, carrying the unhurried, absolute authority of a woman who had spent nearly three decades navigating the grime of interrogation rooms.
 
-"Detective Chief Inspector Miller was called, ma'am," the sergeant answered, straightening his back instinctively. "He’s tied up with the chief constable in Birmingham. Handed major investigation oversight to Regional Economic Crime because of Sterling’s commercial holdings."
+"Detective Chief Inspector Miller was called, ma'am," the sergeant answered, snapping to attention. "He’s tied up with the chief constable in Birmingham. Handed major investigation oversight to Regional Economic Crime because of Sterling’s commercial holdings."
 
-"Fine," Croft grunted, pulling a pair of purple nitrile forensic gloves from her jacket pocket and snapping them onto her broad hands. "Keep these rubberneckers fifty yards back. If I catch one suburban busybody trampling footprints into the gravel, I’ll have them in a holding cell at Perry Barr before lunch."
+"Fine," Croft grunted, a sound of deep, professional impatience. She pulled a pair of purple nitrile forensic gloves from a deep pocket of her jacket and snapped them onto her broad hands. The sound was sharp, clinical, and utterly incongruous with the gentle, manicured surroundings. "Keep these rubberneckers fifty yards back. If I catch one suburban busybody trampling footprints into the gravel, I’ll have them in a holding cell at Perry Barr before lunch."
 
-Croft turned and walked up the sweeping gravel drive toward the portico of "The Laurels."
+She didn't wait for a reply, turning and walking up the sweeping gravel drive toward the imposing portico of "The Laurels." Maria felt the sudden, profound pull of the woman’s presence—something magnetic, terrifying, and utterly uncompromising. Croft didn't possess the smooth, polished flannel of men like Mark Davies or Julian Vance; she was raw iron, forged in industrial foundry smoke, entirely immune to the social posturing of this gilded prison.
 
-Gemma watched her stride. There was something magnetic, terrifying, and utterly uncompromising about the woman’s presence. Croft didn't possess the smooth, polished flannel of men like Mark Davies or Julian Vance; she was raw iron, forged in industrial foundry smoke, entirely immune to the social posturing of Little Aston.
+"That’s DI Karen Croft," Maria whispered to Gemma, leaning in close, her voice dropping to a low, conversational murmur that was completely lost beneath the rising industrial whine of the police radio. "Major Investigation Team out of Lloyd House. She’s been trying to put a noose around Darren Hollis’s neck for four years. If she’s here, she already knows Sterling’s commercial company wasn't just selling suburban bungalows."
 
-"That’s DI Karen Croft," Maria whispered, leaning closer. "Major Investigation Team out of Lloyd House. She’s been trying to put a noose around Darren Hollis’s neck for four years. If she’s here, she already knows Sterling’s commercial company wasn't just selling suburban bungalows."
-
-A figure separated from the shadows of the pine hedge twenty feet to their left.
+As Croft disappeared through the front door, a figure separated itself from the shadows of the pine hedge twenty feet to their left.
 
 Arthur Cross.
 
-Sterling’s commercial development partner was standing alone beneath the dripping boughs, clutching the lapels of his cashmere overcoat. In the harsh glare of the floodlights, Cross looked ghastly. His sallow cheeks were sunken, his eyes bloodshot and darting with frantic, erratic movements as he watched Croft disappear through the front door of the mansion.
+Sterling’s commercial development partner. He stood alone beneath the dripping boughs, clutching the lapels of a high-quality cashmere overcoat, his posture a study in contained misery. In the harsh glare of the floodlights, Cross looked ghastly. His sallow cheeks were sunken, his eyes bloodshot and darting with frantic, erratic movements as he watched Croft vanish into the mansion’s echoing halls.
 
-Gemma nudged Maria’s arm with her elbow, nodding toward Cross.
+Gemma nudged Maria’s arm, a barely perceptible pressure, and nodded toward Cross.
 
 "Look at him," Gemma whispered.
 
-"He looks like he’s ready to jump out of his skin," Maria observed quietly.
+"He looks like he’s ready to jump out of his skin," Maria observed quietly, her sharp-tongued cadence overlaid with a deep sense of professional appraisal.
 
-Cross pulled a linen handkerchief from his pocket and dabbed his mouth. His hands were shaking so violently that he dropped his car keys into the wet gravel. He scrambled to retrieve them, nearly falling to his knees before shoving them into his pocket and looking around to see if anyone had noticed.
+Cross pulled a linen handkerchief from his pocket and dabbed at his mouth, a futile gesture of dignity. His hands, however, were shaking so violently that he dropped a small cluster of keys into the wet gravel. He scrambled to retrieve them, a pathetic, jerky movement, nearly falling to his knees before shoving them into his pocket. He surveyed the crowd, his frantic gaze sweeping over the assembled neighbours, before locking onto Gemma for a half-heartbeat.
 
-His gaze swept across the crowd, locking onto Gemma for half a heartbeat.
+Cross froze. The blood seemed to drain from his face, leaving him a shade of sickly, washed-out grey.
 
-Cross froze.
+In the dim amber light of the streetlamp, Gemma didn't look away. Her AuDHD pattern recognition was operating at absolute clarity, mapping the subtle shift in his nervous system—the twitch, the prolonged gaze, the desperate need for immediate concealment. She remembered the sound of Cross’s strained, panicked voice in the golf club locker room twelve hours ago: *Lower your voice, Roger, for God's sake...*
 
-In the dim amber light of the streetlamp, Gemma didn't look away. Her AuDHD pattern recognition was operating at absolute clarity. She remembered the sound of Cross’s strained, panicked voice in the golf club locker room twelve hours ago: Lower your voice, Roger, for God's sake...
+She remembered the notation in Sterling’s black diary: *Escrow accounts reconciled.*
 
-She remembered the notation in Sterling’s black diary: Escrow accounts reconciled.
+And she remembered the smell of industrial solvent on the pantry floor—a sharp, acrid note Maria had mentioned earlier, a smell that wasn't the usual domestic cleaning product, but something aggressive, chemical.
 
-And she remembered the smell of industrial solvent on the pantry floor that Maria had mentioned.
+The observation felt like a physical weight in the sudden, heavy silence. It wasn't just panic; it was recognition, the terrified flash of a man who knew the illusion of the accident was too fragile to hold.
 
-Cross broke eye contact first, turning abruptly on his heel and hurrying down the avenue toward his parked Mercedes, his head ducked low into his collar.
+Maria watched the interaction, her initial professional coolness giving way to a subtle, familiar surge of protective fury. She was not comfortable with cruelty, and this was not a natural accident; this was a staged performance.
 
-"He knows," Gemma breathed.
+As if to underscore the manufactured nature of the scene, a distant, powerful engine sound cut through the rain-dampened air, growing louder and more aggressive.
 
-"He knows something," Maria corrected softly. "Whether he pushed him or just cleaned up the books afterward, that man is carrying a corpse on his back."
+Maria glanced toward the main gate and saw the dark Mondeo pull up again, braking sharply, the hot engine ticking audibly in the cooling rain. It was Mark. He looked exhausted, the damp trouser cuffs clinging to his legs, and the faint, lingering aroma of burnt petrol and something vaguely metallic clung to him. He had been out late, certainly, and his expression, even in the police lights, was tight—a careful, defensive façade that Maria knew meant he was hiding something. He paused by the curb, his gaze sweeping over the perimeter, not seeing the neighbours, but assessing the breach, the disruption, the sudden, brutal intrusion of chaos into their careful, suburban order.
 
-Inside "The Laurels," the central reception hall was freezing.
+He didn't look at Gemma or Maria. He didn't need to. The tension was a thick, palpable thing, a web woven from stolen paperwork, corporate malfeasance, and the heavy, damning weight of a perfectly executed lie.
 
-DI Karen Croft stood on the bottom step of the sweeping mahogany staircase, her boots planted firmly on the parquet, her thumbs hooked into the waistband of her trousers. The scene was illuminated by portable battery-powered forensic lamps casting a stark, shadowless white light across the walls.
+The cold blue blood of the siren lights painted the neat suburban façade of Number 12 Wayside Drive in harsh, unforgiving streaks. Arthur Davies clung to her, his expression taut, a careful, defensive façade that Maria knew meant he was hiding something deeper than just the panic. He paused by the kerb, his gaze sweeping over the perimeter, not seeing the neighbours, but assessing the breach, the sudden, brutal intrusion of chaos into the careful, manicured order of their Oakridge Green existence.
 
-At the foot of the newel post lay Roger Sterling.
+He didn't look at Gemma or Maria. He didn't need to. The tension was a thick, palpable thing, a web woven from stolen paperwork, corporate malfeasance, and the heavy, damning weight of a perfectly executed lie.
 
-He was sprawled on his back, his torso twisted unnaturally to the left, his head resting at an acute, impossible angle against the bottom riser. He was dressed in a navy silk dressing gown over flannel pyjamas, his bare feet pale and waxy against the dark wood. His eyes were wide, glassy, staring up into the crystal chandelier overhead.
+“He knows,” Gemma breathed, the words barely a vibration against the damp autumn air.
 
-Two forensic scene examiners in white Tyvek suits were kneeling beside the corpse, swabbing the victim's fingernails and measuring the distance between the body and the upper gallery landing.
+“He knows something,” Maria corrected softly, her voice low and flat, the Handsworth cadence flattening the inherent sharpness into a dangerous, controlled timbre. “Whether he pushed him or just cleaned up the books afterward, that man is carrying a corpse on his back.”
 
-"What do we have, Henderson?" Croft asked, looking up the fourteen polished oak steps to the first-floor balcony.
+DI Karen Croft, standing a few feet away, didn't bother with the polite formalities of suburban shock. She merely watched the house, her broad shoulders braced against the scene, the heavy black leather of her jacket looking entirely out of place against the pastel Tudor brickwork. She didn't offer platitudes. She only offered assessment.
 
-The senior forensic examiner, a grey-haired man with half-moon spectacles, looked up from his clipboard.
+“We’ll see what he’s carrying,” Croft ground out, her gaze fixed on the grand, shadowed entrance.
 
-"Hyoid bone is intact, ma'am, but the third and fourth cervical vertebrae are crushed. Massive brainstem trauma. Instantaneous death."
+They stood there until the initial flurry of uniformed officers began their methodical sweep of the perimeter road, a necessary disruption that felt, to Maria, like the final, catastrophic collapse of a meticulously maintained lie.
 
-"Did he fall?"
+Later, well past midnight, the drive back felt like a forced march through the quiet, judgmental streets. Mark’s Mercedes, usually a smooth, quiet commuter vehicle, was running hot, the engine ticking audibly under the bonnet—a nervous, rhythmic sound that mirrored the tension in his chest. His trouser cuffs were damp, a fine sheen of road mist or perhaps something worse, clinging to the dark wool. He kept his hands clenched on the steering wheel, refusing to meet anyone’s eye, his usual corporate veneer stretched thin over genuine, raw fear.
 
-Henderson adjusted his glasses with the back of a gloved wrist. "Biomechanical trajectory is problematic. If he slipped from the top landing in the dark, you’d expect tumbling contusions—bruising on the shins, scraping along the forearms where he tried to catch the banister. His shins are clean. The primary impact point is the occipital ridge against the newel post."
+The Laurels was a house of expensive, brittle quiet. Inside, the air was frigid, smelling of old polish, expensive wood, and the sharp, metallic tang of the police.
 
-"Meaning?" Croft rasped.
+DI Croft moved through the central reception hall, her boots planted firmly on the parquet, the scent of rain and diesel still clinging to her jacket. The portable forensic lamps cast a stark, shadowless white light across the walls, transforming the opulent space into a sterile, high-contrast stage.
 
-"Meaning someone may have given him a two-handed shove from behind, or struck him at the top of the stairs before he pitched forward."
+At the foot of the sweeping mahogany staircase lay Roger Sterling.
 
-Croft’s eyes narrowed. She walked slowly around the body, her gaze scanning the polished floorboards.
+He was sprawled on his back, his torso twisted unnaturally to the left, his head resting at an acute, impossible angle against the bottom riser. He was dressed in a navy silk dressing gown over flannel pyjamas, his bare feet pale and waxy against the dark wood. His eyes were wide, glassy, staring up into the crystal chandelier overhead, fixed in a final, terrible moment of disbelief.
 
-Near the victim's outstretched right hand lay an overturned crystal tumbler. Three feet to the left, tucked against the skirting board beside the hall radiator, sat a small plastic object.
+Two forensic scene examiners in white Tyvek suits were kneeling beside the corpse, their movements silent, efficient, swabbing the victim's fingernails and methodically measuring the distance between the body and the upper gallery landing.
 
-Croft knelt down, her leather jacket creaking in the silence.
+“What do we have, Henderson?” Croft asked, looking up the fourteen polished oak steps to the first-floor balcony, her voice low and gravelly, carrying the blunt authority of the Black Country.
 
-She leaned in, not touching it.
+The senior forensic examiner, a grey-haired man with half-moon spectacles, looked up from his clipboard, his face etched with professional detachment.
 
-It was an amber glass pharmaceutical bottle, roughly two inches tall, with a child-resistant white plastic cap. The label was printed on standard NHS adhesive stock:
+“Hyoid bone is intact, ma'am, but the third and fourth cervical vertebrae are crushed. Massive brainstem trauma. Instantaneous death.”
 
-Temazepam 10mg Tablets.
-Quantity: 50.
-Take one at night as directed.
+Croft walked slowly around the body, her heavy boots making barely a whisper on the wood. Her eyes were not on the body, but on the surrounding environment—the undisturbed pattern of the Persian rug, the angle of the door jamb.
 
-Croft leaned closer, her sharp eyes picking out the purple ink stamp in the lower-right corner of the label:
+“Did he fall?”
 
-Batch ID: OAK-7741-B.
-Oakridge Health Centre Dispensary.
+Henderson adjusted his glasses with the back of a gloved wrist. “Biomechanical trajectory is problematic. If he slipped from the top landing in the dark, you’d expect tumbling contusions—bruising on the shins, scraping along the forearms where he tried to catch the banister. His shins are clean. The primary impact point is the occipital ridge against the newel post, and the force vector suggests sudden, violent deceleration.”
 
-Croft stood up slowly, her jaw hardening into granite. A faint, wolfish smile touched the corners of her mouth—the smile of a hunter who has just spotted a fresh set of tracks leading directly into a rabbit warren.
+He paused, then added the critical detail: “We’ve found trace evidence near the tool rack where the Jaguar was parked in the garage. There was a hexagonal steel tyre lever. It’s gone. The rack itself seems to have been accessed recently, and there are signs of Solv-Strip Forty residue on the lower shelf where specialized tools are kept. This stuff requires a very specific commercial trade depot account to acquire.”
 
-"Henderson," Croft said quietly.
+Croft stopped, her gaze sharpening. The quiet professionalism in the room snapped into something predatory. She looked back at Henderson. “Meaning?”
 
-"Ma'am?"
+“Meaning someone may have given him a two-handed shove from behind, or struck him at the top of the stairs before he pitched forward. It wasn't an accident, ma'am. It was a staging.”
 
-"Bag that bottle. Priority forensic run for latent prints and DNA on the cap."
+Croft did not need to hear the word 'staged' from the forensic team; the sheer theatrical perfection of the scene implied it.
 
-Croft turned toward the front door, stripping off her purple gloves and snapping them into an evidence pouch held by the detective sergeant beside her.
+She walked slowly to the hall radiator, her boots pausing near the skirting board. Near the victim's outstretched right hand, lay an overturned crystal tumbler. Three feet to the left, tucked against the dark wood, sat a small plastic object.
 
-"Sergeant," Croft commanded, her voice ringing off the high cornices of the hall.
+She knelt, the leather of her jacket protesting slightly in the silence, her posture instantly transforming from investigator to hunter. She leaned in, not touching it, allowing the scent of the old wood and the clinical smell of the house to wash over her.
 
-"Yes, Boss?"
+It was an amber glass pharmaceutical bottle, roughly two inches tall, with a white plastic cap. The label was printed on standard NHS adhesive stock:
 
-"Get the car. We’re taking a drive down to the local surgery."
+*Temazepam 10mg Tablets.*
+*Quantity: 50.*
+*Take one at night as directed.*
+
+Croft leaned closer, her sharp eyes, honed by decades of spotting human weakness, picking out the purple ink stamp in the lower-right corner of the label:
+
+*Batch ID: OAK-7741-B.*
+*Oakridge Health Centre Dispensary.*
+
+The bottle was a direct, tangible link back to the controlled disorder at the surgery—the missing paperwork, the audited discrepancy. The suburban quiet had not just been breached; it had been surgically dismantled.
+
+Croft stood up slowly, her jaw hardening into granite. A faint, wolfish smile touched the corners of her mouth—the smile of a hunter who has just spotted a fresh set of tracks leading directly into the heart of a well-guarded, gilded rabbit warren.
+
+“Henderson,” Croft said quietly, the single word a command.
+
+“Ma’am?”
+
+“Bag that bottle. Priority forensic run for latent prints and DNA on the cap. And pull the estate records for Number 12. Cross-reference the owners against any current or recently liquidated shell companies associated with the Hollis network.”
+
+She turned toward the front door, stripping off her purple gloves and snapping them into a sterile evidence pouch held by the sergeant beside her.
+
+“Sergeant,” Croft commanded, her voice ringing off the high cornices of the hall. “Get the car. We’re taking a drive down to the local surgery. I want to know exactly what they were missing, and who was desperate enough to replace it with a dead man.”
