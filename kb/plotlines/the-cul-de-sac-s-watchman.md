@@ -3,7 +3,7 @@ id: the-cul-de-sac-s-watchman
 title: The Cul-de-sac's Watchman
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners
+books: book-1-the-clean-slate
 characters: Artie Pendelton, Gemma, Mark Davies
 locations: Oakridge Green
 first_appears: Book 1

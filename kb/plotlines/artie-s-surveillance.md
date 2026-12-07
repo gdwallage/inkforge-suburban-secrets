@@ -3,7 +3,7 @@ id: artie-s-surveillance
 title: Artie's Surveillance
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners
+books: book-1-the-clean-slate
 characters: Artie Pendelton, Mark Davies, Gemma Wright
 locations: The Wickets (cul-de-sac), Artie's house
 first_appears: Book 1

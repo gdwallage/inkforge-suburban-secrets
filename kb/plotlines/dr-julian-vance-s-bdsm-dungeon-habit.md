@@ -3,7 +3,7 @@ id: dr-julian-vance-s-bdsm-dungeon-habit
 title: Dr. Julian Vance's BDSM Dungeon Habit
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners, book-2-keys-in-the-bowl
+books: book-1-the-clean-slate, book-2-camera-shy
 characters: Dr. Julian Vance, Maria Campbell, Gemma Lewis
 locations: The Sanctuary
 first_appears: Book 1, Act I

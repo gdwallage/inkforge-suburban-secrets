@@ -3,7 +3,7 @@ id: the-velvet-lounge-meeting
 title: The Velvet Lounge Meeting
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners
+books: book-1-the-clean-slate
 characters: Mark Davies, Darren Hollis, Gemma Wright
 locations: The Velvet Lounge (club), The Wickets (cul-de-sac)
 first_appears: Book 1

@@ -3,7 +3,7 @@ id: maria-s-lovers-and-connections
 title: Maria's Lovers and Connections
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners, book-2-keys-in-the-bowl
+books: book-1-the-clean-slate, book-2-camera-shy
 characters: Maria Campbell, Ray Cross, Various Lovers
 locations: Various Locations
 first_appears: Book 1

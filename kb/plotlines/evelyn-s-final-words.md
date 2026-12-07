@@ -3,7 +3,7 @@ id: evelyn-s-final-words
 title: Evelyn's Final Words
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners
+books: book-1-the-clean-slate
 characters: Artie Pendelton, Evelyn
 locations: Number 7
 first_appears: Book 1

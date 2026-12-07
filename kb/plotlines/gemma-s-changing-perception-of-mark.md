@@ -3,7 +3,7 @@ id: gemma-s-changing-perception-of-mark
 title: Gemma's Changing Perception of Mark
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners, book-2-keys-in-the-bowl
+books: book-1-the-clean-slate, book-2-camera-shy
 characters: Gemma Wright, Mark Davies
 locations: Oakridge Health Centre, The Wickets (cul-de-sac)
 first_appears: Book 1

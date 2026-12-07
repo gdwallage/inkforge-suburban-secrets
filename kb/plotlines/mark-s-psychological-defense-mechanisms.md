@@ -3,7 +3,7 @@ id: mark-s-psychological-defense-mechanisms
 title: Mark's Psychological Defense Mechanisms
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners, book-2-keys-in-the-bowl
+books: book-1-the-clean-slate, book-2-camera-shy
 characters: Mark Davies, Gemma Wright
 locations: The Wickets (cul-de-sac), Sutton Coldfield
 first_appears: Book 1

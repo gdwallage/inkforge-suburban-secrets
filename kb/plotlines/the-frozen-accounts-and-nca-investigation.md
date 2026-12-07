@@ -3,7 +3,7 @@ id: the-frozen-accounts-and-nca-investigation
 title: The Frozen Accounts and NCA Investigation
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners
+books: book-1-the-clean-slate
 characters: Mark Davies, Darren Hollis, NCA agents
 locations: Curdworth, The Wickets (cul-de-sac)
 first_appears: Book 1

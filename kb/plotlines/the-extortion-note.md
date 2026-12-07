@@ -3,7 +3,7 @@ id: the-extortion-note
 title: The Extortion Note
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners
+books: book-1-the-clean-slate
 characters: Maria Campbell, Gemma Lewis, Mark Hollis
 locations: Oakridge Health Centre
 first_appears: Book 1

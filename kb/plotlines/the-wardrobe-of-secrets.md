@@ -3,7 +3,7 @@ id: the-wardrobe-of-secrets
 title: The Wardrobe of Secrets
 scope: Series/Book 1
 status: active
-books: book-1-bedside-manners
+books: book-1-the-clean-slate
 characters: Artie Pendelton
 locations: Number 7
 first_appears: Book 1

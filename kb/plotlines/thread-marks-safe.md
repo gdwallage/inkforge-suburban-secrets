@@ -2,7 +2,7 @@
 id: thread-marks-safe
 title: "Mark's Laundered Cash & The Velvet Lounge Ledgers"
 scope: "Series Main Plot (Books 1–3)"
-books: "book-1-bedside-manners, book-2-keys-in-the-bowl, book-3-the-ledger-and-the-lace"
+books: "book-1-the-clean-slate, book-2-camera-shy, book-5-clean-hands-dirty-money"
 locations: "The Wickets, Mark's Locked Home Office, The Velvet Lounge, VIP Mezzanine"
 status: "active"
 characters: "Gemma Lewis, Mark Davies, Darren Hollis, Maria Campbell"

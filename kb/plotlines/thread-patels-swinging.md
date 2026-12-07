@@ -2,7 +2,7 @@
 id: thread-patels-swinging
 title: "The Patels' Swinging Circuit & Missing Undercover Officer"
 scope: "Book 2 Main Arc & Book 3 Leverage"
-books: "book-2-keys-in-the-bowl, book-3-the-ledger-and-the-lace"
+books: "book-2-camera-shy, book-5-clean-hands-dirty-money"
 locations: "The Wickets, Oakridge Green, The Velvet Lounge"
 status: "planned"
 characters: "Dev & Sunita Patel, Gemma Lewis, Mark Davies, Maria Campbell, Darren Hollis"

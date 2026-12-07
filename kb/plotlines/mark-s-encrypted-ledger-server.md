@@ -3,7 +3,7 @@ id: mark-s-encrypted-ledger-server
 title: Mark's Encrypted Ledger Server
 scope: Series/Book 3
 status: active
-books: book-3-the-ledger-and-the-lace
+books: book-5-clean-hands-dirty-money
 characters: Mark Davies, Darren Hollis, Gemma Lewis
 locations: The Velvet Lounge
 first_appears: Book 3, Act II

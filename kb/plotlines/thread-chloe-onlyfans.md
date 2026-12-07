@@ -2,7 +2,7 @@
 id: thread-chloe-onlyfans
 title: "Chloe's OnlyFans Blackmail & VIP Heist Ruse"
 scope: "Books 1 & 3 Subplot"
-books: "book-1-bedside-manners, book-3-the-ledger-and-the-lace"
+books: "book-1-the-clean-slate, book-5-clean-hands-dirty-money"
 locations: "Consultation Room 3, The Velvet Lounge, VIP Mezzanine"
 status: "active"
 characters: "Chloe Bennett, Gemma Lewis, Dev & Sunita Patel"
