@@ -27,7 +27,7 @@ status: open
 - [x] `09-the-neighbour-s-log`: Pin Artie's black-saloon timestamp (`Monday, 9:42 p.m.`), pair the tubular lockpick handover with **three-micron tolerance** Jewellery Quarter machining insight, and anchor the scene with Harveys Bristol Cream sherry.
 - [x] `10-the-confession-in-the-dispensary`: Have Dr. Vance initially deploy patrician arrogance before collapsing onto the stool beside rattling steel ampoule trays and confessing the £5,000/month Sanctuary extortion.
 - [x] `11-the-stolen-pad-trail`: Explicitly name **`14 High Street Vape Ltd`** alongside Tanya Davies as the EPS routing/delivery destination linking into NCA-watched nominee shells.
-- [ ] `12-the-second-mobile-rings`: Ensure the Digbeth caller explicitly delivers the **Friday midnight Typhoo Wharf arson** threat (`noon` ledger deadline at the Post Office) while Mark breathes inches away outside the tweed-smelling cloakroom.
+- [x] `12-the-second-mobile-rings`: Ensure the Digbeth caller explicitly delivers the **Friday midnight Typhoo Wharf arson** threat (`noon` ledger deadline at the Post Office) while Mark breathes inches away outside the tweed-smelling cloakroom.
 - [ ] `13-maria-s-discovery`: Specify the **365nm UV torch** illuminating the **European size 43** five-stud Gommino heel print in *Solv-Strip Forty* residue and fleet-yellow crowbar paint transfers on the forced wall-safe.
 - [ ] `14-the-partner-s-escrow`: Explicitly state the **£400,000** figure on Barclays Corporate Escrow Account `9941-B` alongside Cross's A38/Minworth canal sighting.
 
