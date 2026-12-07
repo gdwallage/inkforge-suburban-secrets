@@ -72,25 +72,7 @@ arc: 'Book 1 (Recognising Victimhood): Breaks domestic freeze, solves Roger Ster
 <!-- Paste or edit full character biography/autobiography directly in GitHub below.
      InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
 
-Engaged for three years to Mark Davies. Their romantic life has shrunk to 10-minute Sunday logistics. Because she manages Oakridge Health Centre's EMIS records, prescriptions, and rotas, people talk around her without noticing how much she retains.
-
-## Augmented (Design Brainstorm & Notes)
-Recognizes her own victimhood, adopts tactical masquerade, challenges normative roles, claims strategic agency, and enacts retribution
-
-<!-- Harmonised from gemma-wright.md -->
----
-name: Gemma Wright
-age: Not specified, but likely in her mid-30s
-role: Fiancée of Mark Davies, works at Oakridge Health Centre
-public_face: Gentle, well-mannered, unpretentious
-secret_life: Discovering and investigating Mark's hidden financial activities
-voice: Calm, observant, increasingly concerned and suspicious
-arc: Shifts from a trusting partner to a vigilant investigator, confronts the truth
-  about Mark's double life
-id: gemma-wright
----
-
-Raised in Solihull, met Mark in 2017, has two children with him
+Raised in Solihull, met Mark Davies at the Birmingham Botanical Gardens gala in 2017, and has two children with him: Leo (8) and Daisy (5). Engaged to Mark, her romantic life has shrunk to perfunctory Sunday logistics until an anomaly in Oakridge Health Centre's Controlled Drugs and FP10 prescription audit jolts her high-masking AuDHD mind awake.
 
 ## Definitive Edition Canonical Standing (Post-Book 1)
 - **Executive Managing Director** of Oakridge Health Centre (sole administrative & hiring authority; £50,000 unmonitored discretionary budget).
