@@ -34,7 +34,16 @@ secret_life: 'Psychological Reality: Severe executive burnout and acute impostor
 
   Romantic Starvation: Lost his bohemian Cambridge love Helena Sterling (1993–1996)
   to his father''s threat of disinheritance; trapped in a loveless, separate-wings
-  ''diplomatic treaty'' marriage to Lady Victoria Mountford (sexless since 2006).'
+  ''diplomatic treaty'' marriage to Lady Victoria Mountford (sexless since 2006).
+
+
+  Psychological Grounding (Therapeutic Surrender of Executive Authority): His submission
+  at The Sanctuary is dignified cognitive relief, not tawdry scandal—after sixty-hour
+  weeks maintaining aristocratic clinical composure and life-or-death governance,
+  being bound and commanded eliminates the exhausting self-monitoring of authority
+  (Cohen / Perel). Handing operational command of Oakridge Health Centre and a £3,000/month
+  independent retainer to Gemma extends this exact relief: willingly surrendering
+  institutional control to a woman whose competence and composure he trusts completely.'
 voice: 'Cadence & Speech: Crisp, clipped ruling-class Shrewsbury & Cambridge diction
   in public—dismissive wave of the hand, patrician formality. Behind closed dispensary
   doors, his composure cracks into raw, trembling candour and profound humility.
@@ -152,3 +161,14 @@ If those photographs reach Victoria, she will divorce me, freeze my estate, and 
 I am fifty-two years old, standing in my dispensary on a rainy Friday evening, looking at Gemma Lewis’s calm, slate-hazel eyes. She caught the deficit in the temazepam. She saw through my excuses like tissue paper.
 
 Gemma is not a fool. She knows I am bleeding, and she knows the wound is fatal. As I drive my Jaguar into the mist toward the rectory, my hands are gripping the steering wheel so hard the leather is creaking. The doctor has run out of prescriptions. And the blackmailers are waiting by the canal.
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Psychological & Psychosexual Directives
+- **Relief from Executive Self-Monitoring (*Collared: The Story of a Sir and Her Priest*, Melissa Cohen):** Depict Vance's submission with psychological dignity—as cognitive sanctuary from sixty hours a week of projecting infallible Royal College authority.
+- **High-Status Male Surrender (*Mating in Captivity*, Esther Perel):** Show the cultural friction of passivity for an aristocratic male executive alongside the profound emotional nurture of surrendering decision-making to a composed, fiercely competent woman.
+- **Institutional Parallel:** Mirror his erotic relief in his professional surrender to Gemma—delegating clinic governance and funding her independence without resentment once he sees she will not shame him.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: Collared Melissa Cohen giving up control submission no unnecessary expense of energy relief
+- RAG_QUERY: Esther Perel Mating in Captivity powerful man erotic domination respite from being in control passivity

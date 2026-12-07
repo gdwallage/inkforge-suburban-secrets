@@ -37,7 +37,18 @@ secret_life: 'Neurodivergent Architecture (AuDHD / High-Masking): Eight years of
 
 
   Hidden Power Base: Custodian of the cloned 18GB Hollis SQLite ledger on SSD LEX-01;
-  £3,000/month offshore Isle of Man retainer; £50,000 clinic discretionary budget.'
+  £3,000/month offshore Isle of Man retainer; £50,000 clinic discretionary budget.
+
+
+  Clinical & Tactical Grounding (Monotropism, Gestalt Perception & Reacher Tradecraft):
+  Her 22-momme Madame Vionnet emerald silk bodysuit is not merely erotic awakening—it
+  functions as compressive proprioceptive regulation (somatic armour dampening sensory
+  friction beneath NHS blouses). Her investigative edge stems from Bogdashina ''gestalt
+  perception'': perceiving foreground and background simultaneously without neurotypical
+  filtering, which makes misplaced FP10 serials or lock-brass micro-scratches glare
+  out immediately at the physiological cost of post-exertion sensory crashes. Operates
+  by ''look twice, act once''—mapping exits, optical sightlines, brass lock wear,
+  and lifestyle expenditure discrepancies before moving.'
 voice: 'Cadence & Speech: Dry, observant, razor-sharp understated British wit—ice-cold
   calm under threat where a quiet eyebrow raise or devastating sentence (''Sit down,
   Mark. From now on, you speak only when I ask you a question'') cuts deeper than
@@ -171,3 +182,17 @@ Raised in Solihull, met Mark Davies at the Birmingham Botanical Gardens gala in 
 - **Private Retainer:** £3,000/month (£36,000/year) off-the-books compliance retainer from *Vance Healthcare Consultancy Ltd* into an offshore Isle of Man Barclays Premier account insulated from Mark Davies.
 - **Master Evidence Asset:** Custodian of the cloned 18GB Hollis Syndicate SQLite database (`HOLLIS_DIGBETH_CENTRAL_LEDGER_2024-2026.sqlite`) on air-gapped aluminium SSD `LEX-01`.
 - **Sensory Talisman:** Madame Vionnet backless emerald-green silk plunge bodysuit; high-momme mulberry silk grounds her AuDHD nervous system; retreats to cool, dark spaces during acute sensory crashes.
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Psychological, Tactical & Literary Directives
+- **Compressive Tactile Regulation (*Autism and Being Monotropic*):** Treat Gemma's 22-momme silk plunge bodysuit and snug base layers as proprioceptive grounding against NHS fluorescent glare, clinic chatter, and domestic friction—not just aesthetic lingerie.
+- **Gestalt Perception (*Sensory Perceptual Issues in Autism and Asperger Syndrome*, Olga Bogdashina):** Show Gemma perceiving whole scenes and micro-anomalies simultaneously (unwashed grout, altered corporate margins, serial-number gaps) without automated neurotypical filtering, followed by mandatory quiet decompression.
+- **Spatial Tradecraft (*In Too Deep* & *Jack Reacher's Rules*, Lee Child):** Apply *"look twice, act once"*—before entering a room or confronting a suspect, Gemma maps exits, checks brass lock cylinders for key-scratch wear, and cross-checks lifestyle tells (hand-stitched driving loafers, untracked dining debits) against declared salary.
+- **Five-Stage Domestic Noir Agency (University of Nottingham / Samarawickrama):** Track her five-book progression cleanly: (1) Recognising victimhood → (2) Gender performance & masquerade → (3) Inversion of normative feminine/masculine behaviour → (4) Strategic agency → (5) Calculated retribution.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: Autism and Being Monotropic constriction clothing compression garments sensory regulation proprioceptive grounding
+- RAG_QUERY: Bogdashina gestalt perception sensory perceptual issues autism holistic detail overwhelm
+- RAG_QUERY: Lee Child In Too Deep look twice act once Jack Reacher rules lock scratches money outside salary
+- RAG_QUERY: domestic noir female protagonists five strategies victimhood gender performance masquerade inversion

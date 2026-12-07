@@ -28,7 +28,17 @@ secret_life: 'Psychological Reality: Chronically overworked and fiercely cynical
   her neck in Lloyd House car park, guiding her with unhurried authority in a Lichfield
   hotel) quiets Gemma''s racing AuDHD mind. By Books 4–5, discovers an exhilarating
   willingness to yield to Gemma''s emerging sovereign command in a switch-capable
-  partnership of equals.'
+  partnership of equals.
+
+
+  Operational & Relational Grounding (WMP High-Street Organised Crime & Safe Tactile
+  Dominance): Heads the regional High Street Organised Crime cell confronting the
+  NCA-estimated £1bn+ laundered annually through Midlands mini-marts, vape stores,
+  barber shops, and sweet shops—fueling her cynicism toward slow police bureaucracy
+  and immediate respect for Gemma''s forensic accounting. In intimacy, her unyielding
+  physical command offers Gemma''s hyper-vigilant AuDHD mind consensual relief from
+  overthinking (Lehmiller), sharply contrasted with Mark''s coercive abuse by deep
+  underlying tenderness, respect, and emotional safety.'
 voice: 'Cadence & Speech: Gravel-low, blunt, understated Black Country authority—zero
   tolerance for corporate bluster, laced with dry cop humour and low, husky intimacy
   behind closed doors (''You aren''t frozen anymore, Gemma'').
@@ -143,3 +153,15 @@ Chronic overwork, burdened by systemic issues
 ## Definitive Edition Visual & Career Canon
 - **Signature Appearance:** Broad-shouldered Black Country native, scuffed black leather biker jacket, short copper-auburn hair, and a **distinct silver scar tracking along her defined left jawline**.
 - **Role Progression:** Senior Investigating Officer, Regional Economic Crime & Major Investigation Team, West Midlands Police (later leading the Vice and Digital Exploitation Unit).
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Procedural & Intimacy Directives
+- **UK High-Street Organised Crime Realism (*Hope on the High Street*, GOV.UK / NCA):** Ground Croft's caseload in systemic Birmingham commercial laundering (£12bn UK criminal cash, ~£1bn via high-street fronts), explaining her exhaustion with suburban denial and bureaucratic drag.
+- **Consensual Surrender as Cognitive Relief (*Open: A Polyamory Memoir* / Dr. Justin Lehmiller):** Portray Croft's commanding physical presence—heavy steerhide jacket, steady voice, decisive touch—as giving Gemma's hyper-vigilant AuDHD brain permission to stop managing and drop into present-tense sensation.
+- **Protective Dominance vs. Coercive Control (*Best Lesbian Erotica 2007*):** Always anchor Croft's rough, authoritative physicality in unmistakable tenderness and protective devotion so her command is the polar opposite of Mark's diminishing control.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: National Crime Agency high street money laundering mini-marts barber shops vape stores cash
+- RAG_QUERY: Justin Lehmiller submission consensually removing choice relief anxious distracted sex
+- RAG_QUERY: Best Lesbian Erotica tenderness tone safe protected dominant queer intimacy

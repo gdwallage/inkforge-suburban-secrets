@@ -33,7 +33,18 @@ secret_life: 'Shadow Architect: Chief financial launderer for Darren Hollis''s c
   financial abuse and containment with Gemma: strict household allowance, hidden passwords,
   and silent, mechanical, lights-out five-minute monthly missionary sex. Alone in
   his study at 2 a.m., bites his nails to the quick amid indigestion tablets and hidden
-  nicotine lozenges.'
+  nicotine lozenges.
+
+
+  Clinical & Corporate Crime Grounding (Coercive Control, Financial Abuse & Ghost
+  Directors): Operates as a textbook practitioner of polite, administrative coercive
+  control (CPS framework / *Gas Light* Manningham prototype)—weaponising Gemma''s
+  neurodivergence by framing her forensic accuracy as ''exhaustion'', ''overstimulation'',
+  or ''early menopause'' to induce self-doubt. Practises calculated financial abuse
+  (not mere infidelity): enforcing a tight housekeeping allowance to deny Gemma exit
+  liquidity while installing straw/''ghost'' directors—including his indebted sister
+  Tanya—across eighteen high-street cash-intensive fronts beneath unfiled indemnity
+  deeds.'
 voice: 'Cadence & Speech: Smooth, defensive, status-anxious corporate jargon (''commercial
   acumen'', ''compliance restructuring'') that turns petulant, gaslighting, and panicky
   the instant Gemma stops complying.
@@ -162,3 +173,16 @@ She knows something. I don't know how, and I don't know how much. But as I smile
 - **Straw Directors:** Exploits his vulnerable younger sister **Tanya Davies** as nominee director of `14 High Street Vape Ltd`.
 - **Chloe Siphon:** Book 1 MacBook Touch ID extraction reveals Mark siphoned **£66,000** of Nurse Chloe Bennett's creator earnings (`VelvetNurse_UK`) into offshore Cyprus accounts (Nicosia/Limassol).
 - **Master Ledger Asset:** His backup MacBook holds 72 nominee shell directories and the 18GB Hollis SQLite database (`HOLLIS_DIGBETH_CENTRAL_LEDGER_2024-2026.sqlite`) cloned by Gemma onto `LEX-01`.
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Psychological & Financial Crime Directives
+- **Administrative Coercive Control (CPS Guidance / Deborah Philips, *Gaslighting: Domestic Noir*):** Keep Mark's control urbane, polite, and insidious rather than cartoonishly loud—disparaging Gemma's NHS salary, questioning household receipts, and framing financial monopoly as 'benevolent protection'.
+- **The *Gas Light* Dialogue Prototype (Patrick Hamilton / Deborah Philips):** Calibrate his defensive dialogue to induce an *"extraordinary confusion of mind"*—infantilising Gemma and attributing her accurate forensic catches to 'burnout', 'overstimulation', or 'early menopause'.
+- **Financial Abuse vs. Financial Infidelity (*Psychology Today UK*):** Emphasise that Mark's goal is leverage and dependency, not shame—keeping Gemma on a housekeeping allowance while siphoning £66,000 of Chloe's royalties offshore and taking unauthorised secondary mortgages.
+- **UK High-Street Ghost-Director Typology (Sayari Corporate Intelligence):** Ground Mark's laundering in Companies House vulnerabilities—commingling cash and card receipts across 18 high-street vape shops, car washes, and tanning salons fronted by straw directors under unfiled indemnity deeds.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: Gaslighting domestic noir coercive control Crown Prosecution Service Manningham confusion of mind
+- RAG_QUERY: financial infidelity versus financial abuse housekeeping allowance control dependence
+- RAG_QUERY: ghost directors shell companies UK high street mini-marts vape shops money laundering Sayari

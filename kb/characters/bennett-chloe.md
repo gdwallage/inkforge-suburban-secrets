@@ -40,7 +40,15 @@ secret_life: 'The Double Life (VelvetNurse_UK): Launched an anonymous private cr
   by Lumina Studios director Marcus Trent (Knowle townhouse, vintage champagne) into
   signing a predatory worldwide digital-likeness contract—now extorted for £20,000
   with ligature bruises hidden under her scrub cuffs and threats of NMC erasure within
-  48 hours (while Mark Davies secretly siphoned £66,000 of her earnings to Cyprus).'
+  48 hours (while Mark Davies secretly siphoned £66,000 of her earnings to Cyprus).
+
+
+  Legal & Coercive Grounding (Predatory Creator Contracts & Institutional Exploitation):
+  Exemplifies the intersection of NHS postgraduate nursing debt and coercive digital
+  exploitation (CPS coercive control / Modern Slavery Act dynamics). Lured into Lumina
+  Studios by seemingly legitimate creator agreements, she is trapped by perpetual
+  likeness rights, unconscionable £20,000 termination penalties drafted via Davies
+  Wealth Management, and weaponised threats of NMC fitness-to-practise reporting.'
 voice: 'Cadence & Speech: Soft, warm Birmingham/Kingstanding lilt that calms anxious
   patients; sharp, pragmatic, and fiercely resilient once pushed past breaking point.
 
@@ -131,3 +139,13 @@ I am twenty-seven years old, five-foot-seven, with natural honey-blonde hair tha
 ### 7. The Desperate Confession
 
 Standing in the clinic treatment room on Friday evening, purplish ligature bruises burning under her blue scrub cuffs, Gemma Lewis walks in to collect weekend clinical swabs, gently pulls back Chloe's sleeve, and looks into her eyes with cold, terrifying stillness: *"Who did this to you, Chloe?"* For the first time in six months, Chloe stops crying and tells her everything—realising her quiet practice manager is going to dismantle Marcus Trent.
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Legal & Psychological Directives
+- **Institutional Coercive Control (CPS Legal Guidance / Modern Slavery Act):** Frame Chloe's entrapment not as naive recklessness, but as systematic economic and reputational coercion—exploiting NHS debt, perpetual digital likeness clauses, unconscionable £20,000 exit fees, and threats to her NMC PIN.
+- **Agency Under Duress:** Show how she preserves clinical composure for patients on shift while physically manifesting the strain (tugging scrub cuffs, hyper-checking her phone) until Gemma breaks the legal snare.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: Crown Prosecution Service coercive behaviour exploiting resources depriving means independence escape
+- RAG_QUERY: modern slavery coercive contract digital exploitation unconscionable termination penalty

@@ -7,23 +7,33 @@ title: ''
 nickname: ''
 age: '46'
 role: Antagonist — Leader of the Hollis Syndicate
-public_face: 'Flashy Birmingham nightlife promoter and venue owner.
+public_face: 'Physical Presence & Commercial Front: Mid-40s, imposing, immaculately
+  tailored Birmingham leisure and property entrepreneur operating behind legitimate
+  hospitality groups, licensed gaming ventures, and Digbeth urban regeneration syndicates.
+  Projects smooth commercial respectability in council planning lobbies and VIP booths
+  at The Velvet Lounge, insulating himself beneath layers of corporate escrow and
+  professional enablers.'
+secret_life: 'Corporate Syndicate Architecture (UK National Risk Assessment 2025 Typology):
+  Boss of the Hollis Organised Crime Group, washing £12m+ annually through commercial
+  urban regeneration dockets, planning corruption, licensed gaming permits, and dozens
+  of high-street cash-intensive shell fronts managed by Mark Davies. Treats physical
+  violence strictly as an administrative tool of contract enforcement rather than
+  hot-headed street thuggery—making him a cold, institutional predator sharply differentiated
+  from Marcus Trent''s petty digital extortion.'
+voice: 'Cadence & Speech: Flat, measured Brummie authority dressed in commercial boardroom
+  vernacular (''margin'', ''escrow'', ''remedial action'')—chillingly calm when threatening
+  lethal consequences, with zero patience for amateurs or excuses.'
+arc: 'Book 1–2: Looming shadow financier behind Mark Davies''s Coleshill practice
+  and the Birmingham high-street shell network.
 
+  Book 3: Pressures Mark into an unauthorised second mortgage on Number 4 to fund
+  his Digbeth casino rezoning escrow.
 
-  Respected businessman'
-secret_life: 'Ruthless boss of The Velvet Lounge, unlicensed fight nights, regional
-  drug supply, and extortion.
+  Book 4: Confronted face-to-face by Gemma at The Velvet Lounge when £250k goes missing;
+  underestimates her forensic leverage.
 
-
-  Head of crime syndicate'
-voice: 'Charming menace, flat Brummie edge, zero patience for excuses.
-
-
-  Aggressive, calculating'
-arc: 'Untouchable underworld boss -> outmanoeuvred by Gemma using Mark''s own ledgers.
-
-
-  From businessman to criminal kingpin'
+  Book 5: Systematic financial dismantling via Gemma''s LEX-01 ledger handoff to NCA/WMP,
+  culminating in his entrapment in the flooded basement of Typhoo Wharf.'
 ---
 
 # Hollis, Darren
@@ -116,3 +126,13 @@ Relies on Mark's spreadsheets to stay invisible to HMRC and the NCA. Underestima
 
 ## Augmented (Design Brainstorm & Notes)
 Exploits legal and financial systems for criminal gain
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Organised Crime & Money Laundering Directives
+- **Corporate Shell Separation (*National Risk Assessment of Money Laundering and Terrorist Financing 2025*, GOV.UK):** Portray Hollis as a corporate racketeer who separates personal identity from criminal cash via legitimate leisure groups, Digbeth regeneration dockets, licensed gaming, and professional enablers like Mark Davies.
+- **Administrative Violence:** Contrast Hollis with Marcus Trent—Hollis does not trade in petty humiliation; he views intimidation and violence as cold balance-sheet enforcement.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: National Risk Assessment Money Laundering 2025 corporate structures conceal origin funds separation personal identity
+- RAG_QUERY: UK organised crime urban regeneration commercial property casino money laundering escrow RUSI

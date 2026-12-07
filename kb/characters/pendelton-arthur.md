@@ -36,7 +36,16 @@ secret_life: 'Nocturnal Identity (Midnight–4 a.m.): After his wife Evelyn''s d
 
   Nocturnal Surveillance: Sleepless in his unlit bay window with 8x42 German binoculars,
   a stopwatch, Colchester Student lathe, optical comparators, tubular lockpicks, and
-  custom RF jammers.'
+  custom RF jammers.
+
+
+  Engineering & Sensory Grounding (Algorithmic Toolmaking & Tactile Couture Dignity):
+  Applies algorithmic Jewellery Quarter precision to counter-surveillance—calculating
+  bay-window optical focal lengths, machining custom tubular lockpicks on his domestic
+  lathe to 3-micron SentrySafe tolerances, and logging vehicle movements across The
+  Wickets with mathematical rigour. His nocturnal wearing of his late wife Evelyn''s
+  emerald velvet and mid-century couture is rooted in sensory tactile precision (Gillberg)
+  and dignified grief; Gemma''s effortless acceptance seals his fierce technical loyalty.'
 voice: 'Cadence & Speech: Low, measured, courteous Warwickshire/West Midlands cadence
   steeped in aerospace engineering precision—speaks in tolerances, microns, and quiet
   understatement (''For the new firm, my dear''). Never melodramatic; fierce steel
@@ -167,3 +176,13 @@ She stood there in her dressing gown, looking down into the driveway, her postur
 They think an old widower across the road is blind. They don't know that my workshop has the tools, my binoculars have the optics, and my heart has nothing left to lose.
 
 If they come for that girl and her children, they will find that Arthur Pendelton is not just made of silk. He is made of Coventry steel.
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Technical & Psychological Directives
+- **Algorithmic Optical & Mechanical Tradecraft (*No Middle Name*, Lee Child):** Show Artie reading physical evidence like a binary engineering algorithm (yes/no/no/yes)—from optical focal lengths and RF interference to 3-micron brass tolerances on lathe-turned tubular picks.
+- **Sensory Precision & Dignified Couture (*A Guide to Asperger Syndrome*, Christopher Gillberg):** Ground Artie's nocturnal mid-century velvet and silk wardrobe in exact tactile, olfactory, and visual comfort intertwined with grief for Evelyn—treated with total respect and zero caricature.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: Lee Child No Middle Name examine arc ahead algorithm yes and no physical tracking
+- RAG_QUERY: Christopher Gillberg Guide to Asperger Syndrome perfect garment smoothness smell colour sensory comfort

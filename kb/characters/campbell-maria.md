@@ -46,7 +46,16 @@ secret_life: 'Philosophy of the Mop: Cleaning isn''t about dirt—it''s about ma
   & Shropshire weekends drinking dark rum—who taught her how detectives build evidence
   chains). Currently enjoys an unhurried, no-strings liaison with a charming Jamaican
   restaurateur in Digbeth: ''My bed is my kingdom, and nobody shares it unless they
-  bring peace, respect, and passion.'''
+  bring peace, respect, and passion.''
+
+
+  Operational Tradecraft Grounding (Forensic Domestic Reconnaissance & Material Culture):
+  Operates as an elite practitioner of domestic tradecraft using Reacher''s ''look,
+  don''t see; listen, don''t hear'' invisibility across Little Aston and Knowle executive
+  estates. Reads material culture and ''gaps'' in domestic routine—empty wardrobe
+  hangers, wiped-down skirting boards that should be dusty, fresh brass safe-scratch
+  marks, chemical residues (Solv-Strip Forty), and discarded blister packs—delivering
+  actionable leads long before police warrants.'
 voice: 'Cadence & Speech: Vivid, warm, sharp-tongued West Midlands & Handsworth Jamaican-British
   cadence—grounded, funny, completely unintimidated by posh accents or clinical hierarchy.
   Calls herself ''an editor of suburban chaos'' and sees through people instantly
@@ -166,3 +175,13 @@ Standing in Oakridge Health Centre on that rainy Friday, watching Dr. Vance swea
 This little town thinks it is so clean, so holy, with its golf clubs and charity bake sales. But beneath those manicured lawns, the soil is rotten. Gemma Lewis is waking up. She thinks she’s just an office manager fixing a stock error. She doesn't know yet that she’s a wolf who has spent seven years pretending to be a sheep.
 
 I’m going to stand beside her, hand her the tools, and show her how to clean house.
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Tradecraft & Observational Directives
+- **Social Invisibility (*Jack Reacher's Rules*, Lee Child):** Leverage affluent suburbanites' habit of treating cleaners as furniture—Maria observes lock scratches, wastebasket forensics, and sealed daytime study doors without ever breaking cover.
+- **Forensic Reading of 'Gaps' (*In Too Deep*, Lee Child):** Train Maria's dialogue and scene discoveries around *what is missing or unnaturally clean*—empty hangers, half-full drawers, missing corporate binders, hurriedly packed washbags, and chemical solvent residues.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: Jack Reacher rules look don't see listen don't hear lock scratches physical tells
+- RAG_QUERY: Lee Child In Too Deep gaps empty hangers half-full drawers spaces on bookshelves bare minimum

@@ -35,7 +35,15 @@ secret_life: 'The Legal Snare: Targets debt-burdened young female professionals 
 
 
   Syndicate Link: Lumina''s warehouse lease and offshore holding companies are structured
-  through Davies Wealth Management, tying Trent directly to Mark Davies.'
+  through Davies Wealth Management, tying Trent directly to Mark Davies.
+
+
+  Predator Typology Grounding (Digital Extortion vs. Corporate Syndicate): Sharply
+  contrasted with Darren Hollis''s commercial laundering—Trent is a predatory digital
+  operator who weaponises shame, modern media leverage, perpetual likeness contracts,
+  and legalistic threats of professional ruin (NMC/SRA/GDC reporting) against debt-burdened
+  young women, using Lumina Studios as a boutique exploitation mill tethered to Mark
+  Davies''s laundering infrastructure.'
 voice: 'Cadence & Speech: Soft-spoken, flattering, velvet-smooth Coventry/Birmingham
   charm that switches instantaneously to arctic, sadistic threat the moment a victim
   resists ("You leave when I say you leave, Chloe").
@@ -81,3 +89,13 @@ Trent is a smooth, predatory manipulator who understands the exact economic pres
 ### 4. The Showdown
 
 Trent underestimates Gemma Lewis. When Chloe Bennett turns to Gemma for help, Trent treats Gemma as an uneducated suburban housewife who can be easily intimidated. Gemma, Maria, and Artie execute an off-the-books counter-sting: Artie taps and jams the studio's wireless video transmission arrays, Maria extracts Trent’s physical safe files using master keys, and Gemma turns the unredacted ledgers over to DI Karen Croft, completely annihilating Trent’s legal defence and sending him to prison on charges of blackmail, fraud, and coercive control.
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Psychological & Legalistic Predator Directives
+- **Digital Shame Weaponisation (CPS Coercive Control / Predator Hierarchy):** Differentiate Trent sharply from Darren Hollis—where Hollis launders millions through commercial property, Trent preys on individual debt and professional shame using weaponised IP contracts, hidden studio capture, and threats of regulatory destruction.
+- **False Legitimacy:** Open every recruitment beat with flattering, velvet-smooth boutique-agency polish before snapping to arctic legalistic cruelty the instant a woman attempts to exit.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: coercive control digital exploitation image-based abuse threats humiliation predatory contract
+- RAG_QUERY: National Risk Assessment Money Laundering 2025 corporate structures commercial front exploitation
