@@ -33,7 +33,7 @@ status: open
 
 ## Act III: The Trap & The Flight (`15`–`20`)
 - [x] `15-the-red-herring-collapses`: Have arresting officers cite the **£3,000 cash envelope** in Vance's glovebox (plus forged phone link) alongside the door-knocker DNA.
-- [ ] `16-the-library-stakeout`: Ground the fast police raid by having Croft reference a **mutual-aid tactical squad** already staged in central Birmingham, heightening urgency around Kingsley's Digbeth casino planning docket.
+- [x] `16-the-library-stakeout`: Ground the fast police raid by having Croft reference a **mutual-aid tactical squad** already staged in central Birmingham, heightening urgency around Kingsley's Digbeth casino planning docket.
 - [ ] `17-croft-in-the-shadows`: Deepen Gemma's interior monologue after Croft cups her neck on Level -2 (desiring the officer investigating her fiancé's circle), and have Croft explain why the **NCA** needs primary paper while ordering Vance's **Section 47** release.
 - [ ] `18-the-office-search`: Have Gemma cap the optical **smoke detector** with a **clinical latex glove** before burning Vance's extortion prints in the metal bin, and sharpen the shock of seeing Davies Wealth Management stationery on Chloe's file.
 - [ ] `19-the-airport-intercept`: Add visceral physical detail to Cross's Gate 54 arrest (shredded hands from Minworth **sheet-piling**, stagnant canal smell under his new M&S coat) alongside his body-worn camera confession.
