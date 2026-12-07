@@ -29,7 +29,7 @@ status: open
 - [x] `11-the-stolen-pad-trail`: Explicitly name **`14 High Street Vape Ltd`** alongside Tanya Davies as the EPS routing/delivery destination linking into NCA-watched nominee shells.
 - [x] `12-the-second-mobile-rings`: Ensure the Digbeth caller explicitly delivers the **Friday midnight Typhoo Wharf arson** threat (`noon` ledger deadline at the Post Office) while Mark breathes inches away outside the tweed-smelling cloakroom.
 - [x] `13-maria-s-discovery`: Specify the **365nm UV torch** illuminating the **European size 43** five-stud Gommino heel print in *Solv-Strip Forty* residue and fleet-yellow crowbar paint transfers on the forced wall-safe.
-- [ ] `14-the-partner-s-escrow`: Explicitly state the **£400,000** figure on Barclays Corporate Escrow Account `9941-B` alongside Cross's A38/Minworth canal sighting.
+- [x] `14-the-partner-s-escrow`: Explicitly state the **£400,000** figure on Barclays Corporate Escrow Account `9941-B` alongside Cross's A38/Minworth canal sighting.
 
 ## Act III: The Trap & The Flight (`15`–`20`)
 - [ ] `15-the-red-herring-collapses`: Have arresting officers cite the **£3,000 cash envelope** in Vance's glovebox (plus forged phone link) alongside the door-knocker DNA.
