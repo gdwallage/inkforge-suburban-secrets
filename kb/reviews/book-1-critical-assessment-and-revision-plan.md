@@ -41,6 +41,6 @@ status: open
 
 ## Act IV: Climax & Domestic Fracture (`21`–`24`)
 - [x] `21-the-grateful-partner`: Vance formalises the £3,000/mo *Vance Healthcare Consultancy Ltd* Isle of Man retainer and Chloe's Band 7 promotion *(all markers present in current draft)*.
-- [ ] `22-the-mask-slips-at-home`: **High Priority:** Re-arm Mark's coercive intelligence — have him subtly probe unexplained **Skoda mileage** or a moved study folder over Veuve Clicquot, forcing Gemma into sharp misdirection before her icy refusal.
+- [x] `22-the-mask-slips-at-home`: **High Priority:** Re-arm Mark's coercive intelligence — have him subtly probe unexplained **Skoda mileage** or a moved study folder over Veuve Clicquot, forcing Gemma into sharp misdirection before her icy refusal.
 - [ ] `23-the-laptop-breakthrough`: **High Priority:** Add an active **two-factor authentication (2FA)** push to Mark's iPhone that Gemma must intercept alongside his sleeping Touch ID thumb to clone `LEX-01` (`72` nominee shells).
 - [ ] `24-the-awakening`: Explicitly review **Marcus Trent** and **Lumina Studios** inside the recovered Chloe Bennett dossier during the dark kitchen tea scene to lock the launchpad into *Book 2: Camera Shy*.
