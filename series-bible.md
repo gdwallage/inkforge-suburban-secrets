@@ -26,6 +26,23 @@ Crucially, Gemma's cognitive awakening is inseparable from her psychosexual blos
 
 ---
 
+## 1A. Four Interlocking Narrative & Operational Engines
+
+The five-book narrative architecture is driven by four grounded clinical, psychological, tactical, and statutory engines (full source citations and `pgvector` tracking in [series-bible-plot-augmentation-report.md](kb/research/series-bible-plot-augmentation-report.md) and [vector-rag-coverage-checklist.md](kb/research/vector-rag-coverage-checklist.md)):
+
+1. **The Cognitive & Predictive Engine (*Autism and the Predictive Brain*, Peter Vermeulen):**
+   - Gemma's breakthroughs are never lucky hunches. Because the autistic predictive brain weights sensory input above prior assumptions and treats every prediction error in absolute rather than relative terms, minor discrepancies neurotypical colleagues dismiss as clerical noise—missing FP10 serial leaves in Book 1, a £250,000 balance deviation in Book 4—register as unignorable system faults she is biologically compelled to trace to their origin.
+2. **The Autonomic & Co-Regulation Engine (*Reframe Your Thinking Around Autism*, Holly Bridges & Stephen W. Porges):**
+   - **Eight-Year Domestic Freeze:** Gemma's pre-series inertia is chronic dorsal vagal immobilisation (protective shutdown) inside a controlling, low-dopamine relationship—not emotional laziness.
+   - **Ventral Vagal Ignition with DI Karen Croft:** Croft's unhurried posture, steady Black Country cadence, and commanding, grounding touch signal absolute safety to Gemma's hyper-scanning nervous system, pulling her out of survival shutdown into sharp analytical and erotic engagement.
+3. **The Domestic Differentiation & Sensual Crucible Engine (*Passionate Marriage*, David Schnarch & *Come Together*, Emily Nagoski):**
+   - **Breaking Emotional Fusion (Schnarch):** Mark controls Number 4 by infecting Gemma with his status anxiety. In Book 1, Chapter 22, stepping back from Mark's celebratory intimacy is Gemma's decisive act of differentiation—when one partner begins to control herself, the poorly differentiated partner feels completely out of control, triggering Mark's escalating panic across Books 2–4.
+   - **Dual Control Model (Nagoski):** Mark's perfunctory touch, domestic checklists, financial secrecy, and condescension slammed Gemma's neurological brakes down. Working with Croft, wearing 22-momme silk as proprioceptive grounding, and claiming intellectual equality removes domestic threat cues and floods her accelerator—making pleasure an act of personal sovereignty.
+4. **The Tactical Tradecraft & Macro-Syndicate Engine (*Jack on a Wire*, UKFIU/POCA 2002, Modern Slavery Act 2015, NRA 2025):**
+   - Clandestine investigations follow strict kinetic and spatial tradecraft (viaduct freight-train acoustic masking, CCTV optical cones, 365nm UV forensic swabbing, lock-scratch reading) set against verified UK economic crime topologies (18–84 nominee shell entities, automated SAR asset freezes, scorched-earth healthcare billing fraud, and Birmingham's 19th-century canal hydrology).
+
+---
+
 ## 2. Comprehensive Character Dossiers & Psychosexual Dynamics
 
 ### 2.1 Gemma Lewis — The Accidental Strategist & Awakening Dominant
@@ -79,6 +96,22 @@ Crucially, Gemma's cognitive awakening is inseparable from her psychosexual blos
 | **Book 3** | *A Taste for Deception* | Murder of corrupt council planning officer Arthur Kingsley at the Patels' private retreat (*Highfields Hall*). | Mentored by Sunita in adult pleasure; passionate off-grid hotel tryst with Croft in Lichfield; rush of psychological command. | Seizes household finances; openly defies Mark; sexual confidence makes her a happier mother. |
 | **Book 4** | *A Domestic Arrangement* | Midnight firebombing of Artie's house on The Wickets over £250,000 missing from Mark's boot; uncovering workplace embezzlement (Elena). | Ends engagement and casts Mark out; uninhibited trysts with Croft; experiments with active command and dominance. | Fiercely shields Leo & Daisy from their father's downfall; establishes a joyful, secure single-mother home. |
 | **Book 5** | *Clean Hands, Dirty Money* | Hollis Syndicate scorched-earth arson plot in Digbeth (*Typhoo Wharf* / *The Velvet Lounge*) to frame Oakridge Health Centre for fraud. | Fully self-actualised; sexually sovereign; switch-capable authority; seeded potential as an independent dominant queen. | Leaves NHS; launches *Campbell & Lewis Solutions* with Maria; thrives as autonomous woman and devoted mother. |
+
+### 3A. Book-by-Book Deep Structural & Procedural Augmentations
+
+| Volume | Narrative Engine | Core Forensic / Tactical / Statutory Anchor |
+| :--- | :--- | :--- |
+| **Book 1: *The Clean Slate*** | Forensic Chemistry & Gated Paranoia | Arthur Cross's industrial cleaner (*Solv-Strip Forty*, a quaternary ammonium compound) leaves persistent conductive salt rings on terracotta tiles; Maria's **365nm UV torch** illuminates Cross's five-stud Tod's Gommino heel print, linking the scene to the Aston depot and clearing Dr. Vance. Roger Sterling's push for a controversial **Little Aston estate gating petition** explains both his covert late-night drop-offs and Artie Pendelton's nocturnal log documenting municipal covenant breaches. |
+| **Book 2: *Camera Shy*** | Digital Coercion & Kinetic Infiltration | Marcus Trent's 40-page *Lumina Studios* contract (perpetual likeness indemnities, unconscionable £20,000 exit penalty, NMC blackmail) is dismantled as statutory coercive exploitation under the **Modern Slavery Act 2015**, exposing Davies Wealth Management's lease complicity. Gemma, Maria, and Artie time their Aston Lichfield Road reconnaissance to **scheduled rail-viaduct freight trains** (masking acoustic rhythm), map CCTV optical cones against brickwork, and deploy Artie's RF jammer from an acoustic dead zone beneath the bridge. |
+| **Book 3: *A Taste for Deception*** | Corporate Assassination & Consensual Sanctuary | Council Planning Officer Arthur Kingsley's death at *Highfields Hall* is a premeditated electrocution: an **armoured SWA cable's copper earth core** cleanly severed with wire strippers and **RCD protection bypassed** to turn the ornamental pond into a lethal circuit. *The Gilded Circle* (Dev & Sunita Patel) is portrayed with Kleinplatz dignity—Venetian masks, explicit consent protocols, vetted check-in tokens—deepening Gemma's bond with Sunita and catalysing her off-grid Lichfield hotel tryst with Croft. |
+| **Book 4: *A Domestic Arrangement*** | Asymmetric Finance & Sovereign Eviction | Gemma restructures Mark's £250,000 cash deficit across 84 nominee shells and confronts Darren Hollis at *The Velvet Lounge* with proof that harming Mark will trigger automated transaction-velocity **Suspicious Activity Reports (SARs)** under **POCA 2002 / MLR 2017** and instant **UKFIU** freezes across Hollis's entire high-street network. Mark's eviction from Number 4 is executed with legal finality: sole-equity deed of separation, luggage on the gravel, British Standard Euro-cylinder lock change, and a taxi receipt. |
+| **Book 5: *Clean Hands, Dirty Money*** | Scorched-Earth Fraud & Canal Hydrology | Facing NCA interdiction, Hollis's corrupted IT contractors inject fraudulent NHS pharmaceutical billing codes into Oakridge Health Centre's software to frame Dr. Vance and Gemma while arsonists rig *Typhoo Wharf*. Trapped in the sub-basement, Gemma uses Maria's structural schematics to trip the **Victorian flood-control sluice lever beneath Lock 4**, flooding the passage with three feet of canal water to extinguish fuel lines and trap Hollis behind an iron grate until Croft's armed response unit breaches without a shot fired. |
+
+### 3B. Strategic Series Bridge: Launching Book Two (*Camera Shy*)
+
+1. **Book 1 Canonical Climax:** Gemma secures her £3,000/month independent Isle of Man retainer, Executive Managing Director authority at Oakridge Health Centre, the cloned 18GB Hollis SQLite database on `LEX-01` SSD, and Chloe Bennett's NMC blackmail dossier from Thornton's legal vault.
+2. **Book 2 Inciting Incident (48 Hours Later):** Marcus Trent escalates threats against Chloe following Digbeth wharf disruption; Chloe arrives at clinic with ligature bruising on her wrists from an enforced streaming rig; Gemma reviews Lumina's 40-page contract, uncovers Davies Wealth Management's leases, and moves into the spare bedroom—permanently severing domestic intimacy with Mark.
+3. **The Urban Shift (Aston & Birmingham Creative Quarter):** The narrative widens from manicured Little Aston cul-de-sacs into the industrial Lichfield Road corridor, introducing kinetic warehouse tradecraft, viaduct acoustic timing, RF counter-surveillance, and heightened physical tension with DI Karen Croft on night-time stakeouts.
 
 ---
 

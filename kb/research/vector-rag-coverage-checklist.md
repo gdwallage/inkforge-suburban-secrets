@@ -31,7 +31,19 @@ last_checked: pending
 | `[ ]` Pending | *Open: A Polyamory Memoir* (quoting Dr. Justin Lehmiller) | Rachel Krantz / Justin Lehmiller | `croft-karen`, `lewis-gemma` | `TBD` | Consensual surrender as cognitive relief for anxious/AuDHD minds |
 | `[ ]` Pending | *Best Lesbian Erotica 2007* | Anthology | `croft-karen`, `lewis-gemma` | `TBD` | Tenderness & safety inside dominant queer intimacy |
 | `[ ]` Pending | *A Guide to Asperger Syndrome* | Christopher Gillberg | `pendelton-arthur` | `TBD` | Sensory tactile precision & dignified mid-century couture |
-| `[ ]` Pending | *National Risk Assessment of Money Laundering and Terrorist Financing 2025* | GOV.UK / HM Treasury & Home Office | `hollis-darren`, `trent-marcus` | `TBD` | Corporate shell separation & urban regeneration laundering |
+| `[ ]` Pending | *National Risk Assessment of Money Laundering and Terrorist Financing 2025* | GOV.UK / HM Treasury & Home Office | `hollis-darren`, `trent-marcus`, Book 5 | `TBD` | Corporate shell separation, urban regeneration & scorched-earth healthcare billing fraud |
+| `[ ]` Pending | *Autism and the Predictive Brain: Absolute Thinking in a Relative World* | Peter Vermeulen | `lewis-gemma`, Series Bible (Books 1 & 4) | `TBD` | Prediction errors treated as absolute informational signals |
+| `[ ]` Pending | *Reframe Your Thinking Around Autism: How the Polyvagal Theory and Brain Plasticity Help Us Make Sense of Autism* | Holly Bridges & Stephen W. Porges | `lewis-gemma`, `croft-karen`, Series Bible | `TBD` | Dorsal vagal domestic freeze vs. ventral vagal co-regulation with Croft |
+| `[ ]` Pending | *Passionate Marriage: Keeping Love and Intimacy Alive in Committed Relationships* | David Schnarch | `lewis-gemma`, `davies-mark`, Series Bible (Books 1–4) | `TBD` | Emotional fusion, differentiation & marital crucible |
+| `[ ]` Pending | *Come Together: The Science (and Art!) of Creating Lasting Sexual Connections* | Emily Nagoski | `lewis-gemma`, `croft-karen`, Series Bible | `TBD` | Dual Control Model (domestic brakes vs. sovereign accelerator) |
+| `[ ]` Pending | *Jack on a Wire: Hunting Lee Child's Jack Reacher* | Lee Child / commentary | `lewis-gemma`, `campbell-maria`, Book 2 | `TBD` | Viaduct acoustic masking, CCTV optical cones & warehouse perimeter tradecraft |
+| `[ ]` Pending | *Magnificent Sex: Lessons from Extraordinary Lovers* | Peggy Kleinplatz | `patel-dev`, `patel-sunita`, `lewis-gemma`, Book 3 | `TBD` | Consensual lifestyle sanctuary protocols (*The Gilded Circle*) |
+| `[ ]` Pending | *Safe Management of Medicines and Clinical Environments* (QAC / 365nm UV Forensics) | NHS Guidance & Forensic Protocols | Book 1 (`campbell-maria`, `lewis-gemma`) | `TBD` | *Solv-Strip Forty* QAC salt rings & Tod's Gommino UV heel print |
+| `[ ]` Pending | *Gates plan for millionaires' Little Aston private estate thrown out* | Birmingham Live | Book 1 (`sterling-roger`, `pendelton-arthur`) | `TBD` | Little Aston gating petition & municipal covenant friction |
+| `[ ]` Pending | *Modern Slavery Act 2015 Statutory Guidance* | UK Home Office | Book 2 (`bennett-chloe`, `trent-marcus`) | `TBD` | Debt bondage, perpetual likeness indemnities & coercive restraint |
+| `[ ]` Pending | *Submerged Electrical Equipment & Earthing Bypass Guidance* (BS 7671 / RCD) | Health and Safety Executive (HSE) | Book 3 (`kingsley-arthur`, `lewis-gemma`) | `TBD` | Severed SWA armoured earth core & lethal ornamental pond sabotage |
+| `[ ]` Pending | *Proceeds of Crime Act 2002 (POCA) / MLR 2017 / Suspicious Activity Reports (SARs)* | UK Financial Intelligence Unit (UKFIU) | Book 4 (`lewis-gemma`, `hollis-darren`, `davies-mark`) | `TBD` | Automated transaction-velocity alerts & instant nominee account freezes |
+| `[ ]` Pending | *Birmingham Canal Navigation & Urban Regeneration Hydrology* (Lock 4 Sluices) | Canal & River Trust / GCSE Geography Archives | Book 5 (`lewis-gemma`, `hollis-darren`) | `TBD` | Victorian flood-control sluices beneath Typhoo Wharf / Lock 4 |
 
 ## How to Verify & Refresh This Checklist Later
 
