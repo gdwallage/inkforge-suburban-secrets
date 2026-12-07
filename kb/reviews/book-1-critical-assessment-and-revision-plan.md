@@ -14,7 +14,7 @@ status: open
 ---
 
 ## Act I: The Crack in the Facade (`01`–`06`)
-- [x] `01-the-running-balance`: Confirm Mark's phone call subtly probes a small joint-account debit (e.g., £42 pharmacy/household spend) to seed financial surveillance alongside the Friday 4:00 p.m. ICB deadline (already present).
+- [ ] `01-the-running-balance`: Confirm Mark's phone call subtly probes a small joint-account debit (e.g., £42 pharmacy/household spend) to seed financial surveillance alongside the Friday 4:00 p.m. ICB deadline (already present).
 - [ ] `02-the-sunday-obligation`: Ensure Mark's 5-minute lights-out missionary routine and Gemma's somatic dissociation contrast sharply with the burner-phone vibration in the cloakroom.
 - [ ] `03-the-prescription-audit`: Explicitly log missing FP10 serial batch `OAK-8840`–`OAK-8879` and Brenda Higgins's forged initials on the dispensary key sign-out sheet; stage a tense encounter with sweating, panicked Arthur Cross in squeaking Tod's Gommino loafers (and seed Cross/Mark buying matching pairs at the Mailbox).
 - [ ] `04-the-cleaning-network`: Add a brief Tod's Gommino / *Solv-Strip Forty* supply-chain detail alongside Sterling's locker extortion list and Cross's panic.
