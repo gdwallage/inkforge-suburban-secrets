@@ -1,5 +1,5 @@
 ---
-id: dev-sunita-patel-regulars
+id: character-patel-sunita--character-regulars
 from_type: character
 from_id: patel-sunita
 relation: personal_bond

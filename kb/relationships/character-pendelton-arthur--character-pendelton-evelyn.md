@@ -1,5 +1,5 @@
 ---
-id: artie-pendelton-evelyn
+id: character-pendelton-arthur--character-pendelton-evelyn
 from_type: character
 from_id: pendelton-arthur
 relation: personal_bond

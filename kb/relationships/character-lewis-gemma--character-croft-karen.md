@@ -1,5 +1,5 @@
 ---
-id: gemma-lewis-di-karen-croft
+id: character-lewis-gemma--character-croft-karen
 from_type: character
 from_id: lewis-gemma
 relation: personal_bond

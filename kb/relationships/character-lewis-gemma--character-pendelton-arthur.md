@@ -1,5 +1,5 @@
 ---
-id: gemma-lewis-arthur-artie-pendelton
+id: character-lewis-gemma--character-pendelton-arthur
 from_type: character
 from_id: lewis-gemma
 relation: personal_bond

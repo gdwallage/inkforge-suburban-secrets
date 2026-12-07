@@ -1,5 +1,5 @@
 ---
-id: maria-campbell-dr-vance
+id: character-campbell-maria--character-vance-julian
 from_type: character
 from_id: campbell-maria
 relation: personal_bond

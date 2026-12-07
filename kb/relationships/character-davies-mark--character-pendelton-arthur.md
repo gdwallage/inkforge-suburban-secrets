@@ -1,5 +1,5 @@
 ---
-id: mark-davies-artie-pendelton
+id: character-davies-mark--character-pendelton-arthur
 from_type: character
 from_id: davies-mark
 relation: personal_bond

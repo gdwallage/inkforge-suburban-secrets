@@ -1,5 +1,5 @@
 ---
-id: artie-pendelton-julian-marsh
+id: character-pendelton-arthur--character-marsh-julian
 from_type: character
 from_id: pendelton-arthur
 relation: personal_bond

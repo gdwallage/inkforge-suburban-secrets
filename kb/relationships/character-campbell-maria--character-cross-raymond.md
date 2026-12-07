@@ -1,5 +1,5 @@
 ---
-id: maria-campbell-raymond-cross
+id: character-campbell-maria--character-cross-raymond
 from_type: character
 from_id: campbell-maria
 relation: personal_bond

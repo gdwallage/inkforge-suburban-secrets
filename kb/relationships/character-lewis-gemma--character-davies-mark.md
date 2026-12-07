@@ -1,5 +1,5 @@
 ---
-id: gemma-lewis-mark-davies
+id: character-lewis-gemma--character-davies-mark
 from_type: character
 from_id: lewis-gemma
 relation: personal_bond

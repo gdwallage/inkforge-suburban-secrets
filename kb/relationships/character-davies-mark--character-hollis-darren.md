@@ -1,5 +1,5 @@
 ---
-id: mark-davies-darren-hollis
+id: character-davies-mark--character-hollis-darren
 from_type: character
 from_id: davies-mark
 relation: personal_bond

@@ -1,5 +1,5 @@
 ---
-id: dr-julian-vance-mistress
+id: character-vance-julian--character-mistress
 from_type: character
 from_id: vance-julian
 relation: personal_bond

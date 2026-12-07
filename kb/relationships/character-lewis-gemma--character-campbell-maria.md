@@ -1,5 +1,5 @@
 ---
-id: gemma-lewis-maria-campbell
+id: character-lewis-gemma--character-campbell-maria
 from_type: character
 from_id: lewis-gemma
 relation: personal_bond
