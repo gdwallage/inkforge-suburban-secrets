@@ -13,19 +13,19 @@ active_secrets:
 
 # Chapter 7: The Copper with the Scars
 
-Wednesday morning at Oakridge Health Centre began not with the gentle, predictable rumble of the central heating, but with the sudden, metallic shriek of rain tyres braking hard over the wet gravel of the clinic’s perimeter. The air, normally a faint, sterile blend of disinfectant and boiled cabbage from the kitchen, was thick with the smell of cold rain and diesel.
+Wednesday morning at Oakridge Health Centre began not with the predictable rumble of the central heating, but with the sudden, metallic shriek of rain tyres braking hard over the wet gravel of the clinic’s perimeter. The air, usually a faint, sterile blend of disinfectant and boiled cabbage from the kitchen, was thick with the smell of cold rain and diesel.
 
-At seven-forty-five, Gemma Lewis stood in the dispensary safe room. The room was a small, cool vault of reinforced steel and regulated order, a perfect microcosm of the administrative discipline she desperately clung to. She was double-checking the destruction manifest under Waste Exemption T28 that she had forced Dr. Julian Vance to countersign on Tuesday afternoon. The paperwork was immaculate, a perfect, satisfying cascade of numbers. In crisp black ink, four hundred serialized FP10 blanks—numbers B-905400 through B-905799—were officially recorded as quarantined, denatured, and pulped following an acute water ingress incident caused by a ruptured central radiator pipe.
+At seven-forty-five, Gemma Lewis stood in the dispensary safe room. It was a small, cool vault of reinforced steel and regulated order, a fortress of administrative discipline. She was double-checking the destruction manifest under Waste Exemption T28 that she had forced Dr. Julian Vance to countersign on Tuesday afternoon. The paperwork was immaculate, a perfect, satisfying cascade of numbers. In crisp black ink, four hundred serialized FP10 blanks—numbers B-905400 through B-905799—were officially recorded as quarantined, denatured, and pulped following an acute water ingress incident caused by a ruptured central radiator pipe.
 
-To an outside NHS auditor, this was a tidy piece of administrative hygiene, a bureaucratic footnote easily tucked away in the quarterly compliance report.
+To an outside NHS auditor, this was just tidy administrative hygiene, a bureaucratic footnote tucked away in the quarterly compliance report.
 
-To Gemma’s high-masking, hyper-systemizing brain, however, every single digit on the page was a tripwire. The missing quantity didn't matter; the *system* had been breached. The clean line of the ledger, the perfect alignment of the stamps, was a fragile illusion she had to maintain.
+To Gemma, however, every single digit on the page was a tripwire. The missing quantity didn't matter; the *system* had been breached. The clean line of the ledger, the perfect alignment of the stamps, was a fragile illusion she had to maintain.
 
-Beneath the tailored charcoal cigarette trousers and the high-neck ivory silk blouse, the emerald plunge bodysuit clung to her ribs like a second, living skin. She had worn it three days running now, a habit born of a deep, subconscious need for structure. She had rinsed the delicate Chantilly lace by hand in lukewarm water each night while Mark slept in the master bedroom, hanging it behind her spare room wardrobe door. The cool, persistent, subtle friction of the lace against her breasts acted as a cognitive grounding line, a highly specific sensory input that cut straight through the morning static and the dull, persistent hum of domestic anxiety. It was a rigid, beautiful system she could control, a small pocket of non-negotiable order in the sprawling chaos of her marriage and the wider world.
+Beneath the tailored charcoal cigarette trousers and the high-neck ivory silk blouse, the emerald plunge bodysuit clung to her ribs like a second skin. She had worn it three days running now, a habit born of a deep, subconscious need for structure. She had rinsed the delicate Chantilly lace by hand in lukewarm water each night while Mark slept in the master bedroom, hanging it behind her spare room wardrobe door. The cool, persistent, subtle friction of the lace against her breasts acted as a cognitive grounding line, a highly specific sensory input that cut straight through the morning static and the dull, persistent hum of domestic anxiety. It was a rigid, beautiful system she could control, a small pocket of non-negotiable order in the sprawling chaos of her marriage and the wider world.
 
 Through the dispensary wall, the front automatic glass doors of the health centre slid open with an abrupt, pneumatic hiss.
 
-The footsteps that followed were heavy, measured, and entirely lacking in the hesitant shuffle of a patient looking for the appointment check-in touchscreen. They struck the polyflor linoleum with the deliberate, heel-first cadence of state power, the sound echoing unnervingly in the morning silence.
+The footsteps that followed were heavy, measured, and entirely lacking in the hesitant shuffle of a patient looking for the appointment check-in touchscreen. They struck the polyflor linoleum with the deliberate, heel-first rhythm of authority, the sound echoing unnervingly in the morning silence.
 
 Gemma slipped the destruction folder into the lower drawer of the fireproof filing cabinet, turned the key, and stepped out into the administrative corridor, her spine locking into its practiced, professional neutrality.
 
@@ -35,9 +35,9 @@ The first was a young plainclothes detective constable—perhaps twenty-six, cle
 
 The second was Detective Inspector Karen Croft.
 
-In the stark, 4000-Kelvin daylight glare of the clinic’s fluorescent strip tubes, Croft looked even larger and more uncompromising than she had under the rain-swept floodlights of Wayside Drive. Her black leather biker jacket hung open over a charcoal cotton crew-neck; her scuffed black Chelsea boots were planted twenty inches apart on the linoleum, dripping road water onto the floor. The boots looked utterly out of place in the polished, aspirational environment of Oakridge Green.
+In the stark daylight glare of the clinic’s fluorescent strip tubes, Croft looked even larger and more uncompromising than she had under the rain-swept floodlights of Wayside Drive. Her black leather biker jacket hung open over a charcoal cotton crew-neck; her scuffed black Chelsea boots were planted twenty inches apart on the linoleum, dripping road water onto the floor. The boots looked utterly out of place in the polished, aspirational environment of Oakridge Green.
 
-Her copper-auburn hair was cropped short, still beaded with morning drizzle, framing a weathered, formidable face. The scar beneath her left jawline—a jagged, two-inch silver thread dating back to a riot shield split in Handsworth twenty years ago—stood out sharply against her pale, freckled skin like a poorly healed battle map.
+Her copper-auburn hair was cropped short, still beaded with morning drizzle, framing a weathered, formidable face. The scar beneath her left jawline—a jagged, two-inch silver thread dating back to a riot shield split in Handsworth twenty years ago—stood out sharply against her pale, freckled skin.
 
 Croft wasn't looking at the infection-control posters or the CQC rating plaque. Her sharp, dark amber eyes were sweeping the corridor ceiling, taking in the dome security cameras, the fire exit sightlines, and the reinforced keypad access door leading to the consulting rooms. She looked less like a police officer and more like a surveyor of weaknesses.
 
@@ -46,10 +46,6 @@ Behind the reception desk, Brenda, the relief receptionist, had frozen with the 
 "Can I... can I help you?" Brenda managed, the words brittle with suburban alarm.
 
 Croft didn't acknowledge Brenda. She moved past the desk, her gaze flicking to Gemma, who was now standing perfectly still near the filing cabinet. As Gemma adjusted the collar of her ivory silk blouse, the faint, rich emerald fabric of her undergarment was momentarily visible, a deep splash of colour against the pale silk and the dull, utilitarian grey of the surrounding office. Croft noticed it instantly, a quick, predatory flicker of acknowledgement that lasted less than a second, registering the contrast between the fragile, expensive silk and the rugged, rain-soaked leather of her own jacket.
-
-Croft reached into her jacket pocket and pulled out a thick leather warrant card wallet, flicked it open with a single, decisive snap of her wrist. She didn't ask for permission. She pressed the official Section 19 PACE evidence preservation notice against the glass of the reception hatch, the stamp and authority of the document hitting the glass like a physical blow.
-
-"Lewis, Gemma," Croft stated, her voice low, gravelly, and utterly devoid of regional pleasantries. "We're here about the inventory discrepancy. Tell me everything you know about the FP10 pads and the Schedule 2 drugs."
 
 Croft reached into her jacket pocket and pulled out a thick leather warrant card wallet, flicked it open with a single, decisive snap of her wrist. She didn't ask for permission. She pressed the official Section 19 PACE evidence preservation notice against the glass of the reception hatch, the stamp and authority of the document hitting the glass like a physical blow.
 
