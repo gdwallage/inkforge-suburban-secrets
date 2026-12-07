@@ -3,17 +3,25 @@ id: highfields-hall
 name: Highfields Hall (Staffordshire)
 parent_id: ''
 location_type: Estate
-lighting_kelvin: 2200K (Crystal Chandeliers) / Moonlit Stone
-atmosphere: '1765 Palladian country manor in golden Bath ashlar stone set in 45 acres
-  of Capability Brown parkland screened by mature lime, beech, and sweet chestnut
-  trees (14 miles north of Birmingham near Lichfield). Inside: 42×20ft Long Drawing
-  Room with 14ft Rococo gilded plasterwork, carnauba-waxed Parquet de Versailles oak,
-  birch log fire, and gilded pier glasses.'
+lighting_kelvin: 3000K (Warm Interior/Natural Daylight)
+atmosphere: The atmosphere is one of formal, restrained grandeur. The acoustics are
+  highly reverberant within the stone halls, contrasting with the muffled quiet of
+  the surrounding woodland. The dominant smells are damp earth, aged stone, and the
+  faint, sweet scent of mature oak and chestnut foliage.
 secrets_here: Private country retreat for Dev & Sunita Patel's 'The Gilded Circle'
   (60 masked regional elites). Sunken Italianate garden holds the 32ft octagonal stone
   ornamental pond (Triton fountain) with a 240V 1.5HP submersible aerator whose RCD
   was bypassed with a copper slug and SWA cable surgically slit to electrocute Arthur
   Kingsley in Book 3.
+where_it_is: Highfields Hall, Staffordshire. The estate is set deep within the rural
+  landscape, accessed via a long, winding drive bordered by mature woodland. It is
+  a large, isolated country manor house, surrounded by extensive private parkland.
+appearance: The main structure is a symmetrical Palladian manor built from golden
+  Bath ashlar stone. It features a nine-bay frontage dominated by a colossal central
+  Ionic portico and a carved mythological pediment. The grounds include a circular
+  gravel carriage drive leading into 45 acres of Capability Brown parkland, defined
+  by lime, beech, and sweet chestnut belts. The interior spaces are high-ceilinged,
+  featuring original plasterwork and heavy timber beams.
 ---
 
 # Highfields Hall (Staffordshire — The Gilded Circle Retreat)

@@ -3,16 +3,25 @@ id: the-sanctuary
 name: The Sanctuary (Frederick Street)
 parent_id: jewellery-quarter
 location_type: Building
-lighting_kelvin: 2000K (Tungsten Amber) / Red Neon
-atmosphere: 'Three-storey Victorian red-brick building housing an active 3rd-generation
-  silversmith frontage (Frederick & Sons Metal Finishing — smells of polishing rouge
-  and paraffin). Nine feet below pavement: 1880s vaulted Staffordshire blue-brick
-  cellars lined in 50mm acoustic rockwool, held at 21°C, smelling of saddle soap,
-  beeswax, Spanish cedarwood, and clean sweat.'
+lighting_kelvin: 3500K (Controlled Industrial)
+atmosphere: The air is cool and still, maintaining a consistent 21°C. The acoustics
+  are completely dampened, creating a profound silence that isolates the space from
+  the street noise above. The scent is a mix of old damp stone, polished metal, and
+  industrial dust, maintained under low, focused lighting.
 secrets_here: Biometric airlock behind 'Staff Only - Ear Protection Required' door
   leads to an exclusive members-only switch and fetish dungeon used by regional judges,
   senior police, and Dr. Julian Vance (submissive prie-dieu station behind the second
   vaulted arch).
+where_it_is: The Sanctuary is located within a three-storey Victorian industrial building
+  on Frederick Street, Birmingham's Jewellery Quarter. The ground floor is occupied
+  by a working metal finishing workshop, while the subterranean entrance is accessed
+  via a discreet, dog-legged brick stairwell.
+appearance: The exterior is constructed of deep red Victorian industrial brickwork,
+  featuring arched sash windows and terracotta lintels. The subterranean levels consist
+  of 1880s barrel-vaulted cellars built from dark Staffordshire blue brick. The interior
+  vault walls are lined with black acoustic cloth covering 50mm high-density rockwool,
+  contrasting sharply with the exposed, heavy timber access door and the reinforced
+  steel blast door.
 ---
 
 # The Sanctuary (Jewellery Quarter, Frederick Street)

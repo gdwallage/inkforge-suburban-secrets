@@ -3,14 +3,25 @@ id: oakridge-health-centre
 name: Oakridge Health Centre
 parent_id: oakridge-green
 location_type: Building
-lighting_kelvin: 4000K (Fluorescent Cool White)
-atmosphere: 1998 PFI single-storey NHS primary care clinic serving 12,000 patients.
-  Red wire-cut brick, blue Welsh slate roof, high-set privacy windows, Polyflor mottled
-  grey vinyl flooring, 36 NHS teal bolted chairs, dry antiseptic and paper dust.
+lighting_kelvin: 4000K (Cool Fluorescent/LED Clinical)
+atmosphere: The atmosphere is sterile and regulated, characteristic of an NHS GP practice.
+  The lighting is consistently bright and cool, creating minimal shadows. Acoustics
+  are dominated by the low hum of HVAC systems and the muffled sounds of street traffic.
+  Everyday smells include industrial disinfectant, stale coffee, and old paper files.
 secrets_here: Interior keycard-locked Dispensary Safe Room with BS 2881 Burton Controlled
   Drugs safe (Diamorphine, Morphine, OxyContin, Temazepam), chained bound ink CD Register,
   DOOP T28 denaturing kits, and stolen FP10 prescription pads (batch OAK-8840–OAK-8879);
   Dr. Vance's 12L stainless steel pedal bin holding the Sanctuary extortion note.
+where_it_is: Number 4 The Wickets, Sutton Coldfield, West Midlands. It is a low-rise,
+  single-storey civic clinic situated on a quiet residential road, adjacent to the
+  kerb and pavement of a typical suburban street. The approach is via a small, asphalt-paved
+  staff parking area at the rear.
+appearance: The building is a 1998 PFI structure constructed primarily of red wire-cut
+  facing brick with dark mortar. It features a pitched roof clad in blue Welsh slate
+  and is punctuated by high-set, low-emissivity aluminium double glazing. Internally,
+  the layout is functional, comprising patient bays, treatment suites, and a reinforced
+  dispensary safe room. Floors are typically linoleum or industrial carpet, with tiled
+  reception areas.
 ---
 
 # Oakridge Health Centre

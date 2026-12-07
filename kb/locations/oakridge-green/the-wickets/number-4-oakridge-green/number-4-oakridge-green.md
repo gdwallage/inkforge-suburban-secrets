@@ -3,17 +3,27 @@ id: number-4-oakridge-green
 name: Number 4 The Wickets (Davies-Lewis Residence)
 parent_id: the-wickets
 location_type: Building
-lighting_kelvin: 2700K (Warm LED Chandelier) / 2200K (Street Sodium)
-atmosphere: '2004 Neo-Georgian five-bay detached executive home in warm red Stourbridge
-  Flemish-bond brick, stone quoins, classical pedimented portico, glossy black six-panel
-  door. Inside: high-gloss ivory porcelain hallway tiles that make leather footsteps
-  click loudly, cold Calacatta gold quartz kitchen island, and heavy slate-blue velvet
-  master bedroom curtains.'
+lighting_kelvin: 3500K (Controlled Interior Lighting)
+atmosphere: The atmosphere is one of controlled affluence and quiet domesticity. The
+  acoustics are dampened by thick carpet and high-quality joinery, resulting in a
+  hushed, formal environment. The air carries the faint, clean smell of polished wood
+  and expensive, low-VOC cleaning products, typical of a meticulously maintained,
+  modern home.
 secrets_here: '1) Downstairs Cloakroom: unregistered matte-black Nokia 105 burner
   phone (O2 PAYG) hidden inside the viscose lining of Mark''s black cashmere overcoat.
   2) Mark''s Locked Study (Union 3-lever mortice deadlock): Phoenix Fortress SS1182K
   Grade 1 safe hidden behind a false bookcase drawer holding £40,000 in banded £20
   notes, 3 variant passports, 6 Kingston IronKey USBs, and Curdworth/Aston shell seals.'
+where_it_is: A high-specification, detached residence located in an affluent suburban
+  area, likely near Stourbridge or a similar West Midlands commuter belt location.
+  It sits on a quiet, tree-lined cul-de-sac, set back from the main pavement by a
+  low stone wall.
+appearance: The building is a Neo-Georgian executive residence, constructed from warm
+  red Stourbridge facing bricks laid in Flemish bond. The symmetrical five-bay facade
+  is accented by contrasting stone quoins and features a classical pedimented portico
+  supporting a glossy black, six-panel timber door. Interior spaces feature high ceilings,
+  polished hardwood flooring, and large white-painted timber sash windows, contrasting
+  with the modern, minimalist lines of the open-plan kitchen and island.
 ---
 
 # Number 4 The Wickets (The Davies-Lewis Residence)

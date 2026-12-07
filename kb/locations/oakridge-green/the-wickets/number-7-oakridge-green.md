@@ -3,12 +3,12 @@ id: number-7-oakridge-green
 name: Number 7 The Wickets (Arthur Pendelton's Residence)
 parent_id: the-wickets
 location_type: Building
-lighting_kelvin: 2400K (Warm Lamps) / Moonlight through Vintage Lace
-atmosphere: 1968 four-bedroom modernist detached house in dark brown Ibstock facing
-  brick, first-floor cedar gable cladding, and deep horizontal eaves. Inside shifts
-  from lavender sachet, beeswax, dry silk, and rosewater cold cream (Dressing Suite)
-  to Houghton cutting oil, mineral spirits, lithium grease, and 18°C chilled cast
-  iron (Precision Workshop).
+lighting_kelvin: 3500K (Overcast/Interior Tungsten) / 4000K (Workshop Fluorescent)
+atmosphere: The atmosphere is heavy and contained, dominated by the smell of aged
+  cedar, dust, and dried linseed oil from the workshop. Acoustics are sharp; the concrete
+  floors amplify footsteps and the clatter of tools. The light quality is often diffused
+  by the deep eaves, giving the interiors a muted, slightly sepia tone, even when
+  daylight is present.
 secrets_here: '1) Bay Window Observation Post: 5-facet bay behind semi-opaque cream
   lace with Carl Zeiss Jena Jenoptem 8x50W binoculars, split-second stopwatch, and
   handwritten registration logs watching Number 4. 2) Vintage Dressing Suite: Singer
@@ -16,6 +16,15 @@ secrets_here: '1) Bay Window Observation Post: 5-facet bay behind semi-opaque cr
   the emerald silk-velvet evening gown. 3) Precision Tooling Workshop: Colchester
   Student 1800 lathe, Baty R14 optical projector, Rigol oscilloscope & RF frequency
   sweep generator.'
+where_it_is: A detached modernist residence located in a quiet, established suburban
+  cul-de-sac near Sutton Coldfield, West Midlands. The property sits back from the
+  pavement, bordered by mature, dense hedgerows and a low brick retaining wall.
+appearance: The house is a 1968 modernist structure, characterized by dark brown Ibstock
+  facing brickwork and severe, deep horizontal eaves. The first-floor gables feature
+  contrasting, weathered cedar cladding. Internally, the ground floor exhibits rectilinear
+  geometry, with original polished concrete floors, dark timber window frames, and
+  exposed structural beams. The dining room features heavy, dark walnut panelling,
+  while the workshop is dominated by steel workbench surfaces.
 ---
 
 # Number 7 The Wickets (Arthur Pendelton's Residence)

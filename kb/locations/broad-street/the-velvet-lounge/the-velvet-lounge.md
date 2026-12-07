@@ -3,16 +3,25 @@ id: the-velvet-lounge
 name: The Velvet Lounge
 parent_id: broad-street
 location_type: Building
-lighting_kelvin: 1800K (Crimson / Magenta & Cyan Neon)
-atmosphere: 'Monolithic 1970s black vitreous-enamel commercial building on the Broad
-  Street / Ladywood fringe under a 10ft magenta-and-cyan neon script sign. Ground
-  floor: crimson-and-black Wilton carpets smelling of spilled vodka-Red Bull, synthetic
-  vanilla, and dry ice. Upper executive suite: brutalist Nero Marquina black marble
-  luxury.'
+lighting_kelvin: 2500K (Deep Red/Magenta) mixed with 6500K (Cool Cyan) from stage
+  truss
+atmosphere: The atmosphere is heavy and deliberately opulent, defined by low, saturated
+  light and high contrast. Acoustics are dampened by heavy velvet and carpet but punctuated
+  by the mechanical hum of DMX lighting trusses. The air carries a persistent, complex
+  scent of aged leather, expensive tobacco smoke, and industrial cleaning agents.
 secrets_here: Windowless 8×10ft Shadow Server Room behind mirrored acoustic panelling
   on the VIP mezzanine housing a 42U APC NetShelter rack with 3 off-grid Dell PowerEdge
   R740 Linux servers reconciling cash-skimming across Mark Davies's 84 high-street
   shell companies; Darren Hollis's one-way-glass executive suite.
+where_it_is: Situated on the boundary of Broad Street and the industrial fringe of
+  Ladywood, Birmingham. It is a stark, monolithic structure adjacent to modern glass
+  office towers, creating a visual clash between old industrial grit and new corporate
+  slickness.
+appearance: The building is a severe 1970s concrete-framed monolith, clad entirely
+  in matte black vitreous enamel panels. The interior features a low-ceilinged, geometrically
+  rigid layout dominated by deep burgundy faux-leather horseshoe booths separated
+  by smoked-acrylic dividers. The ground floor includes a raised circular stage, floored
+  with crimson and black Wilton carpeting, supported by polished brass poles.
 ---
 
 # The Velvet Lounge (Broad Street Border)
