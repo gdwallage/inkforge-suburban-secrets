@@ -13,27 +13,32 @@ blurb: Discrepancies in the Schedule 2 Controlled Drugs register and forty stole
   Campbell into Birmingham's criminal underworld.
 ---
 
-# Book 1: The Clean Slate — Definitive 24-Chapter Blueprint
+# Book 1: The Clean Slate — Deep Narrative & Structural Architecture
 
-- **Setting:** Oakridge Health Centre; Number 4 The Wickets; "The Laurels" on Wayside Drive; Library of Birmingham; Lloyd House; Birmingham Airport.
-- **Core Mystery:** Discrepancies in the Schedule 2 Controlled Drugs register and forty stolen FP10 prescription pads (batch OAK-8840–OAK-8879) coincide with the fatal staircase fall of property magnate Roger Sterling.
-- **B-Plot:** Mark's burner phone discovered; secondary shadow ledger & 18GB SQLite database (`LEX-01`) extracted; Digbeth wharf fire.
-- **Sensual Arc:** Stale missionary routine; Madame Vionnet emerald silk bodysuit; electric friction with DI Karen Croft.
-- **Agency & Standing:** Breaks domestic denial; meets Friday 4:00 p.m. ICB audit; elevated to Executive Managing Director with £50k discretionary limit and £3,000/mo Isle of Man retainer.
+- **Logline:** When missing clinic Controlled Drugs and stolen FP10 prescription pads collide with the suspicious fall of a wealthy golf club captain, an overlooked surgery manager and an observant cleaner uncover a suburban blackmail circuit.
+- **Setting:** Oakridge Health Centre; Number 4 The Wickets; "The Laurels" on Wayside Drive; Great Western Arcade; Library of Birmingham; Lloyd House; Birmingham Airport.
+- **Core Theme:** The illusion of suburban safety; breaking emotional denial.
 
-## Act I: The Crack in the Facade (Chapters 1–6)
-- **Chapter 01: The Running Balance** *(POV: Gemma Lewis · Heat: 2/5)*
-  - Gemma unpacks her Madame Vionnet emerald silk plunge bodysuit, reflecting on her sensory masking and eight years of domestic stasis. The desk calendar marks the Integrated Care Board (ICB) Annual Audit deadline for Friday at 4:00 p.m. Mark calls from his car, subtly questioning household expenditures.
+## Thematic & Structural Matrix
+- **A-Plot Mystery:** Discrepancies in the Schedule 2 Controlled Drugs register (200 tablets of temazepam) and forty stolen FP10 prescription pads (`OAK-8840`–`OAK-8879`) collide with the fatal staircase fall of neighbourhood blackmailer Roger Sterling.
+- **B-Plot Domestic Layer:** Gemma notices micro-discrepancies in Mark’s behaviour: an unexplained burner phone in his overcoat lining, hidden corporate balance sheets, and an 18GB SQLite syndicate ledger (`LEX-01`).
+- **Cognitive/AuDHD Beat:** Gemma is jolted out of domestic brain fog when a Controlled Drugs audit number fails to match a paper batch manifest; hyperfocus engages.
+- **Sensual/Erotic Beat:** Stale, lights-out monthly missionary routine with Mark; Gemma buys her first Madame Vionnet emerald silk plunge bodysuit in the Great Western Arcade; electric initial friction with DI Karen Croft in the surgery interview room.
+- **Motherhood Anchor:** Packing Leo’s lunchbox, soothing Daisy after a nightmare, and maintaining the illusion of calm while her marriage fractures.
+
+## Act I: The Inciting Discrepancy (Chapters 1–6)
+- **Chapter 01: The Running Balance** *(POV: Gemma Lewis · Heat: 1/5)*
+  - Friday evening Controlled Drugs audit at Oakridge Health Centre. Gemma catches a 200-tablet temazepam deficit; Dr. Julian Vance panics and scrawls an irregular margin note. Maria Campbell presents a torn extortion letter from Vance's wastebasket referencing *The Sanctuary*. Gemma drives home to The Wickets, seeing Artie in his window and Mark on his laptop.
 - **Chapter 02: The Sunday Obligation** *(POV: Gemma Lewis · Heat: 1/5)*
-  - Routine Monday morning audit in the surgery safe room. Gemma discovers forty serialised FP10 prescription pad leaves missing (batch OAK-8840 through OAK-8879). Relief receptionist Brenda Higgins's forged initials appear on the key log.
+  - Sunday morning domestic reality. Mark initiates their routine monthly sex: silent, mechanical, five minutes in the dark. Gemma stares at the ceiling feeling completely disconnected from her body. Later, while folding laundry in the cloakroom, she hears Mark’s unregistered burner phone vibrate inside his overcoat.
 - **Chapter 03: The Prescription Audit** *(POV: Gemma Lewis · Heat: 1/5)*
-  - Gemma and Mark attend the regional property developer gala at the Custard Factory. Gemma encounters a sweating, panicked Arthur Cross, noticing his new Tod’s Gommino loafers squeaking on wet floorboards. Mark and Cross joke about buying matching pairs at the Mailbox.
+  - Monday morning at Oakridge Health Centre. Gemma runs an electronic cross-reference on serialised NHS prescription forms (FP10s) and discovers forty blank leaves missing from the reserve stationery vault (batch `OAK-8840`–`OAK-8879`). Nurse Chloe Bennett arrives looking exhausted and evasive.
 - **Chapter 04: The Cleaning Network** *(POV: Gemma Lewis · Heat: 1/5)*
-  - Roger Sterling falls to his death down the grand gallery staircase at 'The Laurels' on Wayside Drive. Gemma notes Sterling's vintage Jaguar on axle stands in the garage with a hexagonal steel tyre lever missing from the tool board. Mark returns home late with warm engine ticking and wet trousers.
-- **Chapter 05: The Silk Talisman** *(POV: Gemma Lewis · Heat: 1/5)*
-  - At 2:00 a.m., Gemma investigates Mark’s Chippendale bureau, discovering a hidden floor safe behind a plinth kickboard and catching the glow of an unregistered burner phone LED.
-- **Chapter 06: The Fall at Wayside Drive** *(POV: Maria Campbell · Heat: 1/5)*
-  - Maria Campbell reveals evidence from cleaning 'The Laurels': the butler's pantry floor was scrubbed with Solv-Strip Forty, an industrial quaternary chemical supplied exclusively to Sterling & Cross Commercial Maintenance.
+  - Maria invites Gemma to join her on an evening commercial clean at Little Aston Golf Club. Maria shows Gemma how wealthy men leave paper behind: Roger Sterling’s private locker contains a list of local professionals with handwritten cash figures beside their names, including Dr. Vance and a council surveyor.
+- **Chapter 05: The Silk Talisman** *(POV: Gemma Lewis · Heat: 2/5)*
+  - Gemma visits a boutique lingerie shop in the Great Western Arcade in Birmingham and buys a backless Madame Vionnet emerald-green silk plunge bodysuit. She wears it beneath her high-necked work blouse the next morning; the compressive sensory friction against her skin awakens her dormant nerves.
+- **Chapter 06: The Fall at Wayside Drive** *(POV: Maria Campbell / Gemma Lewis · Heat: 1/5)*
+  - Sirens echo down Roman Road. Roger Sterling is found dead at the foot of his mahogany staircase at 'The Laurels' on Wayside Drive, his neck broken. DI Karen Croft arrives to seal the crime scene.
 
 ## Act II: The Institutional Grip (Chapters 7–14)
 - **Chapter 07: The Copper with the Scars** *(POV: Gemma Lewis · Heat: 2/5)*
