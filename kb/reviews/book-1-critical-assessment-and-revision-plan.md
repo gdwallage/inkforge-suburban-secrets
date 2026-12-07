@@ -22,7 +22,7 @@ status: open
 - [x] `06-the-fall-at-wayside-drive`: Foreshadow the missing hexagonal steel tyre lever from Sterling's Jaguar E-Type tool rack at 'The Laurels', note *Solv-Strip Forty* requires an Aston commercial trade depot account, and show Mark arriving home around 11:30 p.m. with a hot ticking engine and damp trouser cuffs.
 
 ## Act II: The Institutional Grip (`07`–`14`)
-- [ ] `07-the-copper-with-the-scars`: Ensure Croft presents a formal **Section 19 PACE** evidence preservation notice and notices the silk collar beneath Gemma's cardigan against her rain-soaked steerhide leather presence.
+- [x] `07-the-copper-with-the-scars`: Ensure Croft presents a formal **Section 19 PACE** evidence preservation notice and notices the silk collar beneath Gemma's cardigan against her rain-soaked steerhide leather presence.
 - [ ] `08-the-interview-room-clash`: Deepen Gemma's post-interview AuDHD sensory crash by having her press her forehead against cool porcelain/tiles in the locked supply cupboard to regulate her breathing after defending the `T28` certificate.
 - [ ] `09-the-neighbour-s-log`: Pin Artie's black-saloon timestamp (`Monday, 9:42 p.m.`), pair the tubular lockpick handover with **three-micron tolerance** Jewellery Quarter machining insight, and anchor the scene with Harveys Bristol Cream sherry.
 - [ ] `10-the-confession-in-the-dispensary`: Have Dr. Vance initially deploy patrician arrogance before collapsing onto the stool beside rattling steel ampoule trays and confessing the £5,000/month Sanctuary extortion.
