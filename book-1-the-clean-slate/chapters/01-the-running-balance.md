@@ -34,9 +34,11 @@ Vance exhaled, a sharp, ragged sound that cracked the sterile hush of the room. 
 
 "We are not notifying the ICB over twenty bloody sleeping tablets!"
 
-The snap in his voice hit the tiled walls like a gunshot. Vance caught himself instantly, pulling his shoulders back, his jaw tightening until the tendon in his neck stood out like cord. When he spoke again, the veneer of patronizing warmth was back in place, thin as tracing paper.
+The snap in his voice hit the tiled walls like a gunshot. Vance caught himself instantly, pulling his shoulders back, his jaw tightening until the tendon in his neck stood out like cord. When he spoke again, the veneer of patronising warmth was back in place, thin as tracing paper.
 
 "Gemma, look at me. I've been Senior Partner here for fourteen years. I brought you into this practice. You know the pressure we're under with the autumn re-accreditation. We do not need auditors crawling over our stockroom over a rounding error on a terminal home call. Adjust the balance as a clerical variance. I will sign the counter-entry personally."
+
+Gemma glanced past his shoulder at the wall-mounted desk calendar beside the dispensary door. Next Friday, 4:00 p.m., was circled in red ink: **Birmingham and Solihull Integrated Care Board (ICB) — Comprehensive Annual Clinical Governance & Controlled Drugs Inspection**. Seven days. Beneath her high-necked clinical cardigan, she felt the snug, continuous compression of her twenty-two-momme Madame Vionnet emerald silk bodysuit against her ribs—the invisible somatic anchor keeping her nervous system tethered so she wouldn't dissociate under the glare of his authority.
 
 Gemma looked down at the ruled parchment.
 
@@ -44,7 +46,9 @@ To anyone else, it was just ink on paper. But to Gemma's mind, numbers were phys
 
 Yet the moment an anomaly appeared—a sequence that failed, an impossible date, an unaccounted-for gap in the ledger—the fog burned away. Her pulse quickened. The dopamine hit was sharp, cold, and electric.
 
-The blue ink of entry forty-two was shaky. The stroke on the '2' had a hesitation mark, where the ballpoint had rested on the paper long enough to bleed into the fiber. Julian Vance hadn't written this in a hurry between clinical consultations. He had written it while his hand was trembling.
+The blue ink of entry forty-two was shaky. The stroke on the '2' had a hesitation mark, where the ballpoint had rested on the paper long enough to bleed into the fibre. Julian Vance hadn't written this in a hurry between clinical consultations. He had written it while his hand was trembling.
+
+As she leaned over to check the lower shelf before closing the steel door, her eyes caught a second anomaly: the reserve stationery drawer inside the safe was unlocked, and the crisp brown paper band around Batch OAK-8840 through OAK-8879 of serialised blank FP10 prescription pads had been torn cleanly in half. She made a mental note to run a full electronic stationery reconciliation first thing Monday morning.
 
 "Initial the margin, then," she said quietly, stepping back just enough to re-establish the boundary between them. "State 'reconciled against emergency stock voucher.' But I need the physical counter-foil in the tray before eight a.m. Monday, Julian. If it isn't there when the dispensary opens, I will log the incident with the CDAO. I have to protect my registration, and I have to protect the practice."
 
@@ -62,7 +66,7 @@ Gemma stood by the reception desk, looking out through the reinforced acoustic g
 
 The voice came from the doorway of consulting room one.
 
-Maria Campbell leaned against the painted timber jamb, holding a microfiber flat-mop in one hand and a spray bottle of hospital-grade surface disinfectant in the other. She wore her royal blue Sparkle & Shine tabard over black leggings, her gold hoop earrings catching the pale strip lighting. Her dark, almond-shaped eyes were steady, warm, and entirely unbothered by the clinical silence.
+Maria Campbell leaned against the painted timber jamb, holding a microfibre flat-mop in one hand and a spray bottle of hospital-grade surface disinfectant in the other. She wore her royal blue Sparkle & Shine tabard over black leggings, her gold hoop earrings catching the pale strip lighting. Her dark, almond-shaped eyes were steady, warm, and entirely unbothered by the clinical silence.
 
 "He's running late for dinner," Gemma said, gathering the day's FP10 prescription manifests into the leather courier pouch.
 
@@ -74,11 +78,11 @@ Gemma smiled faintly, letting the heat of the mug seep through her cold fingerti
 
 Gemma paused, the mug halfway to her mouth. "What's that supposed to mean?"
 
-Maria walked around the counter, pulling off her yellow rubber gloves with a sharp, latex snap. Her expression shifted from playful banter to something focused, assessing. For fifteen years, Maria had cleaned the executive residences of Oakridge Green—the four-story detached houses hidden behind the electric wrought-iron gates on Roman Road and Wayside Drive—along with the clinic, the dental surgery, and the boutique financial offices down at the business park. She knew the texture of the town better than the local vicar.
+Maria walked around the counter, pulling off her yellow rubber gloves with a sharp, latex snap. Her expression shifted from playful banter to something focused, assessing. For fifteen years, Maria had cleaned the executive residences of Oakridge Green—the four-storey detached houses hidden behind the electric wrought-iron gates on Roman Road and Wayside Drive—along with the clinic, the dental surgery, and the boutique financial offices down at the business park. She knew the texture of the town better than the local vicar.
 
 "You think because people have five-bedroom houses and gravel drives, they sleep at night?" Maria asked, leaning over the laminate desk, lowering her voice. "People hire cleaners because they want the dust gone. But dust is just dead skin, Gemma. What they really leave behind is paper."
 
-Maria reached into the deep front pocket of her tabard and withdrew a folded square of heavy, cream-colored vellum. She laid it flat on the desk between them.
+Maria reached into the deep front pocket of her tabard and withdrew a folded square of heavy, cream-coloured vellum. She laid it flat on the desk between them.
 
 It was an envelope, unsealed, torn roughly along the gummed flap. The address had not been written by hand; the letters had been cut from a printed magazine and glued across the front: Dr. J. Vance, Oakridge Health Centre. Private & Confidential.
 
@@ -90,7 +94,7 @@ Gemma stared at it. Her administrative training flared instinctively. "Maria, we
 
 Gemma’s heart gave a heavy, irregular thud. She set the tea down. With careful fingers, she eased the single sheet of paper out of the vellum sleeve.
 
-It was not a long letter. It was printed on standard twenty-pound copier paper from a cheap inkjet printer.
+It was not a long letter. It was printed on standard 80gsm A4 copier paper from a cheap inkjet printer.
 
 Julian,
 The Sanctuary was very accommodating last Thursday night, wasn't it? The leather harness suits your posture. Your wife thinks you were attending the BMA regional symposium in Nottingham.
@@ -120,7 +124,7 @@ The drive home to The Wickets took twelve minutes through the creeping Staffords
 
 Oakridge Green at six in the evening was a study in affluent silence. The road curved past century-old Scots pines and dense, dark banks of rhododendrons that swallowed the sound of the traffic from the motorway. Every property was detached, set back behind sweeping tarmac or golden pea gravel, illuminated by soft amber uplighters nestled in the bark mulch.
 
-Gemma turned her modest estate car into the mouth of the cul-de-sac. Number 4 sat at the curve: neo-Georgian red brick, white portico, detached double garage, and a lawn that had been edged with mathematical perfection. It was the life she and Mark had spent eight years building—the mortgage, the private nursery fees, the weekend garden center trips, the shared calendar on their phones.
+Gemma turned her modest estate car into the mouth of the cul-de-sac. Number 4 sat at the curve: neo-Georgian red brick, white portico, detached double garage, and a lawn that had been edged with mathematical perfection. It was the life she and Mark had spent eight years building—the mortgage, the private nursery fees, the weekend garden centre trips, the shared calendar on their phones.
 
 Across the tarmac, at Number 7, the bay window was unlit.
 
@@ -136,7 +140,7 @@ Gemma sat in the dark car for a long moment, watching her home.
 
 Inside, her children—Leo, who was eight and obsessed with building virtual railways, and Daisy, who was five and still wanted to sleep with the landing light on—would be at the kitchen island, dipping fish fingers into ketchup while Mark half-watched them over the rim of his laptop.
 
-Mark Davies, Independent Financial Advisor. The man who complained if the grocery bill exceeded two hundred pounds a week, who insisted on reviewing every utility tariff, who gave her a monthly domestic allowance transferred neatly into a joint account marked Household Expenses.
+Mark Davies, Independent Financial Advisor. The man who complained if the grocery bill exceeded two hundred pounds a week, who insisted on reviewing every utility tariff, who gave her a monthly domestic allowance transferred neatly into a joint account marked Household Expenses. Only two nights ago, when she had mentioned a discrepancy in the practice invoices, he had cupped her cheek with practised gentleness and murmured, "Gemma, darling, don't get overstimulated by clinic paperwork again. You know how your mind magnifies small things when you're tired."
 
 Gemma reached for her handbag on the passenger seat. As she lifted it, her fingers brushed against the leather compartment of Mark’s spare car keys that she had picked up from the surgery desk earlier that week.
 
