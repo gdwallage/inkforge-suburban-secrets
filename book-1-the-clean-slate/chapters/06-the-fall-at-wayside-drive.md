@@ -1,6 +1,6 @@
 ---
 chapter_number: 6
-title: The Cleaner's Ledger
+title: The Fall at Wayside Drive
 pov: Maria Campbell
 tone: Suburban Noir / Forensic Clue
 heat_level: 1

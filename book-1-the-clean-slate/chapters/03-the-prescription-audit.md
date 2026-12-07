@@ -1,6 +1,6 @@
 ---
 chapter_number: 3
-title: The Gala in Digbeth
+title: The Prescription Audit
 pov: Gemma Lewis
 tone: Suburban Noir / Dark Comedy
 heat_level: 1

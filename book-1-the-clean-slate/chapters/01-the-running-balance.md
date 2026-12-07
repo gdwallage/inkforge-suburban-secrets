@@ -1,6 +1,6 @@
 ---
 chapter_number: 1
-title: The Silk in the Drawer
+title: The Running Balance
 pov: Gemma Lewis
 tone: Domestic Noir / Sensory Grounding
 heat_level: 2

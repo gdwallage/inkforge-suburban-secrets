@@ -1,6 +1,6 @@
 ---
 chapter_number: 5
-title: The Locked Study
+title: The Silk Talisman
 pov: Gemma Lewis
 tone: Suspense / Domestic Thriller
 heat_level: 1

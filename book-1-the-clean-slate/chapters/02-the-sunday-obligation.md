@@ -1,6 +1,6 @@
 ---
 chapter_number: 2
-title: The Missing Blanks
+title: The Sunday Obligation
 pov: Gemma Lewis
 tone: Procedural Realism / AuDHD Focus
 heat_level: 1

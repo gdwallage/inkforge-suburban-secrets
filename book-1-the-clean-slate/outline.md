@@ -22,17 +22,17 @@ blurb: Discrepancies in the Schedule 2 Controlled Drugs register and forty stole
 - **Agency & Standing:** Breaks domestic denial; meets Friday 4:00 p.m. ICB audit; elevated to Executive Managing Director with £50k discretionary limit and £3,000/mo Isle of Man retainer.
 
 ## Act I: The Crack in the Facade (Chapters 1–6)
-- **Chapter 01: The Silk in the Drawer** *(POV: Gemma Lewis · Heat: 2/5)*
+- **Chapter 01: The Running Balance** *(POV: Gemma Lewis · Heat: 2/5)*
   - Gemma unpacks her Madame Vionnet emerald silk plunge bodysuit, reflecting on her sensory masking and eight years of domestic stasis. The desk calendar marks the Integrated Care Board (ICB) Annual Audit deadline for Friday at 4:00 p.m. Mark calls from his car, subtly questioning household expenditures.
-- **Chapter 02: The Missing Blanks** *(POV: Gemma Lewis · Heat: 1/5)*
+- **Chapter 02: The Sunday Obligation** *(POV: Gemma Lewis · Heat: 1/5)*
   - Routine Monday morning audit in the surgery safe room. Gemma discovers forty serialised FP10 prescription pad leaves missing (batch OAK-8840 through OAK-8879). Relief receptionist Brenda Higgins's forged initials appear on the key log.
-- **Chapter 03: The Gala in Digbeth** *(POV: Gemma Lewis · Heat: 1/5)*
+- **Chapter 03: The Prescription Audit** *(POV: Gemma Lewis · Heat: 1/5)*
   - Gemma and Mark attend the regional property developer gala at the Custard Factory. Gemma encounters a sweating, panicked Arthur Cross, noticing his new Tod’s Gommino loafers squeaking on wet floorboards. Mark and Cross joke about buying matching pairs at the Mailbox.
-- **Chapter 04: The Fall on Wayside Drive** *(POV: Gemma Lewis · Heat: 1/5)*
+- **Chapter 04: The Cleaning Network** *(POV: Gemma Lewis · Heat: 1/5)*
   - Roger Sterling falls to his death down the grand gallery staircase at 'The Laurels' on Wayside Drive. Gemma notes Sterling's vintage Jaguar on axle stands in the garage with a hexagonal steel tyre lever missing from the tool board. Mark returns home late with warm engine ticking and wet trousers.
-- **Chapter 05: The Locked Study** *(POV: Gemma Lewis · Heat: 1/5)*
+- **Chapter 05: The Silk Talisman** *(POV: Gemma Lewis · Heat: 1/5)*
   - At 2:00 a.m., Gemma investigates Mark’s Chippendale bureau, discovering a hidden floor safe behind a plinth kickboard and catching the glow of an unregistered burner phone LED.
-- **Chapter 06: The Cleaner's Ledger** *(POV: Maria Campbell · Heat: 1/5)*
+- **Chapter 06: The Fall at Wayside Drive** *(POV: Maria Campbell · Heat: 1/5)*
   - Maria Campbell reveals evidence from cleaning 'The Laurels': the butler's pantry floor was scrubbed with Solv-Strip Forty, an industrial quaternary chemical supplied exclusively to Sterling & Cross Commercial Maintenance.
 
 ## Act II: The Institutional Grip (Chapters 7–14)
