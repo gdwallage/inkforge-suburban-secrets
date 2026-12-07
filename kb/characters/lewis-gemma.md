@@ -6,75 +6,78 @@ surname: Lewis
 title: ''
 nickname: ''
 age: '35'
-role: Protagonist — Practice Manager, Oakridge Health Centre
-public_face: 'Physical Presence & Role: 35, Practice Manager (elevated to Executive
-  Managing Director post-Book 1) at Oakridge Health Centre; devoted mother to Leo
-  (8) and Daisy (5); lives at Number 4 The Wickets.
-
-
-  Evolution of Style: Starts masked in beige suburban knitwear and sensible clinic
-  trousers—a composed, self-effacing administrator keeping an eight-partner NHS surgery
-  CQC-compliant while packing lunchboxes. Evolves across Books 1–5 into razor-sharp
-  tailored black cigarette trousers, pointed Italian ankle boots, charcoal suiting,
-  cashmere turtlenecks, deep plum lipstick, and her secret sensory talisman: a backless
-  Madame Vionnet emerald-green mulberry silk plunge bodysuit worn beneath workwear
-  and tactical gear.'
-secret_life: 'Neurodivergent Architecture (AuDHD / High-Masking): Eight years of repetitive
-  domestic routine and Mark''s financial containment trapped her in low-dopamine executive
-  freeze. Anomalies—a 40-leaf FP10 deficit, a broken batch sequence, an escrow discrepancy—ignite
-  hyper-systemising pattern recognition and dilated-pupil clarity. After extreme cognitive
-  exertion, retreats to cool, dark spaces (locked supply cupboards, tiled floors)
-  to recover from acute sensory crashes.
-
-
-  Psychosexual Blossoming & Desires: Awakens from sterile, lights-out five-minute
-  monthly missionary chores with Mark into an electric, sensory-rich sexual sovereignty.
-  High-momme silk, Chantilly lace, adrenaline, and intellectual dominance unlock her
-  libido. Drawn into a combustible, slow-burn romance with commanding DI Karen Croft—moving
-  from intoxicating physical surrender (Book 2 stakeout, Book 3 Lichfield hotel tryst)
-  to active, switch-capable dominance (Book 4 bedroom shift, Book 5 sovereign kink
-  queen at Number 4).
-
-
-  Hidden Power Base: Custodian of the cloned 18GB Hollis SQLite ledger on SSD LEX-01;
-  £3,000/month offshore Isle of Man retainer; £50,000 clinic discretionary budget.
-
-
-  Clinical & Tactical Grounding (Monotropism, Gestalt Perception & Reacher Tradecraft):
-  Her 22-momme Madame Vionnet emerald silk bodysuit is not merely erotic awakening—it
-  functions as compressive proprioceptive regulation (somatic armour dampening sensory
-  friction beneath NHS blouses). Her investigative edge stems from Bogdashina ''gestalt
-  perception'': perceiving foreground and background simultaneously without neurotypical
-  filtering, which makes misplaced FP10 serials or lock-brass micro-scratches glare
-  out immediately at the physiological cost of post-exertion sensory crashes. Operates
-  by ''look twice, act once''—mapping exits, optical sightlines, brass lock wear,
-  and lifestyle expenditure discrepancies before moving.'
-voice: 'Cadence & Speech: Dry, observant, razor-sharp understated British wit—ice-cold
-  calm under threat where a quiet eyebrow raise or devastating sentence (''Sit down,
-  Mark. From now on, you speak only when I ask you a question'') cuts deeper than
-  shouting.
-
-
-  Mannerisms: Tactile grounding via mulberry silk and earthenware mugs of dark tea;
-  spots numerical and timeline contradictions instantaneously; fiercely warm and present
-  with Leo and Daisy.'
-arc: 'Book 1 (Recognising Victimhood): Breaks domestic freeze, solves Roger Sterling''s
-  murder, protects Dr. Vance, secures Executive Managing Director status & Isle of
-  Man retainer, clones LEX-01.
-
-  Book 2 (Masquerade): Sheds beige knits, moves into spare room, executes Aston counter-sting
-  for Chloe, ignites physical spark with Croft.
-
-  Book 3 (Role Inversion): Seizes family bank accounts, mentored by Sunita Patel at
-  Highfields Hall, crosses the sensual threshold with Croft in Lichfield.
-
-  Book 4 (Strategic Agency): Audits 84 shell entities, rescues Artie and Elena, faces
-  down Darren Hollis at The Velvet Lounge, evicts Mark, claims dominant power in her
-  bedroom.
-
-  Book 5 (Sovereign Autonomy): Orchestrates the Digbeth Typhoo Wharf takedown, co-founds
-  Campbell & Lewis Solutions on Bird Street in Lichfield, and thrives as a joyful
-  single mother and sovereign kink queen.'
+role: Executive Managing Director / Sovereign Agent
+public_face: 'Gemma Lewis presents, in the professional sphere, as the epitome of
+  calculated, understated competence. Her outward appearance is a study in meticulous,
+  northern English restraint, perfectly calibrated for the clinical environment. Standing
+  five-foot-six, she maintains a posture that commands attention without demanding
+  it, her thick, ash-brown hair always pinned back into a sleek, efficient French
+  twist. Her dark, slate-hazel eyes are often mistaken for weariness, but they are,
+  in fact, perpetually watchful, constantly processing the architecture of her surroundings.
+  In the surgery, her uniform is a form of ''clinical armour'': high-waisted cigarette
+  trousers in navy or charcoal, paired with crisp silk-blend button-down shirts that
+  never wrinkle under the unforgiving fluorescent lighting. This is complemented by
+  fine-gauge merino wool crew necks in oat or camel, finished with understated pearl
+  studs and a brushed-gold watch. Her footwear is invariably Italian leather almond-toe
+  loafers, chosen for their quiet tread on linoleum, yet formal enough to withstand
+  an unexpected CQC inspection. This public persona is the carefully constructed mask
+  of the quiet, composed practice manager—a necessary camouflage built upon the foundation
+  of suburban middle-class expectation, designed to keep the chaos of her internal
+  world invisible.'
+secret_life: 'Beneath the veneer of administrative perfection lies a highly complex
+  AuDHD profile, a neurodivergent architecture defined by the exhausting tension between
+  a desperate need for absolute systemic order and a profound, soul-crushing boredom
+  with mundane domesticity. Her mind is a hyper-systemizing engine, capable of perceiving
+  whole scenes and minute anomalies simultaneously—a ''Gestalt perception'' that allows
+  her to see the architecture of deceit in a missing digit on a CQC audit or a discrepancy
+  between a prescription batch number and a delivery manifest. Her true passion is
+  the detection of patterns and anomalies, a process that acts as a powerful neurochemical
+  stimulant, instantly dissolving the chronic executive dysfunction that plagued her
+  early life. Her private life is now anchored by a profound shift in agency: she
+  has secured her financial freedom through an offshore Isle of Man Barclays Premier
+  account, funded by a £3,000 monthly retainer from Vance Healthcare Consultancy Ltd.
+  She is also the custodian of a master evidence asset—a cloned 18GB Hollis Syndicate
+  SQLite database stored on an air-gapped aluminium SSD. Tactically, she employs ''Spatial
+  Tradecraft,'' habitually mapping exits and cross-checking lifestyle tells against
+  declared salaries, operating with the principle of ''look twice, act once.'' Her
+  sensory talisman, the Madame Vionnet backless emerald-green silk plunge bodysuit,
+  serves not merely as latent glamour, but as a critical proprioceptive grounding
+  mechanism, helping her AuDHD nervous system regulate against the sensory friction
+  of the world.'
+voice: Gemma's internal voice is one of crystalline, relentless logic, a highly structured
+  narrative that prioritises data integrity and systemic coherence above emotional
+  fluency. Her formative years were soundtracked by the dark, syncopated menace of
+  trip-hop—Massive Attack, Portishead, and Tricky—music that mirrored the grey, post-industrial
+  anxiety of the West Midlands. As her life matured, this aesthetic broadened to include
+  the sharp cynicism of PJ Harvey and Arctic Monkeys, and later, the cinematic, bruised
+  urgency of classic Northern Soul, Dusty Springfield, and contemporary electronic
+  artists like Burial. When she is driving the dark stretches of the A38, her internal
+  monologue is often set to this driving, melancholic soundscape. The language of
+  her professional life is precise, rooted in the strict protocols of Schedule 2 and
+  3 Controlled Drugs oversight and Caldicott compliance. However, her emerging personal
+  voice is one of assertive, sovereign command. This shift is profoundly influenced
+  by the intellectual and physical presence of DI Karen Croft, whose dominant authority
+  cut through her overthinking, giving her permission to embrace a switch-capable
+  dance of power. The prose of her life is moving from the quiet, venomous whispers
+  of domestic conflict to the loud, undeniable authority of a woman who demands and
+  commands her own space.
+arc: Gemma's character arc is a five-stage progression from systemic victimhood to
+  calculated retribution, a journey defined by the dismantling of her 'Domestic Freeze.'
+  Initially, she was trapped in a low-differentiation marital routine with Mark Davies,
+  where her sexuality was anesthetised by perfunctory, eight-minute missionary encounters
+  and financial gaslighting. Her awakening was triggered by an anomaly in the Controlled
+  Drugs audit, which allowed her hyper-systemizing mind to recognise the architecture
+  of deceit. Her progression involved moving from recognising her victimhood to performing
+  a new gendered masquerade, culminating in the inversion of normative feminine behaviour.
+  The crucible arrived with DI Karen Croft, whose commanding presence challenged her
+  internal boundaries, allowing her to transition from a receptive submissive to an
+  active, assertive partner. By the end of her journey, she sheds the suburban martyr
+  syndrome entirely. She breaks her engagement, secures her family's financial freedom,
+  and integrates her devotion to her children, Leo and Daisy, with an exhilarating,
+  uninhibited sexual knowledge. She evolves from a quiet, constrained practice manager
+  into a sovereign woman—a 'kink queen' whose poise, intellect, and dark, magnetic
+  authority allows her to wield absolute personal command whenever she chooses to
+  close the bedroom door.
 ---
 
 # Lewis, Gemma
