@@ -3,47 +3,24 @@ id: oakridge-green
 name: Oakridge Green
 parent_id: ''
 location_type: Suburb
-atmosphere: 'Affluent commuter-belt calm between Sutton Coldfield and Lichfield; manicured
-  hedges hiding quiet desperation.
-
-
-  Affluent, gated community with £800k houses, strict LAPRA covenants, and dense isolation.
-
-
-  Affluent and secluded, with large detached houses and manicured lawns. The suburb
-  is insulated from the main roads by high hedgerows and electric gates.
-
-
-  A quiet, affluent suburb.
-
-
-  A quiet, affluent suburb with well-manicured gardens and a sense of community.'
-secrets_here: 'Behind net curtains: swinging parties, illicit cash, and nocturnal
-  surveillance.
-
-
-  Severe domestic isolation, tax avoidance, hidden addictions.
-
-
-  Residents maintain a facade of suburban respectability while hiding various illicit
-  activities, such as blackmail, drug trafficking, and high-end BDSM.
-
-
-  Hidden crimes, financial dealings, and social taboos.
-
-
-  Hidden financial and personal secrets among the residents.'
+lighting_kelvin: 2200K (Warm Amber Sodium)
+atmosphere: Affluent commuter-belt enclave on the border of Sutton Coldfield and Staffordshire.
+  Autumn mist, wet charcoal-dyed asphalt, 60-year-old Scots pines, six-foot banks
+  of Rhododendron ponticum and English yew deadening the nearby A38 bypass to a low
+  hum.
+secrets_here: Flawless neo-Georgian symmetry and strict 1907 LAPRA covenants mask
+  financial infidelity, money laundering, repressed domestic lives, and nocturnal
+  counter-surveillance.
 ---
 
 # Oakridge Green
 
-Fictional affluent-meets-commuter suburb nestled between Sutton Coldfield and Lichfield, twenty minutes from Birmingham city centre.
+## Spatial & Architectural Details
+<!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.
+     InkForge auto-pulls every 60s and uses parent_id to nest rooms/buildings inside streets/districts. -->
 
-## Augmented (Design Brainstorm & Notes)
-Home to Gemma Lewis and her family, located between Sutton Coldfield and Lichfield.
-
-## Augmented (Maria Campbell: An Autobiography of the Unseen)
-Area where Gemma lives.
-
-## Augmented (Arthur "Artie" Pendelton: The Nocturnal Sentry)
-Arthur's current residence and the setting for his nocturnal activities.
+- **Topological Context:** Affluent commuter belt, border of Sutton Coldfield and Staffordshire, branching off Roman Road (historic Icknield Street corridor).
+- **Visual Atmosphere:** Autumn mist, wet asphalt, manicured evergreen borders, 2200K amber sodium lighting.
+- **Thematic Contrast:** Flawless neo-Georgian symmetry masking financial crimes and repressed domestic lives.
+- **Boundary Rules & Covenants:** Front boundaries are strictly non-walled under Little Aston Park Residents Association (LAPRA) covenants dating from the 1907 subdivision of the Little Aston Hall estate—properties are separated only by manicured turf swales and low beech hedging (*Fagus sylvatica*).
+  - *[RESEARCH INSERT: Specific 1907 Little Aston Hall estate plot subdivision covenant wording regarding minimum dwelling square footage, building line setbacks, and prohibitions against commercial trade vehicles parked overnight.]*
