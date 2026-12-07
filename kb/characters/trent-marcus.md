@@ -95,7 +95,9 @@ Trent underestimates Gemma Lewis. When Chloe Bennett turns to Gemma for help, Tr
 ### Grounded Psychological & Legalistic Predator Directives
 - **Digital Shame Weaponisation (CPS Coercive Control / Predator Hierarchy):** Differentiate Trent sharply from Darren Hollis—where Hollis launders millions through commercial property, Trent preys on individual debt and professional shame using weaponised IP contracts, hidden studio capture, and threats of regulatory destruction.
 - **False Legitimacy:** Open every recruitment beat with flattering, velvet-smooth boutique-agency polish before snapping to arctic legalistic cruelty the instant a woman attempts to exit.
+- **Predatory Foil to Ethical Sanctuaries (Contrast with Peggy Kleinplatz, *Magnificent Sex*):** Position *Lumina Studios* as the direct moral inversion of *The Gilded Circle* and *The Sanctuary*. Where consensual sanctuaries rely on explicit consent protocols, boundary negotiation, and confidentiality to protect vulnerability, Trent deploys unconscionable legal contracts, hidden cameras, and NMC licensing blackmail against Nurse Chloe Bennett—juxtaposing statutory modern slavery against ethical consent to clarify that villainy lies never in adult desire itself, only in non-consensual coercion, extortion, and weaponised shame.
 
 ### Live `pgvector` RAG Retrieval Cues
 - RAG_QUERY: coercive control digital exploitation image-based abuse threats humiliation predatory contract
 - RAG_QUERY: National Risk Assessment Money Laundering 2025 corporate structures commercial front exploitation
+- RAG_QUERY: Peggy Kleinplatz ethical consent protocols versus predatory coercion statutory modern slavery blackmail

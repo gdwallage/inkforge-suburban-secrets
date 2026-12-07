@@ -140,3 +140,15 @@ I turn to Dev, setting my cup of spiced tea on the counter.
 Co-proprietor of Oakridge High Street Post Office & General Stores and the magnetic co-hostess of *The Gilded Circle* at Highfields Hall. Sunita possesses razor-sharp intuition about both local finances and adult desire.
 
 In Book 1 (*The Clean Slate*), Sunita gives Gemma the decisive lead on Barclays Escrow Account `9941-B` and Arthur Cross at Minworth lock. In Book 3 (*A Taste for Deception*), Sunita becomes Gemma's crucial sensual mentor—demystifying consensual power exchange, gifting her a bespoke ruby-red silk slip, and teaching her how commanding a room begins with refusing to apologise for wanting more. In Book 4 (*A Domestic Arrangement*), she helps coordinate Elena Vasquez's escape to Valencia.
+
+## Research & Craft Grounding (RAG-Linked)
+
+### Grounded Ethical Sanctuary & Mentorship Directives
+- **Consensual Sanctuaries & Vetted Ethical Containment (*Magnificent Sex: Lessons from Extraordinary Lovers*, Peggy Kleinplatz):** Frame Sunita and Dev's stewardship of *The Gilded Circle* at Highfields Hall as a dignified, consent-first community pillar—using Venetian masks, anonymous tokens, explicit consent protocols, and strict non-disclosure rules to shield sixty professional couples from external judgment.
+  > *"In sexually adventurous communities, clear boundary negotiation, explicit consent protocols, and rigorous confidentiality are not peripheral rules; they are the bedrock of emotional and physical safety... Participants establish strict boundaries that allow for intense vulnerability precisely because the container is completely protected from external judgment."*
+- **Female Command & Space-Owning Mentorship (Book 3):** Position Sunita as the living counterweight to suburban bourgeois guilt—mentoring Gemma in female command, owning physical space, and treating privacy and consensual adult freedom as values worth defending against extortion or exposure.
+- **Moral Demarcation:** Ensure *The Gilded Circle* stands as the unambiguous ethical foil to Marcus Trent's predatory *Lumina Studios*, demonstrating that villainy lies never in adult desire itself, only in non-consensual coercion and weaponised shame.
+
+### Live `pgvector` RAG Retrieval Cues
+- RAG_QUERY: Peggy Kleinplatz Magnificent Sex boundary negotiation explicit consent protocols confidentiality emotional physical safety
+- RAG_QUERY: consensual adult sanctuary ethical containment female command mentorship versus coercive exploitation

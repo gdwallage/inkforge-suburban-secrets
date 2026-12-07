@@ -6,65 +6,61 @@ surname: Vance
 title: Dr.
 nickname: ''
 age: '52'
-role: Senior Partner, Oakridge Health Centre
-public_face: 'Physical Presence: 52, 6''1", broad rigid shoulders, iron-grey temples
-  trimmed every three weeks in the Great Western Arcade, cool slate-blue eyes behind
-  tortoiseshell Oliver Peoples reading glasses.
-
-
-  Clinical Armour: Aristocratic Senior Partner & Clinical Director of Oakridge Health
-  Centre; drives a vintage Jaguar; lives in a Georgian rectory with Lady Victoria
-  Vance. Bespoke charcoal/navy two-piece suits from Colmore Row, Thomas Pink sea-island
-  cotton shirts, burgundy/hunter-green/ancient-madder silk ties with a plain gold
-  bar, Vance crest gold pinky signet ring, 1968 gold Jaeger-LeCoultre Memovox watch,
-  mirror-glossed black calfskin Oxfords.'
-secret_life: 'Psychological Reality: Severe executive burnout and acute impostor syndrome
-  from 25 years of making eighty life-or-death diagnostic decisions before lunch under
-  the shadow of his cold surgeon father Sir Alistair Vance. Drinks two measures of
-  single malt nightly to silence phantom cardiac arrest alarms.
-
-
-  The Sanctuary & Desires: Visits an unmarked oak door behind a Frederick Street silversmith
-  in the Jewellery Quarter to surrender completely to Mistress Vivienne (42, former
-  clinical psychologist). Stripped of title and dressed in heavy Italian black leather
-  harness collars and wrist cuffs, kneeling blindfolded on cold flagstones gives him
-  the only stillness he has ever known—hiding faint red welts beneath stiff Thomas
-  Pink collars.
-
-
-  Romantic Starvation: Lost his bohemian Cambridge love Helena Sterling (1993–1996)
-  to his father''s threat of disinheritance; trapped in a loveless, separate-wings
-  ''diplomatic treaty'' marriage to Lady Victoria Mountford (sexless since 2006).
-
-
-  Psychological Grounding (Therapeutic Surrender of Executive Authority): His submission
-  at The Sanctuary is dignified cognitive relief, not tawdry scandal—after sixty-hour
-  weeks maintaining aristocratic clinical composure and life-or-death governance,
-  being bound and commanded eliminates the exhausting self-monitoring of authority
-  (Cohen / Perel). Handing operational command of Oakridge Health Centre and a £3,000/month
-  independent retainer to Gemma extends this exact relief: willingly surrendering
-  institutional control to a woman whose competence and composure he trusts completely.'
-voice: 'Cadence & Speech: Crisp, clipped ruling-class Shrewsbury & Cambridge diction
-  in public—dismissive wave of the hand, patrician formality. Behind closed dispensary
-  doors, his composure cracks into raw, trembling candour and profound humility.
-
-
-  Mannerisms & Soundtrack: Grips his Jaguar steering wheel until the leather creaks;
-  hands shake slightly uncapping his fountain pen. Plays Puccini (Tosca, Madama Butterfly),
-  Wagner''s Liebestod, and Mahler''s Symphony No. 9 on midnight Staffordshire drives—and
-  secretly listens on headphones to The Cure''s ''Disintegration'' and Joy Division''s
-  ''Closer''.'
-arc: 'Book 1: Extorted by Roger Sterling over Sanctuary photographs and framed/arrested
-  outside The Old Rectory by DI Croft. Rescued and cleared by Gemma, he breaks down
-  in the dispensary—giving Gemma her first window into male submission—and repays
-  her by appointing her Executive Managing Director (£50,000 discretionary budget)
-  plus a £3,000/month offshore Isle of Man compliance retainer.
-
-  Books 2–4: Serves as Gemma''s fiercely loyal institutional shield and backer.
-
-  Book 5: Stands beside Gemma against Hollis''s CQC/Counter Fraud framing; upon exoneration,
-  awards Gemma a £50,000 corporate restructuring grant and launches a clinical wellness
-  foundation.'
+role: Senior Partner & Clinical Director (Primary Care Physician)
+public_face: 'Julian Vance presents the image of hereditary authority and unflappable
+  competence, a figure perfectly calibrated to the pressures of the northern commuter
+  belt. He is a six-foot-one man with broad shoulders, maintaining a deliberate, rigid
+  posture that speaks to his upbringing in the Shropshire landed gentry. His appearance
+  is meticulously curated: iron-grey hair at the temples, cool, analytical slate-blue
+  eyes framed by tortoiseshell Oliver Peoples reading glasses. His daytime armour
+  is bespoke, consisting of charcoal or navy wool suits tailored on Colmore Row, paired
+  with Thomas Pink sea-island cotton shirts. These are completed with silk ties in
+  deep burgundy or hunter green, secured by a plain gold bar, and a signet ring bearing
+  the Vance family crest. He carries the weight of his professional life—the eighty
+  diagnostic decisions before lunch—with an air of cold, surgical precision, projecting
+  the infallible authority expected of a Fellow of the Royal College of General Practitioners.
+  His public life is a flawless facade of clinical governance and aristocratic reassurance,
+  a polished presentation of a man who has never doubted his right to command.'
+secret_life: 'Beneath the polished exterior lies a profound state of executive burnout
+  and acute impostor syndrome, a terror that manifests as physical pain in his chest
+  and shaking hands. For twenty-five years, he has been trapped in a gilded cage of
+  duty, finding the relentless pressure of maintaining absolute authority unbearable.
+  His sanctuary is a subterranean brick cellar behind an artisan silversmith’s shop
+  in the Jewellery Quarter, known only as The Sanctuary. There, under the strict,
+  rhythmic authority of Mistress Vivienne—a former clinical psychologist—he sheds
+  his bespoke suit and his surname. His submission is not an act of humiliation, but
+  a necessary cognitive relief, a profound surrender that silences the exhausting
+  internal self-monitoring required of a high-status executive. He finds a stillness
+  so absolute that he weeps. His private life is further complicated by his cold,
+  dutiful marriage to Lady Victoria Vance, a diplomatic treaty defined by antiseptic
+  intimacy and separate wings of the Georgian rectory, and the current, shattering
+  crisis: a note demanding ten thousand pounds at Minworth Basin, indicating that
+  his private photographs have been breached and threaten to destroy his professional
+  and social standing.'
+voice: Julian’s public voice is sharp, clipped, and imbued with the cultivated diction
+  of the ruling class—crisp consonants and a dismissive wave of the hand. It is the
+  voice of a man who has mastered the art of controlled silence. Internally, however,
+  his voice is defined by a desperate longing for dissolution, mirroring the emotional
+  devastation of Wagner’s *Tristan und Isolde* or the disintegrating strings of Mahler’s
+  Symphony No. 9. His private language, when speaking to Vivienne, is one of absolute
+  vulnerability, stripped bare of professional jargon. His secret undercurrent, glimpsed
+  in his early years, was the dark, melancholic poetry of Joy Division and The Cure,
+  a contrast to the Classic FM he presents to the world. He speaks of his need for
+  surrender not as weakness, but as a vital, liberating act—a necessary break from
+  the suffocating demands of domesticity and command.
+arc: 'Julian’s arc is a catastrophic collision between his public and private selves.
+  For decades, he successfully maintained a dual existence: the infallible Senior
+  Partner by day, and the utterly helpless supplicant by night. His initial trajectory
+  was one of dynastic ascent—from trauma surgery in Birmingham to building Oakridge
+  into a premier practice—but this success only amplified his internal pressure. The
+  current arc is defined by the breach of The Sanctuary; the blackmailers have found
+  him, forcing him to confront the fatal wound in his life. The discovery of his submissive
+  letters by his perceptive Practice Manager, Gemma Lewis, signals a critical pivot
+  point. He is now trapped: the threat of the GMC tribunal, the social ruin orchestrated
+  by Victoria, and the physical exhaustion of running out of prescriptions. His immediate
+  future demands a choice: whether to continue the fragile, destructive cycle of secrecy,
+  or to allow the truth of his psychological need for surrender to disrupt the entire
+  gilded cage of his existence.'
 ---
 
 # Vance, Julian (Dr.)
@@ -165,10 +161,13 @@ Gemma is not a fool. She knows I am bleeding, and she knows the wound is fatal. 
 ## Research & Craft Grounding (RAG-Linked)
 
 ### Grounded Psychological & Psychosexual Directives
-- **Relief from Executive Self-Monitoring (*Collared: The Story of a Sir and Her Priest*, Melissa Cohen):** Depict Vance's submission with psychological dignity—as cognitive sanctuary from sixty hours a week of projecting infallible Royal College authority.
+- **The Psychology of Executive Surrender & Male Submission (*Collared: The Story of a Sir and Her Priest*, Melissa Cohen):** Rescue Vance's visits to *The Sanctuary* from sensationalised scandal by framing his submission as a study of executive burnout, cognitive fatigue, and the therapeutic necessity of surrendering control.
+  > *"Second, the idea of giving up control over everything is such a delight! I am always very conscious of what I am doing and saying, so as not to do something to look 'out of place' or stupid. I am constantly having to monitor myself. In submission I have no worries, no cares, no unnecessary expense of energy. I do not have to think in the least about what I 'should' say or think or do. There is only one thing I need do: whatever my dominant desires. In this I am totally free..."*
+- **Deconstructing the Clinical Mask:** As an aristocratic Senior Partner, Fellow of the Royal College of General Practitioners, and clinical governor carrying life-or-death liabilities, Vance spends sixty hours a week projecting infallible authority. Conscious submission is not about humiliation; it is cognitive relief that silences exhausting internal self-monitoring (*"unnecessary expense of energy"*).
 - **High-Status Male Surrender (*Mating in Captivity*, Esther Perel):** Show the cultural friction of passivity for an aristocratic male executive alongside the profound emotional nurture of surrendering decision-making to a composed, fiercely competent woman.
-- **Institutional Parallel:** Mirror his erotic relief in his professional surrender to Gemma—delegating clinic governance and funding her independence without resentment once he sees she will not shame him.
+- **Inverting the Power Dynamic with Gemma:** When Gemma discovers Vance's submissive letters in Book 1 without judging or exposing him, she recognises his need for psychological safety and steps into calm, natural authority. This earns Vance's absolute institutional loyalty—culminating in his willing delegation of total administrative command over Oakridge Health Centre and the granting of her independent £3,000/month compliance retainer.
 
 ### Live `pgvector` RAG Retrieval Cues
 - RAG_QUERY: Collared Melissa Cohen giving up control submission no unnecessary expense of energy relief
 - RAG_QUERY: Esther Perel Mating in Captivity powerful man erotic domination respite from being in control passivity
+- RAG_QUERY: executive burnout male submission cognitive relief consensual vulnerability clinical authority

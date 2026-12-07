@@ -158,10 +158,13 @@ Chronic overwork, burdened by systemic issues
 
 ### Grounded Procedural & Intimacy Directives
 - **UK High-Street Organised Crime Realism (*Hope on the High Street*, GOV.UK / NCA):** Ground Croft's caseload in systemic Birmingham commercial laundering (£12bn UK criminal cash, ~£1bn via high-street fronts), explaining her exhaustion with suburban denial and bureaucratic drag.
-- **Consensual Surrender as Cognitive Relief (*Open: A Polyamory Memoir* / Dr. Justin Lehmiller):** Portray Croft's commanding physical presence—heavy steerhide jacket, steady voice, decisive touch—as giving Gemma's hyper-vigilant AuDHD brain permission to stop managing and drop into present-tense sensation.
-- **Protective Dominance vs. Coercive Control (*Best Lesbian Erotica 2007*):** Always anchor Croft's rough, authoritative physicality in unmistakable tenderness and protective devotion so her command is the polar opposite of Mark's diminishing control.
+- **Consensual Containment & Cognitive Decompression (*Open: An Uncensored Memoir of Love, Liberation, and Non-Monogamy*, citing Dr. Justin Lehmiller):** Structure the slow-burn queer kinetic tension between Croft and Gemma as a high-stakes dance of two hyper-competent women where physical containment provides emotional sanctuary.
+  > *"Submission psychologically changes you from a person to an object and helps to take you out of your head. This is something that may be appealing to people who are easily distracted or tend to be anxious during sex... because unquestioningly following orders, submitting to others, and receiving pain are all experiences that depersonalize us to some extent—they transform us from persons to objects. Being an 'object'—consensually removing choice—can feel like a big relief."*
+  - Croft's commanding physical presence—scarred jawline, worn steerhide jacket, low vocal register, decisive touch—temporarily relieves Gemma's AuDHD mind of ceaseless hyper-vigilance, diagnostic calculations, and executive choice (from consulting room 3 in Book 1, to pinning Gemma in the shadows behind the Aston viaduct in Book 2, to crossing the threshold into mutual intimacy at the off-grid Lichfield coaching inn in Book 3).
+- **Protective Dominance → Switch-Capable Parity (*Best Lesbian Erotica 2007*):** Unlike Mark's economic coercion, Croft's dominance is rigorously consensual, grounded in mutual respect for Gemma's intellect, explicit verbal boundaries, and tender aftercare. As Gemma's autonomy expands across Books 3–4, the dynamic evolves: in Book 4 (Ch. 21), Croft yields to Gemma's unhurried active dominance inside Gemma's reclaimed home, maturing by Book 5 into an equal, switch-capable partnership built on trust and shared mastery.
 
 ### Live `pgvector` RAG Retrieval Cues
 - RAG_QUERY: National Crime Agency high street money laundering mini-marts barber shops vape stores cash
 - RAG_QUERY: Justin Lehmiller submission consensually removing choice relief anxious distracted sex
 - RAG_QUERY: Best Lesbian Erotica tenderness tone safe protected dominant queer intimacy
+- RAG_QUERY: consensual containment switch dynamics queer power exchange verbal boundaries aftercare

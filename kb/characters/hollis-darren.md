@@ -132,6 +132,7 @@ Exploits legal and financial systems for criminal gain
 ### Grounded Organised Crime & Money Laundering Directives
 - **Corporate Shell Separation (*National Risk Assessment of Money Laundering and Terrorist Financing 2025*, GOV.UK):** Portray Hollis as a corporate racketeer who separates personal identity from criminal cash via legitimate leisure groups, Digbeth regeneration dockets, licensed gaming, and professional enablers like Mark Davies.
 - **Administrative Violence:** Contrast Hollis with Marcus Trent—Hollis does not trade in petty humiliation; he views intimidation and violence as cold balance-sheet enforcement.
+- **Coercive Control Antagonist Polarity:** Alongside Mark Davies and Marcus Trent, Hollis represents the predatory, non-consensual power-imbalance axis of the series—operating through covert extortion, financial surveillance, and territorial menace in stark opposition to consensual ethical containment. His Book 4 confrontation with Gemma at *The Velvet Lounge* tests her sovereign maternal armour (shielding Leo and Daisy without retreating into suburban passivity) before the multi-agency dismantling of his syndicate in Book 5.
 
 ### Live `pgvector` RAG Retrieval Cues
 - RAG_QUERY: National Risk Assessment Money Laundering 2025 corporate structures conceal origin funds separation personal identity

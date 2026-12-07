@@ -145,6 +145,7 @@ Standing in the clinic treatment room on Friday evening, purplish ligature bruis
 ### Grounded Legal & Psychological Directives
 - **Institutional Coercive Control (CPS Legal Guidance / Modern Slavery Act):** Frame Chloe's entrapment not as naive recklessness, but as systematic economic and reputational coercion—exploiting NHS debt, perpetual digital likeness clauses, unconscionable £20,000 exit fees, and threats to her NMC PIN.
 - **Agency Under Duress:** Show how she preserves clinical composure for patients on shift while physically manifesting the strain (tugging scrub cuffs, hyper-checking her phone) until Gemma breaks the legal snare.
+- **Thematic Demarcation — Coercion vs. Bodily Sovereignty:** Use Chloe's Book 2 entrapment by Marcus Trent (unconscionable contracts, hidden cameras, NMC licensing blackmail) as the series' sharpest illustration of institutional shame weaponised against bodily sovereignty—contrasting statutory modern slavery against the consensual adult freedom defended in *The Gilded Circle* and Gemma's own psychosexual awakening.
 
 ### Live `pgvector` RAG Retrieval Cues
 - RAG_QUERY: Crown Prosecution Service coercive behaviour exploiting resources depriving means independence escape
