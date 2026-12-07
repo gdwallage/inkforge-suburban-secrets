@@ -1,14 +1,16 @@
-# Secrets, Leverage & Knowledge-Asymmetry Matrix
+# Secrets, Leverage & Knowledge-Asymmetry Matrix (Master Edition)
 
-Track **who knows what, and from which chapter** so no character acts on information prematurely.
+Track **who knows what, and from which book/chapter** so no character acts on information prematurely.
 
 | ID | Secret / Leverage | Subject | Known By (Initial) | Learned By Gemma | First Appears | Payoff |
 |---|---|---|---|---|---|---|
-| SEC-01 | Dr. Vance frequents *The Sanctuary* BDSM dungeon as a paying submissive | Dr. Julian Vance | Vance, Mistress, Maria (gloves/collar clue) | Book 1, Act I | B1 Ch 1 | B3 GMC blackmail defence |
-| SEC-02 | Chloe films anonymous OnlyFans content in the surgery after hours | Chloe Bennett | Chloe, Maria, Blackmailer | Book 1, Act I | B1 Ch 2 | B1 Act III blackmailer trap; B3 VIP ruse |
-| SEC-03 | Missing FP10 controlled prescription pads at Oakridge Health Centre | Surgery / Syndicate | Mark, Darren | Book 1, Act I | B1 Ch 3 | B3 fentanyl/ketamine plot |
-| SEC-04 | Mark launders cash for Darren Hollis (£40k safe, passports, Velvet Lounge ledgers) | Mark Davies | Mark, Darren | Book 1, Act III | B1 Ch 12 | B2 forced confession; B3 double-cross |
-| SEC-05 | Dev & Sunita host vetted swinging parties used to broker off-the-books deals | Dev & Sunita Patel | Patels, regulars, Hollis enforcer | Book 2, Act II | B2 Ch 1 | B2/B3 civic client list leverage |
-| SEC-06 | Missing undercover officer was a regular at the Patels' parties | West Midlands Police | Maria (rumour), Darren | Book 2, Act I | B2 Ch 3 | B2/B3 police raid catalyst |
-| SEC-07 | Artie's dashcam footage links Darren's men to rival club arson & car vandalism | Hollis Syndicate | Artie | Book 2, Act III | B2 Ch 14 | B3 alliance leverage |
-| SEC-08 | Mark's encrypted master ledger server is hidden in The Velvet Lounge VIP booths | Darren Hollis | Mark | Book 3, Act II | B3 Ch 6 | B3 Act III syndicate collapse |
+| SEC-01 | 200-tablet Schedule 2 temazepam deficit in Oakridge Health Centre's Controlled Drugs register | Oakridge Health Centre | Diverter, Dr. Vance (suspected) | Book 1, Act I (Ch 1) | B1 Ch 1 | B1 Act IV clinic exoneration |
+| SEC-02 | Dr. Julian Vance frequents *The Sanctuary* (Jewellery Quarter switch club) as a submissive; £10k extortion note | Dr. Julian Vance | Vance, Mistress, Roger Sterling, Maria (wastebasket) | Book 1, Act I (Ch 2) | B1 Ch 2 | B1 Act IV Vance's lifelong protection; sparks Gemma's psychosexual awakening |
+| SEC-03 | Roger Sterling blackmails Oakridge residents and skimmed from his business partner before his fatal gallery-staircase fall | Roger Sterling | Sterling, business partner | Book 1, Act II–III | B1 Ch 7 | B1 Act IV homicide solved; earns Croft's intense respect |
+| SEC-04 | Nurse Chloe Bennett is trapped in a coercive £20k distribution contract by Marcus Trent (*Lumina Studios*, Aston) | Chloe Bennett | Chloe, Marcus Trent | Book 2, Act I (Ch 1) | B1 Ch 8 (seed) / B2 Ch 1 | B2 Act IV dawn raid voids contract; Chloe joins the core cabal |
+| SEC-05 | Arthur "Artie" Pendelton wears mid-century vintage couture at night while running optical/RF counter-surveillance from Number 7 The Wickets | Artie Pendelton | Artie | Book 4, Act I (Ch 2 — couture); Book 1–2 (surveillance) | B1 Ch 13 | B2 server map; B4 rescue; B5 Digbeth RF detonator jammer |
+| SEC-06 | Mark Davies launders Hollis Syndicate narcotics cash via Companies House shell companies, vape shops, car washes, and Lumina Studios | Mark Davies | Mark, Darren Hollis | Book 1, Act IV (Ch 19 — backup laptop) | B1 Ch 19 | B2 shell link; B4 deadbolts & eviction; B5 expedited plea deal |
+| SEC-07 | Dev & Sunita Patel coordinate *The Gilded Circle*, a vetted consensual swinging & switch retreat at *Highfields Hall* | Dev & Sunita Patel | Patels, 60 vetted couples | Book 3, Act I (Ch 1) | B3 Ch 1 | B3 Act IV guest list shielded; Sunita mentors Gemma in sensual authority |
+| SEC-08 | Council planning officer Arthur Kingsley was drowned at Highfields Hall by a Hollis-blackmailed junior surveyor over a casino permit | Hollis Syndicate / Surveyor | Darren Hollis, junior surveyor | Book 3, Act III (Ch 14) | B3 Ch 2 | B3 Act IV surveyor arrested, casino blocked; Lichfield hotel tryst with Croft |
+| SEC-09 | Mark's abused secretary Elena skimmed £250,000 of Hollis cash from Mark's boot, triggering the 3:15 a.m. firebombing of Artie's house | Elena / Mark Davies | Elena | Book 4, Act II (Ch 7) | B4 Ch 1 | B4 Act III Elena safely relocated; Gemma checks Hollis with UKFIU dead-man's switch |
+| SEC-10 | Darren Hollis plans a scorched-earth arson at *Typhoo Wharf* / *The Velvet Lounge* to destroy master ledgers and frame Oakridge Health Centre for £600k fraud | Darren Hollis | Hollis, enforcers, Croft (NCA intel) | Book 5, Act I (Ch 1–2) | B4 Ch 20 / B5 Ch 1 | B5 Act III zero-shots warehouse takedown; Campbell & Lewis Solutions launched |

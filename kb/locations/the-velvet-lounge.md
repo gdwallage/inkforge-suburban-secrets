@@ -20,3 +20,15 @@ Sits on the Broad Street / Digbeth border. Publicly a flashy nightlife venue; pr
 
 ## Augmented (Design Brainstorm & Notes)
 Location of Mark Davies' encrypted master ledger server.
+
+<!-- Harmonised from velvet-lounge.md -->
+---
+id: velvet-lounge
+name: The Velvet Lounge
+parent_id: ''
+location_type: Bar
+atmosphere: Intimate and secretive
+secrets_here: Emergency meeting with Darren Hollis
+---
+
+Venue for critical meetings with the syndicate

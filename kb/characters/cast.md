@@ -1,37 +1,22 @@
-# Cast of Characters — Suburban Secrets
+# Core Cast — Suburban Secrets (Master Edition)
 
-## Gemma Lewis (35) — Protagonist
-- **Role:** Office / Practice Manager at Oakridge Health Centre.
-- **Family:** Engaged 3 years to Mark Davies; mother to Leo (8) and Daisy (5).
-- **Arc:** Starts stifled by domestic routine and 10-minute Sunday sex; awakens through Maria's gossip into an observant strategist who weaponises suburban secrets to protect her children.
-- **Voice:** Grounded, dryly observant, underestimated because she is quiet and organised.
+## The Core Triumvirate
+- **Gemma Lewis (35):** Practice Manager, Oakridge Health Centre; mother to Leo (8) and Daisy (5). High-masking AuDHD pattern-recognition prodigy whose cognitive and psychosexual awakening transforms her from a numbed suburban fiancée into a sovereign dominant strategist.
+- **Maria Campbell (44):** Owner-Operator, Sparkle & Shine Cleaning Services. Second-generation Jamaican-British (Handsworth); sharp, warm, socially invisible access to executive estates and clinics.
+- **DI Karen Croft (48):** Senior Investigating Officer, Regional Economic Crime & Major Investigation Team, West Midlands Police. Broad-shouldered Black Country native in a scuffed black leather jacket; Gemma's commanding erotic foil and switch-capable romantic partner.
 
-## Maria Campbell (44) — Catalyst & Confidante
-- **Role:** Owner of *Sparkle & Shine Cleaning Services* covering Oakridge Green's wealthiest avenues and the GP surgery.
-- **Background:** Jamaican-British, voluptuous, warm, razor-sharp wit.
-- **Function:** Accidental intelligence network—finds diaries, locked drawers, burner phones, latex collars, and receipts while cleaning. Adopts Gemma as a sister-in-arms.
+## Domestic & Cul-de-Sac Circle
+- **Mark Davies (37):** IFA (Davies Wealth Management) and Gemma's controlling fiancé; secretly launders Hollis Syndicate cash through Companies House shell companies and high-street fronts.
+- **Arthur "Artie" Pendelton (58):** Retired precision tooling engineer at Number 7 The Wickets. Dresses in tailored mid-century vintage couture at night; Gemma's fiercely protected nocturnal sentry and technical counter-surveillance genius.
 
-## Mark Davies (37) — The Fiancé
-- **Cover:** Independent Financial Adviser (IFA) running a boutique out of a Coleshill business park.
-- **Reality:** Financial architect and money launderer for the **Hollis Syndicate** (washing cash through property, sports betting shops, and late-night venues).
-- **Personality:** Charming, neatly dressed, increasingly anxious as Darren's pressure mounts.
+## Clinical, Commercial & Underworld Ensemble
+- **Dr. Julian Vance (52):** Senior Partner, Oakridge Health Centre; secretly frequents *The Sanctuary* switch club in the Jewellery Quarter to escape executive burnout.
+- **Nurse Chloe Bennett (27):** Senior practice nurse extorted by *Lumina Studios* in Book 2; becomes a fearless technical ally.
+- **Dev & Sunita Patel (40s):** High Street Post Office owners who run *The Gilded Circle* retreat at *Highfields Hall*; Sunita becomes Gemma's sensual mentor.
+- **Darren Hollis (46):** Managing Director of *Hollis Leisure Group* (*The Velvet Lounge*, Digbeth depots); ruthless head of the regional crime syndicate.
 
-## Dr. Julian Vance (52) — Senior GP Partner
-- **Public Face:** Conservative, authoritative, drives a vintage Jaguar.
-- **Secret:** Frequents *The Sanctuary* (discreet BDSM dungeon in Birmingham's Jewellery Quarter), paying to be totally submissive and degraded to cope with crippling professional anxiety. Vulnerable to GMC exposure.
-
-## Chloe Bennett (27) — Practice Nurse
-- **Public Face:** Bright, capable, bubbly.
-- **Secret:** Runs an anonymous, lucrative OnlyFans page filmed in her bedroom and after-hours in the surgery staff bathroom/consultation rooms to clear private debt. Blackmailed by a subscriber who recognises her at the clinic.
-
-## Dev & Sunita Patel (40s) — Suburban Neighbours
-- **Public Face:** Corner convenience store and off-licence owners; community and church pillars.
-- **Secret:** Host private, vetted couples-only swinging parties in their renovated bungalow and luxury rentals (e.g. Knowle)—a circuit where civic officials and underworld cash intersect.
-
-## Arthur "Artie" Pendelton (58) — The Unseen Watcher
-- **Public Face:** Widower, retired engineer living directly opposite Gemma on The Wickets.
-- **Secret:** Dresses meticulously in tailored vintage women's evening wear at night. Harmless, deeply observant—inadvertently witnesses 2 a.m. arrivals, car vandalism, and clandestine drops, capturing crucial dashcam/window evidence.
-
-## Darren Hollis (46) — The Underworld Boss
-- **Role:** Ruthless leader of the Birmingham firm running *The Velvet Lounge* (Broad Street/Digbeth), unlicensed fight nights, and regional drug supply.
-- **Dependence:** Relies on Mark's ledgers to stay invisible to HMRC and the NCA.
+## Key Episodic Figures
+- **Roger Sterling (Book 1):** Predatory Little Aston golf club captain and blackmailer murdered on his gallery staircase.
+- **Marcus Trent (Book 2):** Director of *Lumina Studios* (Aston).
+- **Arthur Kingsley (Book 3):** Corrupt council planning officer drowned at *Highfields Hall*.
+- **Elena (Book 4):** Mark's abused secretary who skims £250k of syndicate cash to escape her violent partner.

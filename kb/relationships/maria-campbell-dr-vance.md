@@ -1,0 +1,14 @@
+---
+character_a: Maria Campbell
+character_b: Dr. Vance
+public_bond: Maria cleans Dr. Vance's office at Oakridge Health Centre.
+secret_dynamic: Maria notices Dr. Vance's stress and anxiety, particularly when she
+  sees him sweating over his ledger. She suspects he is hiding something significant
+  and uses this observation to her advantage.
+power_balance: Maria holds the power to observe and gather information, while Dr.
+  Vance remains unaware of her suspicions and the potential threat she poses to his
+  secrecy.
+id: maria-campbell-dr-vance
+---
+
+Maria has been observing Dr. Vance's behavior and collecting information over time, building a history of uncovering hidden truths.
