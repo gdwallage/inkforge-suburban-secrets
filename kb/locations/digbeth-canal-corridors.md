@@ -17,7 +17,7 @@ appearance: The area is defined by heavy, soot-stained red-brick industrial arch
   largely dating from the late 19th and early 20th centuries. The buildings feature
   large, segmented arched windows, many of which are now boarded up or replaced with
   corrugated metal roller shutters. The ground is a mix of uneven tarmac and cracked
-  concrete towpath. Interior spaces, where visible, are characterized by high ceilings,
+  concrete towpath. Interior spaces, where visible, are characterised by high ceilings,
   exposed timber beams, and rough-cast concrete floors.
 ---
 

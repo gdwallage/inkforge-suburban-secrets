@@ -1,6 +1,6 @@
 ---
 id: lumina-studios
-name: lumina-studios
+name: Lumina Studios
 lighting_kelvin: 4000K (Controlled Office/Industrial)
 where_it_is: Aston, Birmingham, situated within a dense industrial corridor off Lichfield
   Road. The building is set back from the main pavement, accessed via a narrow service
@@ -18,7 +18,7 @@ atmosphere: The atmosphere is controlled and highly polished, despite the surrou
   from the nearby thoroughfare.
 ---
 
-# lumina-studios
+# Lumina Studios
 
 ## Spatial & Architectural Details
 <!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.

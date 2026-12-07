@@ -13,7 +13,7 @@ secrets_here: Flawless neo-Georgian symmetry and strict 1907 LAPRA covenants mas
   counter-surveillance.
 where_it_is: Oakridge Green, situated in the affluent commuter belt north of Birmingham,
   specifically bordering the Little Aston area of Sutton Coldfield. The development
-  branches off the historic Icknield Street corridor (Roman Road), characterized by
+  branches off the historic Icknield Street corridor (Roman Road), characterised by
   wide, tree-lined avenues and mature landscaping.
 appearance: The architecture is predominantly symmetrical Neo-Georgian, built from
   deep red or buff stock brickwork typical of early 20th-century suburban estates.

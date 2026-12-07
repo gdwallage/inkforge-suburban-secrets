@@ -18,7 +18,7 @@ appearance: The basin itself is a concrete-lined, heavily silted stretch of wate
   flanked by aging, single-storey brick warehouses dating from the late Victorian
   industrial boom. The surrounding pavement is cracked tarmac, punctuated by rusty
   metal railings and utilitarian bollards. The architecture is functional and utilitarian,
-  characterized by exposed red brickwork, corrugated iron roofing on the sheds, and
+  characterised by exposed red brickwork, corrugated iron roofing on the sheds, and
   large, grime-streaked loading bay doors.
 ---
 

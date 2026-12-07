@@ -12,14 +12,14 @@ secrets_here: Davies Wealth Management
 lighting_kelvin: 3500K (Functional Office Fluorescent)
 where_it_is: Coleshill, West Midlands, situated within a low-density business park
   setting off a major arterial road. The park is surrounded by light industrial units
-  and commercial service roads. Access is via a large, asphalt-paved parking lot.
+  and commercial service roads. Access is via a large, asphalt-paved car park.
 appearance: 'The architecture is typical mid-to-late 20th-century commercial park
   design: low-rise, modular units constructed primarily of pale red brick and pre-cast
   concrete panels. The facade features large, rectangular, aluminum-framed windows
   set into the brickwork. Internally, the layout is open-plan, with suspended acoustic
   ceiling tiles, carpeted concrete floors, and modular cubicle partitions. The focal
   point is usually a functional reception desk and a large, internal window overlooking
-  the parking lot.'
+  the car park.'
 ---
 
 # Coleshill Office Park
@@ -30,6 +30,6 @@ appearance: 'The architecture is typical mid-to-late 20th-century commercial par
 
 - Modular, utilitarian brick and concrete construction.
 - Large, functional aluminum-framed windows; minimal decorative elements.
-- Extensive, slightly neglected tarmac parking lot with painted white lines.
+- Extensive, slightly neglected tarmac car park with painted white lines.
 - Visible roller shutters on service entrances and loading bays.
 - Minimalist, low-maintenance landscaping (e.g., small, hardy shrubs in concrete planters).

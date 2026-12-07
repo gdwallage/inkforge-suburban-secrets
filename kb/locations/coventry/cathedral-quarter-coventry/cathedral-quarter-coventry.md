@@ -3,7 +3,7 @@ id: cathedral-quarter-coventry
 name: Cathedral Quarter, Coventry
 parent_id: coventry
 location_type: Area
-atmosphere: The atmosphere is dense and urban, characterized by the constant low hum
+atmosphere: The atmosphere is dense and urban, characterised by the constant low hum
   of city traffic and pedestrian chatter. The air often carries the smell of damp
   stone, exhaust fumes, and strong coffee from nearby cafes. Lighting is generally
   diffused and cool under typical West Midlands overcast skies, lending a muted, slightly
@@ -27,7 +27,7 @@ appearance: The area is defined by a mix of late Victorian and early 20th-centur
 <!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.
      InkForge auto-pulls every 60s and uses parent_id to nest rooms/buildings inside streets/districts. -->
 
-- Dominant material palette: Dark red/brown stock brick, gray stone, black metalwork.
+- Dominant material palette: Dark red/brown stock brick, grey stone, black metalwork.
 - Architectural mix: Victorian terraced housing converted to commercial use.
 - Street geometry: Narrow, canyon-like streets with high building density.
 - Focal details: Period sash windows, roller shutters on ground-floor units, worn pavement slabs.

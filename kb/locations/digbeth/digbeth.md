@@ -11,7 +11,7 @@ atmosphere: The atmosphere is gritty and transitional; a constant hum of deliver
 secrets_here: Restaurant business dealings, nightlife, and cultural events.
 lighting_kelvin: 3500K (Mixed/Street Lighting) / 2700K (Warm Interior Spotlights)
 where_it_is: Digbeth, Birmingham, West Midlands. It sits adjacent to the Jewellery
-  Quarter and the inner city industrial zones, characterized by a transition from
+  Quarter and the inner city industrial zones, characterised by a transition from
   old Victorian brick warehouses to modern, mixed-use commercial developments.
 appearance: The district is a patchwork of late 19th and early 20th-century industrial
   brickwork, often painted or exposed, contrasting sharply with new, minimalist steel-and-glass

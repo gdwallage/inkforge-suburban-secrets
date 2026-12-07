@@ -1,6 +1,6 @@
 ---
 id: great-western-arcade
-name: great-western-arcade
+name: Great Western Arcade
 lighting_kelvin: 3500K (Mixed Daylight/Historic Incandescent)
 where_it_is: Central Birmingham, UK. A covered Victorian shopping arcade situated
   near major commercial thoroughfares, providing a sheltered, enclosed passage through
@@ -17,7 +17,7 @@ atmosphere: The acoustics are highly reverberant due to the hard surfaces and hi
   glass roof.
 ---
 
-# great-western-arcade
+# Great Western Arcade
 
 ## Spatial & Architectural Details
 <!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.

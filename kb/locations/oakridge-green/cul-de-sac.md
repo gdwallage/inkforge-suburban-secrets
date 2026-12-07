@@ -11,7 +11,7 @@ secrets_here: Affluent families hiding various secrets and hidden lives.
 lighting_kelvin: 5000K (Overcast Daylight) / 2700K (Street Lamp)
 where_it_is: The Wickets is a residential street within the Oakridge Green area, situated
   in the affluent commuter belt north of Birmingham, near Sutton Coldfield. It is
-  characterized by its quiet, established suburban setting, bordered by typical well-maintained
+  characterised by its quiet, established suburban setting, bordered by typical well-maintained
   residential avenues.
 appearance: The street is lined predominantly with mid-century semi-detached and detached
   brick houses, typical of post-war suburban expansion in the West Midlands. The facades

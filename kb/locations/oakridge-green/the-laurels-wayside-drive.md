@@ -1,7 +1,7 @@
 ---
 id: the-laurels-wayside-drive
 parent_id: oakridge-green
-name: the-laurels-wayside-drive
+name: '"The Laurels" (12 Wayside Drive)'
 lighting_kelvin: 2700K (Warm Interior/Spotlight) / 3500K (Exterior Dusk)
 where_it_is: 12 Wayside Drive, situated within the highly affluent Oakridge Green
   area, immediately adjacent to the boundary of Little Aston. The property is set
@@ -21,7 +21,7 @@ atmosphere: The interior acoustics are highly dampened by heavy drapes and thick
   surfaces, giving a sense of controlled, quiet formality.
 ---
 
-# the-laurels-wayside-drive
+# "The Laurels" (12 Wayside Drive)
 
 ## Spatial & Architectural Details
 <!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.

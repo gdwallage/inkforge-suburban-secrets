@@ -16,7 +16,7 @@ where_it_is: Four Oaks, situated in the affluent suburbs bordering Sutton Coldfi
 appearance: The architecture is predominantly late Victorian or early 20th-century,
   featuring substantial detached and semi-detached houses built from dark red or buff
   brick. Properties feature high, often stone or rendered boundary walls and mature,
-  dense hedging. Interior spaces, where visible, are characterized by high ceilings,
+  dense hedging. Interior spaces, where visible, are characterised by high ceilings,
   original timber sash windows, and polished hardwood flooring. Driveways are typically
   paved with block paving or set in gravel.
 ---

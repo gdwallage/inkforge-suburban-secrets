@@ -11,10 +11,9 @@ atmosphere: The atmosphere is brisk and functional, typical of a central busines
   the canopy of modern street lamps.
 secrets_here: Financial fraud, corporate espionage, and legal disputes.
 lighting_kelvin: 3500K (Mixed Commercial/LED) / 4500K (Daylight)
-where_it_is: Colmore Row, Birmingham, West Midlands. It runs parallel to the main
-  thoroughfare of Colmore Row, bordered by the older, more ornate Georgian/Victorian
-  commercial buildings and modern office blocks. The approach is from the central
-  business district, characterized by heavy vehicle traffic.
+where_it_is: Colmore Row, central Birmingham, West Midlands—the historic commercial
+  spine running along the ridge above St Philip's Cathedral Square, bordered by Snow
+  Hill Station to the north and Victoria Square to the west.
 appearance: The street is a mix of late Victorian commercial terraces and mid-20th-century
   office conversions. Facades are predominantly red and grey stock brick, often featuring
   original sash windows or modern aluminium replacements. The ground floor units are

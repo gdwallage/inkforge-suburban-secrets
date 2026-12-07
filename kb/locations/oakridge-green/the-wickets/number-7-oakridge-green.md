@@ -19,7 +19,7 @@ secrets_here: '1) Bay Window Observation Post: 5-facet bay behind semi-opaque cr
 where_it_is: A detached modernist residence located in a quiet, established suburban
   cul-de-sac near Sutton Coldfield, West Midlands. The property sits back from the
   pavement, bordered by mature, dense hedgerows and a low brick retaining wall.
-appearance: The house is a 1968 modernist structure, characterized by dark brown Ibstock
+appearance: The house is a 1968 modernist structure, characterised by dark brown Ibstock
   facing brickwork and severe, deep horizontal eaves. The first-floor gables feature
   contrasting, weathered cedar cladding. Internally, the ground floor exhibits rectilinear
   geometry, with original polished concrete floors, dark timber window frames, and

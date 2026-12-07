@@ -3,7 +3,7 @@ id: shropshire
 name: Shropshire
 parent_id: ''
 location_type: County
-atmosphere: The atmosphere is quiet and insulated, characterized by the damp, earthy
+atmosphere: The atmosphere is quiet and insulated, characterised by the damp, earthy
   scent of old stone and woodsmoke. Acoustics are heavy and reverberant due to the
   high, vaulted ceilings and thick walls. The light quality is often diffuse and cool,
   filtering through the large windows, contrasting with the warm, flickering glow

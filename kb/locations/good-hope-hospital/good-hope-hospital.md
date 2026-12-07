@@ -16,7 +16,7 @@ where_it_is: Located within the Castle Bromwich area of Birmingham, likely situa
 appearance: The building is typical post-war municipal architecture (1950s-1960s),
   constructed primarily of pale, utilitarian brickwork and concrete panels. The exterior
   features long, repetitive window banks, often with metal or aluminum frames, and
-  a flat roofline. Internally, the layout is highly functional, characterized by long
+  a flat roofline. Internally, the layout is highly functional, characterised by long
   corridors, tiled floors (often linoleum or quarry tile), and suspended acoustic
   ceiling tiles. Walls are painted in institutional off-whites or pale greens.
 ---

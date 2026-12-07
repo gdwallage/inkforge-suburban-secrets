@@ -1,6 +1,6 @@
 ---
 id: campbell-lewis-solutions
-name: campbell-lewis-solutions
+name: Campbell & Lewis Solutions
 lighting_kelvin: 3500K (Warm Office/Daylight Mix)
 where_it_is: Located on Bird Street in Lichfield, a historic town centre, likely situated
   within a row of traditional stone or brick terraced buildings. It is a discreet,
@@ -20,7 +20,7 @@ atmosphere: The atmosphere is one of quiet, established professionalism; the aco
   windows is diffused, suggesting a quiet, overcast day typical of the Midlands.
 ---
 
-# campbell-lewis-solutions
+# Campbell & Lewis Solutions
 
 ## Spatial & Architectural Details
 <!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.

@@ -13,7 +13,7 @@ lighting_kelvin: 3500K (Overcast Daylight) / 2700K (Interior Warm)
 where_it_is: Little Aston, North of Sutton Coldfield, West Midlands. The setting is
   a quiet, established residential street, often bordered by mature oak trees and
   low boundary walls, leading towards the A512 corridor.
-appearance: The architecture is predominantly late Victorian or Edwardian, characterized
+appearance: The architecture is predominantly late Victorian or Edwardian, characterised
   by deep red or brown stock brickwork. Houses feature large bay windows, often with
   original timber sash windows, and are set back from the pavement by extensive, manicured
   front gardens. Many properties have undergone modern extensions, typically rendered

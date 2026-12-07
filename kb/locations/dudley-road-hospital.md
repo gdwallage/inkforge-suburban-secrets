@@ -14,7 +14,7 @@ where_it_is: Located in the Dudley Road area of Birmingham, serving as a large, 
   institutional block. It sits adjacent to standard urban terraced housing and is
   accessed via a wide, slightly uneven tarmac service road.
 appearance: The architecture is Brutalist-influenced mid-20th-century institutional
-  design, characterized by repetitive, modular geometry. The exterior is predominantly
+  design, characterised by repetitive, modular geometry. The exterior is predominantly
   exposed reddish-brown brickwork interspersed with large, poured concrete window
   surrounds. Internally, the corridors feature low ceilings, polished linoleum flooring,
   and pale, institutional green or beige painted walls. Focal points include heavy,

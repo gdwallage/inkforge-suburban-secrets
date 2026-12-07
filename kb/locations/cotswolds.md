@@ -3,7 +3,7 @@ id: cotswolds
 name: Cotswolds
 parent_id: ''
 location_type: Rural Area
-atmosphere: The atmosphere is quiet and damp, characterized by the smell of wet earth,
+atmosphere: The atmosphere is quiet and damp, characterised by the smell of wet earth,
   woodsmoke, and cut grass. The light quality is diffused and soft, often filtered
   through low-hanging cloud cover. Acoustics are dominated by the muffled sounds of
   distant traffic or the rustle of leaves in the mature trees. The overall mood is

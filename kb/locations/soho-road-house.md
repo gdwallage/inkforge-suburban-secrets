@@ -7,7 +7,7 @@ atmosphere: The interior light is dim, filtered by old, slightly grimy glass, gi
   a warm but heavy, slightly melancholic feel. Acoustics are highly reverberant due
   to the hard plaster and wooden surfaces. The prevailing smells are a mix of old
   dust, damp plaster, and stale cooking oil. The street mood is utilitarian and busy,
-  characterized by the low rumble of passing traffic.
+  characterised by the low rumble of passing traffic.
 secrets_here: Family secrets, political discussions, and community gossip.
 lighting_kelvin: 2700K (Warm Interior/Damp)
 where_it_is: A typical, slightly neglected Victorian terraced house located off Soho
