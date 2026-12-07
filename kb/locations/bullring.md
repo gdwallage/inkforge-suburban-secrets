@@ -4,37 +4,36 @@ name: Bullring (Birmingham)
 parent_id: ''
 location_type: Shopping District / Urban Retail Hub
 lighting_kelvin: 4000K (Cool Retail Atrium Glare) / 5000K (Display Spotlights)
-atmosphere: 'Birmingham''s gleaming commercial cathedral—where 15,000 spun-aluminium
-  discs ripple across the electric-blue skin of the Selfridges building, throwing
-  distorted silver reflections across St Martin''s Square. Inside the three-tier glass-vaulted
-  malls, the air is climate-controlled and over-perfumed: warm espresso steam from
-  ground-floor kiosks colliding with tester clouds of designer fragrance, piped chart
-  pop, and the constant hiss of escalators ferrying commuters from New Street Station.
-  Outside on the tiered concrete terraces, the medieval sandstone spire of St Martin
-  in the Bull Ring stands stubbornly beside the polished bronze Bull sculpture, rain-slicked
-  steps dropping sharply down toward Moor Street Queensway and the soot-darkened railway
-  arches of Digbeth—less than five minutes on foot from where Darren Hollis''s syndicate
-  moves cash.'
-secrets_here: 'A high-footfall anonymity zone where suburban respectability and urban
-  reinvention collide:
+where_it_is: 'Central Birmingham, directly east of New Street Station and Grand Central,
+  bordered by Moor Street Queensway and St Martin''s Queensway. Five minutes on foot
+  from Moor Street Station and the northern edge of Digbeth''s railway arches.'
+appearance: 'Three-tier glass-and-steel indoor shopping centre split across East and
+  West malls linked by an elevated glazed skybridge over Smallbrook Queensway. Anchored
+  on the east side by the undulating electric-blue Selfridges building clad in 15,000
+  spun-aluminium discs. Outside, tiered granite and concrete terraces step down across
+  St Martin''s Square past the polished bronze Bull sculpture to the medieval sandstone
+  parish church of St Martin in the Bull Ring. Inside: wide pale-stone concourses,
+  glass-balustraded balconies, banks of escalators, high-street flagship stores (Zara,
+  Arket, Selfridges), and ground-floor coffee kiosks.'
+atmosphere: 'Climate-controlled, bright, and relentlessly busy. Inside the vaulted
+  glass atriums, warm espresso steam from ground-floor kiosks mixes with tester clouds
+  of department-store perfume, piped chart pop, and the steady mechanical hiss of
+  escalators carrying commuters up from New Street. Outside on St Martin''s Square,
+  wind funnels off the concrete terraces, rain darkens the granite steps, and street
+  buskers compete with the low traffic rumble along Moor Street Queensway.'
+linked_people: 'Lewis, Gemma; Campbell, Maria; Bennett, Chloe'
+linked_plotlines: 'Book 2, Ch 5 (The Metamorphosis): Gemma retires her beige suburban
+  knitwear here, buying tailored black cigarette trousers, pointed Italian ankle boots,
+  and deep plum lipstick.
 
-  - Gemma Lewis''s Metamorphosis (Book 2, Ch 5): Retires her beige suburban knitwear
-  inside high-end department changing rooms, stepping out in high-waisted black cigarette
-  trousers, pointed Italian ankle boots, and deep plum lipstick—catching her own gaze
-  in the three-way mirrors and realising she enjoys being looked at.
+  Maria Campbell shops Bullring boutiques for her weekend jewel-toned bodycon midi-dresses
+  and camel wool wrap coats.
 
-  - Maria Campbell''s Off-Duty Armour: Sources her vibrant weekend jewel-toned bodycon
-  midi-dresses (burnt orange, emerald green, rich plum) and camel wool wrap coats
-  once the Sparkle & Shine tabard goes into the van boot.
-
-  - Chloe Bennett''s Class Mirror: Studied A-level past papers on the top deck of
-  the No. 33 bus as a Kingstanding teenager while classmates loitered here; as a 27-year-old
-  nurse, buys sharp Zara and Arket blazers while feeling the quiet gulf between price
-  tags and her £80/month disposable income.
-
-  - Tactical Utility: Dense CCTV at entrances, zero privacy on main concourses, but
-  ideal for losing a tail through New Street / Grand Central or crossing into Digbeth
-  via the Moor Street underpasses.'
+  Chloe Bennett buys off-duty Zara and Arket blazers here (contrasting with her teenage
+  Saturdays studying A-levels on the No. 33 bus).'
+secrets_here: 'Dense CCTV on entrances and zero privacy on main concourses, but high
+  footfall makes it effective for losing a tail through the New Street / Grand Central
+  concourse or slipping east under Moor Street Queensway into Digbeth.'
 ---
 
 # Bullring (Birmingham)
@@ -43,7 +42,6 @@ secrets_here: 'A high-footfall anonymity zone where suburban respectability and 
 <!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.
      InkForge auto-pulls every 60s and uses parent_id to nest rooms/buildings inside streets/districts. -->
 
-- **Selfridges Atrium (Upper Level):** White sculptural curved balconies, luxury beauty and lingerie concessions, crisp 5000K overhead spotlights that make silk and deep plum lipstick look razor-sharp.
-- **St Martin's Square & Bronze Bull:** Open-air granite piazza linking the glass retail towers to the Victorian/medieval parish church of St Martin in the Bull Ring; wet flagstones, buskers, commuters.
-- **Moor Street Threshold:** The psychological border of *Suburban Secrets*—one step east off the manicured retail terraces and the 4000K glass sheen collapses into Digbeth's red-brick viaducts, diesel damp, and canal lock gates.
-- **Narrative Function:** Visual bridge between Oakridge Green's repressed 2200K suburban quiet and Digbeth's 6000K underworld—the stage where Gemma consciously performs and claims her new visible power.
+- **Selfridges Atrium (Upper Level):** Sculptural curved white balconies, luxury beauty and lingerie concessions, crisp 5000K overhead display spotlights.
+- **St Martin's Square & Bronze Bull:** Open-air granite piazza linking the glass retail towers to the sandstone parish church of St Martin in the Bull Ring.
+- **Moor Street Threshold:** One step east off the manicured retail terraces and the 4000K glass sheen gives way to Digbeth's red-brick viaducts, diesel damp, and canal lock gates.
