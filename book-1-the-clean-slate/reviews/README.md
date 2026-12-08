@@ -1,12 +1,12 @@
 # Reviews & Editorial Scorecard — The Clean Slate
 
-- **Average Reader Score:** **8.6 / 10**
+- **Average Reader Score:** **8.5 / 10**
 - **Total Open Editor Actions:** **29**
 
 ## Reader Reviews & Scores
 | Reader Style | Status | Chapters Reviewed | Score |
 | :--- | :--- | :---: | :---: |
-| [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | open | 3 | **8.6/10** |
+| [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | open | 4 | **8.5/10** |
 | [Dark Comedy & Character-Driven Fiction Reader](./reader-dark-comedy-character-driven-fiction-reader.md) | pending | 0 | _Pending_ |
 | [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | pending | 0 | _Pending_ |
 | [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | pending | 0 | _Pending_ |
