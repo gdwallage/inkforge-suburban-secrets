@@ -23,12 +23,8 @@ appearance: The area is defined by heavy, soot-stained red-brick industrial arch
 
 # Digbeth Canal Corridors
 
-## Spatial & Architectural Details
-<!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.
-     InkForge auto-pulls every 60s and uses parent_id to nest rooms/buildings inside streets/districts. -->
+The Digbeth Canal Corridors are a narrow, linear stretch of post-industrial zone running alongside the Birmingham Canal Navigations (BCN) in Digbeth, Birmingham. Bordered by derelict Victorian warehouses to the north and the canal towpath to the south, the area is a blend of heavy, soot-stained red brick, grey concrete, and oxidized steel. The buildings, dating from the late 19th and early 20th centuries, feature large, segmented arched windows that are often boarded up or replaced with corrugated metal roller shutters. The ground is a mix of uneven tarmac and cracked concrete towpath, with the canal itself featuring heavy, dark mooring bollards and rusting iron railings.
 
-- Dominant material palette: Soot-stained red brick, grey concrete, oxidized steel.
-- Architectural feature: High, segmented arched windows on warehouse facades.
-- Ground surface: Uneven, patched tarmac and rough concrete towpath.
-- Focal element: The canal itself, featuring heavy, dark mooring bollards and rusting iron railings.
-- Visual texture: Heavy patina of industrial grime and weathering.
+The atmosphere is consistently diffuse and grey, reflecting the overcast West Midlands sky. The acoustics are dominated by the low, rhythmic sloshing of water against the canal walls and the distant rumble of city traffic. The air carries a damp, metallic smell mixed with the scent of stagnant canal water and diesel fumes from passing barges. The general mood is one of functional, heavy urban decay, with a patina of industrial grime and weathering adding to the visual texture.
+
+The area is known for unlicensed scrap operations and syndicate safe houses, hidden within the shadows of the decaying warehouses and along the canal towpath.

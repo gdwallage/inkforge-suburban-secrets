@@ -16,10 +16,4 @@ secret_dynamic: 200-tablet Schedule 2 temazepam deficit in Oakridge Health Centr
   Controlled Drugs register
 ---
 
-# SEC-01: character:vance-julian —[hides_deficit_at]→ location:oakridge-health-centre
-
-- **Secret / Leverage:** 200-tablet Schedule 2 temazepam deficit in Oakridge Health Centre's Controlled Drugs register
-- **Known By (Initial):** Diverter, Dr. Vance (suspected)
-- **Learned By Gemma:** Book 1, Act I (Ch 1)
-- **First Appears:** B1 Ch 1
-- **Payoff:** B1 Act IV clinic exoneration
+Dr. Julian Vance is hiding a significant shortage of 200 tablets of Schedule 2 temazepam at Oakridge Health Centre. This deficit is known to the Diverter and is suspected by Dr. Vance himself. Gemma uncovers this secret in Book 1, Act I, Chapter 1. The revelation serves as a critical piece of evidence that helps exonerate Dr. Vance in Act IV of the same book.

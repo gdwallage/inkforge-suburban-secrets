@@ -35,9 +35,9 @@ secret_life: 'Psychological Reality: Narcissistic sociopath with a lifelong Soli
   and diamorphine) which Sterling resold into Birmingham''s nightclub circuit.
 
 
-  Fatal Blind Spot: Embezzled £400,000 from client trust funds while preparing to flee
-  to Marbella—failing to realise his own partner Arthur Cross was auditing their joint
-  escrow accounts.'
+  Fatal Blind Spot: Embezzled £400,000 from client trust funds while preparing to
+  flee to Marbella—failing to realise his own partner Arthur Cross was auditing their
+  joint escrow accounts.'
 voice: 'Cadence & Speech: Loud, clubbable, condescending golf-club banter masking
   predatory malice; oozes false bonhomie over gin-and-tonics while quietly probing
   for leverage.
@@ -54,22 +54,19 @@ arc: 'Book 1 (The Clean Slate): Extorts Dr. Julian Vance and blackmails a relief
 
 # Sterling, Roger
 
-## Autobiography / Source Material
-<!-- Paste or edit full character biography/autobiography directly in GitHub below.
-     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
+## Origins, Childhood, and the Thirst for Status
 
-### 1. Origins, Childhood, and the Thirst for Status
+Born in 1965 in Solihull, Roger Sterling was the only son of a mid-tier automotive parts supplier. He grew up with a deep-seated resentment towards hereditary wealth. At King Edward’s School, he bullied scholarship students while ingratiating himself with the sons of magistrates and landed gentry. He entered the commercial real estate market in Birmingham in the late 1980s during the deregulation boom, discovering that commercial land rezoning and tenant leases were lucrative arenas for discreet bribes, insider favours, and undisclosed commissions.
 
-Born in 1965 in Solihull, the only son of a mid-tier automotive parts supplier. Roger grew up with a deep chip on his shoulder regarding hereditary wealth. At King Edward’s School, he was the boy who bullied scholarship students while currying favour with the sons of magistrates and landed gentry. He entered commercial real estate in Birmingham in the late 1980s during the deregulation boom, discovering that commercial land rezoning and tenant leases were lucrative arenas for discreet bribes, insider favours, and undisclosed commissions.
+## Psychological Architecture & The Extortion Trade
 
-### 2. Psychological Architecture & The Extortion Trade
+Sterling was a narcissistic sociopath wrapped in Pringle golf sweaters and expensive club ties. He viewed suburban respectability not as a moral standard, but as a marketplace of vulnerabilities. As captain of Little Aston Golf Club and a prominent commercial developer, Sterling sat at the centre of the local gossip network. When his development firm faced bankruptcy due to speculative warehouse investments in Digbeth, he did not downsize. Instead, he systematically weaponised the secrets of his neighbours.
 
-Sterling was a narcissistic sociopath wrapped in Pringle golf sweaters and expensive club ties. He viewed suburban respectability not as a moral standard, but as a marketplace of vulnerabilities. As captain of Little Aston Golf Club and a prominent commercial developer, Sterling sat at the centre of the local gossip network. When he discovered that his development firm was facing bankruptcy due to speculative warehouse investments in Digbeth, he did not downsize. Instead, he systematically weaponised the secrets of his neighbours.
+Sterling used private couriers and cut-out letters to extort affluent residents. He targeted Dr. Julian Vance after spotting his car outside *The Sanctuary* in the Jewellery Quarter, demanding £10,000 in cash and diverted Schedule 2 pharmaceuticals (temazepam and diamorphine) which Sterling sold to private buyers in the Birmingham nightclub circuit.
 
-* **The Modus Operandi:** Sterling used private couriers and cut-out letters to extort affluent residents. He targeted Dr. Julian Vance after spotting his car outside *The Sanctuary* in the Jewellery Quarter, demanding £10,000 in cash and diverted Schedule 2 pharmaceuticals (temazepam and diamorphine) which Sterling sold to private buyers in the Birmingham nightclub circuit.
-* **The Blind Spot:** Sterling believed that because his victims were terrified of public shame, they were powerless. He failed to realise that his business partner, Arthur Cross, was conducting a forensic audit of their joint escrow accounts.
+Sterling believed that because his victims were terrified of public shame, they were powerless. He failed to realise that his business partner, Arthur Cross, was conducting a forensic audit of their joint escrow accounts.
 
-### 3. Physical Appearance & Wardrobe
+## Physical Appearance & Wardrobe
 
 * **Age at Death:** 59
 * **Address:** "The Laurels", 12 Wayside Drive, Oakridge Green (gated 6-bedroom mock-Tudor mansion).
@@ -77,6 +74,6 @@ Sterling was a narcissistic sociopath wrapped in Pringle golf sweaters and expen
 * **Wardrobe:** High-end country-club casual—yellow and navy merino knitwear from Lyle & Scott, pressed beige cavalry twill trousers, quilted Barbour gilets, and two-tone brogue golf shoes. On formal occasions, double-breasted navy blazers with brass crest buttons and a vintage gold Rolex Submariner.
 * **Scent:** Penhaligon’s Blenheim Bouquet layered heavily over gin and peppermint breath lozenges.
 
-### 4. Downfall & The Fatal Staircase
+## Downfall & The Fatal Staircase
 
 Sterling’s murder at the foot of his mahogany gallery staircase was initially suspected by DI Karen Croft to be Dr. Vance’s doing. In reality, it was executed by his partner Arthur Cross, who discovered Sterling had embezzled £400,000 from client trust funds and was preparing to flee to Marbella. Gemma’s neurodivergent audit of the health centre’s sign-in sheets and prescription serial logs ultimately exonerated Vance and exposed the real financial crime behind the fall.

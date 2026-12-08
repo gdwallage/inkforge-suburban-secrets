@@ -7,17 +7,19 @@ title: ''
 nickname: ''
 age: ''
 role: Maria's ex-husband
-public_face: A stable and hardworking engineer at Jaguar Land Rover.
-secret_life: Desired a traditional, docile wife and struggled with Maria's independence.
-voice: Affectionate but controlling, with a desire for conventional domesticity.
-arc: Their marriage ended amicably when Maria's desire for independence and personal
-  freedom clashed with Marcus's expectations.
+public_face: Marcus maintains the facade of a stable, hardworking engineer at Jaguar
+  Land Rover, presenting himself as a reliable pillar of the community.
+secret_life: Beneath the veneer of stability, Marcus harbors a deep-seated desire
+  for a traditional, docile domestic life. He struggled profoundly with Maria's inherent
+  independence and refusal to conform to his conventional expectations.
+voice: His communication style is outwardly affectionate, but it is underpinned by
+  a controlling tendency and a persistent yearning for the rigid structure of conventional
+  domesticity.
+arc: The marriage ended amicably, but only after the fundamental clash between Maria's
+  fierce need for personal freedom and Marcus's rigid expectations for their shared
+  life became irreconcilable.
 ---
 
 # Campbell, Marcus
 
-## Autobiography / Source Material
-<!-- Paste or edit full character biography/autobiography directly in GitHub below.
-     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
-
-They married young and had a conventional relationship until Marcus's desire for a traditional wife clashed with Maria's independence, leading to their amicable divorce.
+Marcus and Maria married young, building a conventional life together. For a time, their relationship appeared stable, built on the promise of a shared, traditional future. However, the marriage began to fray as Marcus's deeply ingrained desire for a docile, traditional wife clashed violently with Maria's innate need for independence and personal freedom. This fundamental misalignment eventually led to their amicable divorce, leaving behind a shared history of clashing expectations.

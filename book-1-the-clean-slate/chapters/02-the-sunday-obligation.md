@@ -134,6 +134,18 @@ His hands, which spent their days signing off on compliance reports and high-gra
 
 Mark paused, propped on one elbow above her. His eyes were shadowed in the dim room, and the fleeting flicker of irritation in them was sharp and immediate, the kind of impatience reserved for a poorly timed quarterly report that missed its projected profit margin.
 
+at. Her fingers brushed against the smooth, cold leather compartment of Mark’s spare car keys—a set she had picked up from the surgery desk earlier that week, a minor procedural oversight. The weight of the keys felt disproportionate to their size, a sudden, heavy anchor in her palm.
+
+Sunday morning arrived at Number 4 The Wickets not with the hopeful chirp of a dawn chorus, but with the low, grinding sigh of the boiler kicking in in the utility cupboard. It was the sound of reliable, predictable infrastructure, a steady, rhythmic *thump-click* announcing the start of another perfectly ordinary day.
+
+Through the gaps in the slate-blue blackout curtains, the November light was the colour of skimmed milk—a diffuse, melancholic sheen that promised warmth but delivered only a sterile, washed-out clarity. Beside Gemma, the super-king mattress barely dipped. Mark slept on his back, perfectly aligned with the edge of the frame, breathing through his nose with a thin, dry whistle. Even in repo
+
+# Chapter 3: The Prescription Audit
+
+Monday morning at Oakridge Health Centre always had that specific, clinical smell: industrial pine disinfectant mixed with damp wool and the faint, stale scent of lukewarm toast from the staff kitchen.
+
+By seven-fifteen, the winter sun was a grudging, watery smear, barely cutting through the dense rhododendrons lining Roman Road. Gemma Lewis sat behind the double-glazed acoustic barrier of the main reception office. Her fingers moved across the mechanical keyboard of the central server terminal with quiet competence. Outside, in the draught lobby, the persistent drizzle beat a steady, metallic tattoo against the aluminium doorframes. Through the tinted glass partition, the waiting room looked like an aba
+
 “Gem, listen. I’ve got three hours of spreadsheets waiting downstairs. The market volatility won’t wait for a nice, leisurely session. If we don't get this done now, the kids will be banging on the door, and I need to be clear-headed for the meeting. We have to maintain the rhythm, you know. It’s about efficiency.”
 
 He didn't wait for her consent. Efficiency. The word hung between them, a polished, corporate veneer over the raw intimacy. He shifted his weight, pressing her onto her back, his body heavy and unyielding as he pushed her knees apart with the hard, familiar pressure of his thigh. The friction was instant and dry, a testament to the lack of genuine, shared anticipation.
@@ -209,10 +221,6 @@ Gemma slipped inside the cloakroom and pulled the heavy door shut until it click
 The space was tight, smelling of damp wool, clean soap, and the slight, metallic tang of old leather from Mark’s expensive luggage. Her breath hitched, not in panic, but in the pure, sharp jolt of investigative focus. She slid her right hand inside the heavy black cashmere overcoat. Her fingers reached past the smooth, silk-twill viscose lining into the deep, tailored breast pocket, searching for the source of the rhythmic pulse.
 
 The space was tight, smelling of damp wool, the sharp, industrial scent of the cleaning fluids Maria used on the estate—a scent that perpetually clung to the commuter belt—and the faint, metallic tang of old leather from Mark’s expensive luggage. Her breath caught—not from fear, but from the sudden, sharp friction of the unknown against the perfectly calibrated surface of her routine.
-
-She slid her right hand deeper into the heavy black cashmere. Her fingertips reached past the tailored pocket lining, searching for the source of the low, relentless, synthetic rattle. They struck cold, hard plastic.
-
-Her breath caught—not from fear, but from the sudden, sharp friction of the unknown against the perfectly calibrated surface of her routine.
 
 She slid her right hand deeper into the heavy black cashmere. Her fingertips reached past the tailored pocket lining, searching for the source of the low, relentless, synthetic rattle. They struck cold, hard plastic.
 

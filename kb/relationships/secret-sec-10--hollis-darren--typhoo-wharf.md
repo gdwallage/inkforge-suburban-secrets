@@ -16,10 +16,4 @@ secret_dynamic: Darren Hollis plans a scorched-earth arson at Typhoo Wharf / The
   Lounge to destroy master ledgers and frame Oakridge Health Centre for £600k fraud
 ---
 
-# SEC-10: character:hollis-darren —[plans_arson_at]→ location:typhoo-wharf
-
-- **Secret / Leverage:** Darren Hollis plans a scorched-earth arson at Typhoo Wharf / The Velvet Lounge to destroy master ledgers and frame Oakridge Health Centre for £600k fraud
-- **Known By (Initial):** Hollis, enforcers, Croft (NCA intel)
-- **Learned By Gemma:** Book 5, Act I (Ch 1–2)
-- **First Appears:** B4 Ch 20 / B5 Ch 1
-- **Payoff:** B5 Act III zero-shots warehouse takedown; Campbell & Lewis Solutions launched
+Darren Hollis plans a scorched-earth arson at Typhoo Wharf / The Velvet Lounge to destroy master ledgers and frame Oakridge Health Centre for £600k fraud. This secret is known by Hollis, his enforcers, and Croft (NCA intel). Gemma learns of this plan in Book 5, Act I (Ch 1–2). The first appearance of this secret is in Book 4, Chapter 20 and Book 5, Chapter 1. The payoff occurs in Book 5, Act III with a zero-shots warehouse takedown and the launch of Campbell & Lewis Solutions.

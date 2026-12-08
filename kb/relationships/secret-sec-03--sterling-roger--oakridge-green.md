@@ -16,10 +16,4 @@ secret_dynamic: Roger Sterling blackmails Oakridge residents and skimmed from hi
   business partner before his fatal gallery-staircase fall
 ---
 
-# SEC-03: character:sterling-roger —[blackmails]→ location:oakridge-green
-
-- **Secret / Leverage:** Roger Sterling blackmails Oakridge residents and skimmed from his business partner before his fatal gallery-staircase fall
-- **Known By (Initial):** Sterling, business partner
-- **Learned By Gemma:** Book 1, Act II–III
-- **First Appears:** B1 Ch 7
-- **Payoff:** B1 Act IV homicide solved; earns Croft's intense respect
+Roger Sterling blackmails Oakridge residents and has been skimming money from his business partner before his fatal fall down the gallery stairs. This secret is known by Sterling's business partner and is discovered by Gemma in Book 1, Act II–III. The revelation of this secret helps solve the homicide in B1 Act IV, earning Croft's intense respect.

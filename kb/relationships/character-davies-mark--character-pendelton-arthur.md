@@ -15,16 +15,4 @@ power_balance: Artie has the advantage of being observant and potentially having
   over Mark, while Mark is aware of Artie's scrutiny
 ---
 
-Artie has noticed irregularities in Mark's behavior and is investigating his activities, creating tension and mutual suspicion
-
-<!-- Harmonised from artie-pendelton-mark-davies.md -->
----
-character_a: Artie Pendelton
-character_b: Mark Davies
-public_bond: Neighbouring relationship
-secret_dynamic: Artie witnesses Mark's illicit activities and records them
-power_balance: Unequal, with Artie having a strategic advantage in observing
-id: artie-pendelton-mark-davies
----
-
-Artie has been secretly observing and documenting Mark's illegal dealings
+Artie has noticed irregularities in Mark's behavior and is investigating his activities, creating tension and mutual suspicion. He has been secretly observing and documenting Mark's illegal dealings.

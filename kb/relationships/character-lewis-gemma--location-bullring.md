@@ -14,7 +14,4 @@ secret_dynamic: Sheds beige suburban knitwear for tailored black trousers, Itali
 power_balance: ''
 ---
 
-# character:lewis-gemma —[metamorphosis_at]→ location:bullring
-
-- **Public:** Shops high-end department stores in Book 2 Ch 5.
-- **Hidden / Story Link:** Sheds beige suburban knitwear for tailored black trousers, Italian ankle boots, and deep plum lipstick.
+Gemma frequents the Bullring in Book 2, Chapter 5, where she indulges in high-end shopping. Hidden from the casual observer, she transforms her appearance, trading her suburban attire for tailored black trousers, Italian ankle boots, and deep plum lipstick.

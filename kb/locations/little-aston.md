@@ -21,14 +21,4 @@ appearance: The architecture is predominantly late Victorian or Edwardian, chara
   polished hardwood or high-grade ceramic tile in the interiors.
 ---
 
-# Little Aston
-
-## Spatial & Architectural Details
-<!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.
-     InkForge auto-pulls every 60s and uses parent_id to nest rooms/buildings inside streets/districts. -->
-
-- Terraced and semi-detached properties, not detached villas, defining the streetscape.
-- High-quality, dark-tarmac driveways and stone or concrete kerbs.
-- Mature, dense landscaping (hedges, established trees) creating visual screening.
-- A mix of original brick facade and modern, minimalist rendered extensions.
-- Focal points include ornate iron railings and large, multi-paned sash windows.
+Little Aston is a quiet, established residential suburb north of Sutton Coldfield in the West Midlands. The streets are lined with mature oak trees and low boundary walls, leading towards the A512 corridor. The architecture is predominantly late Victorian or Edwardian, with deep red or brown stock brickwork and large bay windows. Many houses feature original timber sash windows and are set back from the pavement by extensive, manicured front gardens. Modern extensions, typically rendered in pale cream or grey, contrast with the original brickwork. High-quality, dark-tarmac driveways and stone or concrete kerbs are common, and mature landscaping, including dense hedges and established trees, provides visual screening. The atmosphere is one of controlled affluence and quiet routine, with the streets often diffused by heavy cloud cover, giving them a cool, muted light. The acoustics are dominated by the distant hum of traffic on the main roads and the occasional sound of lawnmowers or domestic activity. The prevalent smells are damp earth, freshly cut grass, and the faint, clean scent of expensive cleaning products.

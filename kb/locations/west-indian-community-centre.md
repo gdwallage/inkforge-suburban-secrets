@@ -26,12 +26,8 @@ appearance: The building is a utilitarian mid-century municipal block, construct
 
 # West Indian Community Centre
 
-## Spatial & Architectural Details
-<!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.
-     InkForge auto-pulls every 60s and uses parent_id to nest rooms/buildings inside streets/districts. -->
+The West Indian Community Centre is a utilitarian, mid-century municipal block located in Handsworth, Birmingham. It stands on a corner plot between a busy arterial road and a quiet side street, set back slightly from the pavement by a small, poorly maintained tarmac forecourt. The building’s exterior is predominantly pale concrete and dark red brickwork, reflecting the utilitarian, post-war municipal style.
 
-- Exterior: Predominantly pale concrete and dark red bond brickwork; utilitarian, post-war municipal style.
-- Interior: High ceiling, suspended acoustic tile, scuffed linoleum flooring, faded institutional beige paint.
-- Focal Fixtures: Rows of mismatched, heavy-duty folding chairs stacked against walls; exposed electrical conduit.
-- Windows: Large, segmented aluminum frames on the ground floor; slightly grimy, reflecting the urban environment.
-- Acoustics: Extremely high reverberation; sound bounces off hard surfaces.
+Inside, the main hall is a vast, high-ceilinged space with a polished, scuffed linoleum floor. The walls are painted a faded, institutional beige, and the ceiling is suspended acoustic tile, showing signs of water staining near the perimeter. Rows of mismatched, heavy-duty folding chairs are stacked against the walls, and exposed electrical conduits add to the utilitarian feel. The large, segmented aluminum-framed windows on the ground floor are slightly grimy, reflecting the urban environment.
+
+The acoustics inside the building are highly reverberant, amplifying every footstep and muffled sound. The lighting is functional but harsh, casting a slightly yellow-tinged glow across the worn furniture. The air inside is heavy, carrying the mingled smells of stale cooking oil, cheap cleaning disinfectant, and damp concrete. The exterior mood is typically overcast, reflecting the grey, industrial character of the surrounding terraced housing.

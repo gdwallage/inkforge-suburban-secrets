@@ -14,7 +14,4 @@ secret_dynamic: Fishes Dr. Vance's Sanctuary extortion note from his 12L pedal b
 power_balance: ''
 ---
 
-# character:campbell-maria —[cleans_and_monitors]→ location:oakridge-health-centre
-
-- **Public:** Commercial cleaning contractor via Sparkle & Shine Cleaning Services.
-- **Hidden / Story Link:** Fishes Dr. Vance's Sanctuary extortion note from his 12L pedal bin; operates with complete social invisibility.
+Maria Campbell is a commercial cleaning contractor for Oakridge Health Centre through Sparkle & Shine Cleaning Services. In her role, she maintains the centre's cleanliness and ensures it operates smoothly. However, Maria also has a hidden agenda: she secretly retrieves Dr. Vance's extortion note from his 12L pedal bin, operating with complete social invisibility.

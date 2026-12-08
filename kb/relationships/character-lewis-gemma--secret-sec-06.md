@@ -14,7 +14,4 @@ secret_dynamic: Clones Mark's 18GB Hollis SQLite database onto air-gapped SSD LE
 power_balance: ''
 ---
 
-# character:lewis-gemma —[holds_evidence]→ secret:sec-06
-
-- **Public:** Outwardly oblivious fiancée through Book 1.
-- **Hidden / Story Link:** Clones Mark's 18GB Hollis SQLite database onto air-gapped SSD LEX-01 in Book 1 Ch 23.
+Gemma appears to be Mark's oblivious fiancée throughout Book 1, but in Chapter 23, she secretly clones Mark's 18GB Hollis SQLite database onto an air-gapped SSD named LEX-01.

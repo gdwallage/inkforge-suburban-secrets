@@ -14,7 +14,4 @@ secret_dynamic: Co-hosts The Gilded Circle for 60 masked elites; mentors Gemma i
 power_balance: ''
 ---
 
-# character:patel-sunita —[hosts_retreat_at]→ location:highfields-hall
-
-- **Public:** High Street postmistress with no public tie to the Staffordshire manor.
-- **Hidden / Story Link:** Co-hosts The Gilded Circle for 60 masked elites; mentors Gemma in sensual authority; site of Book 3's pond murder.
+Sunita Patel, the High Street postmistress, maintains a public persona devoid of any connection to Highfields Hall, a sprawling Staffordshire manor. In reality, Sunita is a key figure behind the scenes, co-hosting The Gilded Circle, an exclusive retreat for sixty masked elites. She discreetly mentors Gemma in the art of sensual authority, guiding her through the intricate dynamics of the retreat. Highfields Hall also serves as the site of a pivotal event in Book 3, where a pond murder takes place, adding a layer of darkness to its opulent facade.

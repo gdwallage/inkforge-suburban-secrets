@@ -14,7 +14,4 @@ secret_dynamic: Kneels at the walnut prie-dieu under Mistress Vivienne to escape
 power_balance: ''
 ---
 
-# character:vance-julian —[submits_at]→ location:the-sanctuary
-
-- **Public:** No public link — outwardly conservative Senior Partner.
-- **Hidden / Story Link:** Kneels at the walnut prie-dieu under Mistress Vivienne to escape executive burnout; targeted by Roger Sterling.
+Dr. Julian Vance, an outwardly conservative Senior Partner, hides a secret life at The Sanctuary. He kneels at the walnut prie-dieu under Mistress Vivienne to escape the pressures of executive burnout. He is also targeted by Roger Sterling.

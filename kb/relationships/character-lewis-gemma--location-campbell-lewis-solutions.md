@@ -14,7 +14,4 @@ secret_dynamic: Independent discreet inquiries & corporate compliance firm co-fo
 power_balance: ''
 ---
 
-# character:lewis-gemma —[co_founds]→ location:campbell-lewis-solutions
-
-- **Public:** Restored Georgian office on Bird Street, Lichfield (Book 5 finale).
-- **Hidden / Story Link:** Independent discreet inquiries & corporate compliance firm co-founded with Maria Campbell.
+Gemma and Maria co-founded Campbell-Lewis Solutions, a discreet inquiries and corporate compliance firm, in a restored Georgian office on Bird Street, Lichfield. The office serves as a front for their private investigations and compliance work, maintaining a professional yet discreet presence in the community. The firm's true nature and the extent of their operations remain hidden from the public eye.

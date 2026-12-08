@@ -23,12 +23,10 @@ appearance: The architecture is Brutalist-influenced mid-20th-century institutio
 
 # Dudley Road Hospital
 
-## Spatial & Architectural Details
-<!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.
-     InkForge auto-pulls every 60s and uses parent_id to nest rooms/buildings inside streets/districts. -->
+Dudley Road Hospital is a large, functional institutional block located in the Dudley Road area of Birmingham. It sits adjacent to standard urban terraced housing and is accessed via a wide, slightly uneven tarmac service road. The hospital's architecture is Brutalist-influenced, with a repetitive, modular design featuring exposed reddish-brown brickwork and large poured concrete window surrounds. Internally, the corridors have low ceilings, polished linoleum flooring, and pale institutional green or beige painted walls. Heavy, bolted metal doors and functional, recessed lighting panels are focal points throughout the building.
 
-- Repetitive grid pattern of small, high-set sash windows.
-- Visible patina and staining on the concrete structural columns.
-- Heavy, industrial roller shutter doors on ground-floor service entrances.
-- Corridors feature low, dropped ceilings with exposed ventilation ducts.
-- Color palette is restricted to institutional beige, pale green, and raw reddish-brown brick.
+The hospital's atmosphere is sterile and slightly oppressive, with uniformly bright but flat lighting that creates a high-contrast environment. The acoustics are dominated by the echo of footsteps and the low hum of HVAC systems. The prevailing smell is a mix of industrial disinfectant (bleach) and stale, institutional air.
+
+Visible patina and staining on the concrete structural columns and repetitive grid patterns of small, high-set sash windows add to the building's industrial aesthetic. Heavy, industrial roller shutter doors on ground-floor service entrances further reinforce the hospital's utilitarian design.
+
+Corridors feature low, dropped ceilings with exposed ventilation ducts, contributing to the overall functional and slightly oppressive mood. The hospital houses medical records and confidential patient information, making it a location of significant secrecy and importance.

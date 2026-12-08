@@ -6,18 +6,13 @@ surname: Davies
 title: ''
 nickname: ''
 age: ''
-role: ''
-public_face: ''
-secret_life: ''
+role: Mark Davies's vulnerable younger sister
+public_face: Straw/nominee director for 14 High Street Vape Ltd
+secret_life: Exploited by Mark to serve as a Companies House straw/nominee director
+  for 14 High Street Vape Ltd, where forty stolen NHS FP10 prescription pads are traced
+  via the EPS server tracker.
 voice: ''
 arc: ''
 ---
 
-# Davies, Tanya
-
-## Autobiography / Source Material
-<!-- Paste or edit full character biography/autobiography directly in GitHub below.
-     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
-
-- **Role:** Mark Davies's vulnerable younger sister.
-- **Canonical Significance (Book 1):** Exploited by Mark as a Companies House straw/nominee director for `14 High Street Vape Ltd`, where the forty stolen NHS FP10 prescription pads (`OAK-8840`–`OAK-8879`) are traced via the EPS server tracker.
+Tanya Davies is Mark Davies's vulnerable younger sister. She plays a significant role in the story as a Companies House straw/nominee director for 14 High Street Vape Ltd. This position allows Mark to exploit her, using her to hide the forty stolen NHS FP10 prescription pads, which are later traced through the EPS server tracker.

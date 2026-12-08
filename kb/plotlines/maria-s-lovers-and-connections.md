@@ -11,4 +11,4 @@ payoff: Maria's romantic history and current relationships provide her with valu
   contacts and information, aiding her in her role as Gemma's ally.
 ---
 
-Maria's discreet and strategic romantic life helps her build a network of allies and sources of information.
+Maria's romantic life is discreet and strategic, helping her build a network of allies and sources of information. Her various lovers and connections offer her valuable insights and assistance, making her an indispensable ally to Gemma in their dangerous endeavors.

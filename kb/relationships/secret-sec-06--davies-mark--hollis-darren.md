@@ -16,10 +16,4 @@ secret_dynamic: Mark Davies launders Hollis Syndicate narcotics cash via Compani
   House shell companies, vape shops, car washes, and Lumina Studios
 ---
 
-# SEC-06: character:davies-mark —[launders_for]→ character:hollis-darren
-
-- **Secret / Leverage:** Mark Davies launders Hollis Syndicate narcotics cash via Companies House shell companies, vape shops, car washes, and Lumina Studios
-- **Known By (Initial):** Mark, Darren Hollis
-- **Learned By Gemma:** Book 1, Act IV (Ch 19 — backup laptop)
-- **First Appears:** B1 Ch 19
-- **Payoff:** B2 shell link; B4 deadbolts & eviction; B5 expedited plea deal
+Mark Davies is involved in a covert financial operation for Darren Hollis, laundering money from the Hollis Syndicate's narcotics trade through a network of shell companies registered with Companies House. This illicit activity also involves using vape shops, car washes, and Lumina Studios as fronts to hide the flow of illegal funds. Gemma discovers this secret in Book 1, Act IV, when she uncovers evidence on Mark's backup laptop. The revelation sets off a chain of events that unfolds across subsequent books, impacting Mark's relationship with Darren and leading to legal consequences.

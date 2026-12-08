@@ -11,4 +11,4 @@ payoff: Maria uses her knowledge of the local underworld to help Gemma uncover t
   money-laundering scheme, while also protecting herself from potential threats.
 ---
 
-Maria's extensive network of secrets and her ability to navigate the local criminal underworld provides a crucial advantage for Gemma, but also puts Maria at risk.
+Maria's extensive network of secrets and her ability to navigate the local criminal underworld provide a crucial advantage for Gemma, but also put Maria at significant risk. Maria's connections within the West Midlands criminal scene allow her to gather information and leverage her influence to uncover the money-laundering scheme. However, her deep involvement in the underworld exposes her to potential threats and dangers, forcing her to balance her desire to help Gemma with the need to protect herself.

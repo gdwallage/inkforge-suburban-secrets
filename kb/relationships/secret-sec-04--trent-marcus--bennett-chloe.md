@@ -16,10 +16,4 @@ secret_dynamic: Nurse Chloe Bennett is trapped in a coercive £20k distribution 
   by Marcus Trent (Lumina Studios, Aston)
 ---
 
-# SEC-04: character:trent-marcus —[extorts_contract_from]→ character:bennett-chloe
-
-- **Secret / Leverage:** Nurse Chloe Bennett is trapped in a coercive £20k distribution contract by Marcus Trent (Lumina Studios, Aston)
-- **Known By (Initial):** Chloe, Marcus Trent
-- **Learned By Gemma:** Book 2, Act I (Ch 1)
-- **First Appears:** B1 Ch 8 (seed) / B2 Ch 1
-- **Payoff:** B2 Act IV dawn raid voids contract; Chloe joins the core cabal
+Nurse Chloe Bennett is ensnared in a coercive £20,000 distribution contract imposed by Marcus Trent, the owner of Lumina Studios in Aston. Chloe and Trent are aware of the arrangement, and Gemma learns about it in Book 2, Act I, Chapter 1. The secret first surfaces in Book 1, Chapter 8, as a seed, and is fully revealed in Book 2, Chapter 1. The contract's hold over Chloe is broken during a dawn raid in Book 2, Act IV, paving the way for her to join the core cabal.

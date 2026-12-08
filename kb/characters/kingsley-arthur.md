@@ -6,18 +6,22 @@ surname: Kingsley
 title: ''
 nickname: ''
 age: ''
-role: ''
-public_face: ''
-secret_life: ''
-voice: ''
-arc: ''
+role: Senior Birmingham City Council planning officer
+public_face: Arthur Kingsley is a respected senior planning officer for the Birmingham
+  City Council, known for his meticulous attention to detail and adherence to regulations.
+secret_life: Arthur secretly attends the private retreat of Dev and Sunita Patel at
+  Highfields Hall, where he is murdered by a junior surveyor who is being blackmailed
+  by Darren Hollis to secure a casino planning permit.
+voice: Arthur speaks with a calm, authoritative tone, reflecting his professional
+  demeanor and commitment to the law. His voice carries a sense of responsibility
+  and duty.
+arc: Arthur's role in the story is pivotal as his murder sets off a chain of events
+  that forces Gemma, Maria, and Artie to delve deeper into the corruption within the
+  city council.
 ---
 
 # Kingsley, Arthur
 
-## Autobiography / Source Material
-<!-- Paste or edit full character biography/autobiography directly in GitHub below.
-     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
+Arthur Kingsley is a respected senior planning officer for the Birmingham City Council, known for his meticulous attention to detail and adherence to regulations. He is a man of principle, dedicated to upholding the law and ensuring that development projects meet stringent standards. However, his dedication to his work and the city's regulations leads to his tragic end.
 
-- **Role:** Senior Birmingham City Council planning officer.
-- **Arc (Book 3):** Secretly attends Dev and Sunita Patel's private retreat at Highfields Hall; murdered in the ornamental fountain by a Hollis-blackmailed junior surveyor because he was about to reject Darren Hollis's casino planning permit.
+Arthur secretly attends the private retreat of Dev and Sunita Patel at Highfields Hall, where he is murdered by a junior surveyor who is being blackmailed by Darren Hollis to secure a casino planning permit. This act of violence sets off a chain of events that forces Gemma, Maria, and Artie to delve deeper into the corruption within the city council.

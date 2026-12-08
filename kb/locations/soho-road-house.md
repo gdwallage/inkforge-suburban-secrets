@@ -23,12 +23,6 @@ appearance: 'The building is late Victorian, constructed from dark, load-bearing
 
 # Terraced Victorian House Off Soho Road
 
-## Spatial & Architectural Details
-<!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.
-     InkForge auto-pulls every 60s and uses parent_id to nest rooms/buildings inside streets/districts. -->
+The terraced Victorian house off Soho Road in Birmingham is a typical example of inner-city architecture, slightly neglected and soot-stained, blending into a tightly packed row of similar properties. The narrow pavement outside is uneven, and the low rumble of passing traffic adds to the utilitarian atmosphere. The exterior is constructed from dark, load-bearing red brick with visible signs of damp patching near the foundation. Original timber sash windows, some cracked or obscured by grime, line the facade, and decorative corbelling under the eaves adds a touch of Victorian charm.
 
-- Exterior: Dark, soot-stained red brickwork; visible signs of damp patching near the foundation.
-- Windows: Original timber sash windows; some panes are cracked or obscured by grime.
-- Interior: High ceilings with decorative plasterwork; original dark wood skirting boards and floorboards.
-- Focal Point: A worn, heavy oak front door with a brass knocker, set into a recessed porch.
-- Streetscape: Narrow, uneven pavement; adjacent properties are tightly packed, creating a canyon effect.
+Inside, the house boasts high ceilings with decorative plasterwork, original dark wood skirting boards, and floorboards that have darkened over time. The worn, heavy oak front door with a brass knocker is set into a recessed porch, creating a focal point. The interior light is dim, filtered through old, slightly grimy glass, giving a warm but heavy, slightly melancholic feel. The acoustics are highly reverberant due to the hard plaster and wooden surfaces, and the prevailing smells are a mix of old dust, damp plaster, and stale cooking oil.

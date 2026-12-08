@@ -14,7 +14,4 @@ secret_dynamic: Operates the 42U APC NetShelter shadow server rack (3x Dell R740
 power_balance: ''
 ---
 
-# character:davies-mark —[launders_through]→ location:the-velvet-lounge
-
-- **Public:** No public link — poses as a Coleshill IFA.
-- **Hidden / Story Link:** Operates the 42U APC NetShelter shadow server rack (3x Dell R740) reconciling 84 shell companies for Hollis.
+Mark Davies, the enigmatic figure behind the Velvet Lounge, maintains a facade as a legitimate financial advisor in Coleshill. In reality, he operates a sophisticated shadow server rack within the Velvet Lounge's premises, managing a network of 84 shell companies for his criminal benefactor, Hollis. This hidden operation allows him to launder illicit funds and maintain a low profile.

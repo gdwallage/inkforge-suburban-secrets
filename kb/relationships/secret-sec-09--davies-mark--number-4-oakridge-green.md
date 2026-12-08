@@ -17,10 +17,4 @@ secret_dynamic: Mark's abused secretary Elena skimmed £250,000 of Hollis cash f
   Mark's boot, triggering the 3:15 a.m. firebombing of Artie's house
 ---
 
-# SEC-09: character:davies-mark —[skimmed_by_elena]→ location:number-4-oakridge-green
-
-- **Secret / Leverage:** Mark's abused secretary Elena skimmed £250,000 of Hollis cash from Mark's boot, triggering the 3:15 a.m. firebombing of Artie's house
-- **Known By (Initial):** Elena
-- **Learned By Gemma:** Book 4, Act II (Ch 7)
-- **First Appears:** B4 Ch 1
-- **Payoff:** B4 Act III Elena safely relocated; Gemma checks Hollis with UKFIU dead-man's switch
+Mark's abused secretary, Elena, skimmed £250,000 from Hollis cash that Mark had stashed in his boot. This act of theft triggered a violent retaliation, culminating in a 3:15 a.m. firebombing of Artie's house. Gemma learns about this secret in Book 4, Act II, Chapter 7, and uses it to check Hollis with the UKFIU's dead-man's switch by the end of Book 4, Act III, ensuring Elena's safe relocation.

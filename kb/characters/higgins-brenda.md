@@ -6,18 +6,16 @@ surname: Higgins
 title: ''
 nickname: ''
 age: ''
-role: ''
-public_face: ''
-secret_life: ''
+role: Relief receptionist at Oakridge Health Centre
+public_face: Relief receptionist at Oakridge Health Centre
+secret_life: Unknown; her forged initials appear on the surgery stationery safe key
+  log after forty serialised FP10 prescription pad leaves go missing ahead of the
+  Friday  4:00 p.m. ICB Annual Audit.
 voice: ''
-arc: ''
+arc: Brenda's role is pivotal in the context of the missing prescription pads, suggesting
+  she may have a more significant involvement in the story than her public face suggests.
 ---
 
 # Higgins, Brenda
 
-## Autobiography / Source Material
-<!-- Paste or edit full character biography/autobiography directly in GitHub below.
-     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
-
-- **Role:** Relief receptionist at Oakridge Health Centre.
-- **Canonical Significance (Book 1):** Her forged initials appear on the surgery stationery safe key log after forty serialised FP10 prescription pad leaves (`OAK-8840`–`OAK-8879`) go missing ahead of the Friday 4:00 p.m. ICB Annual Audit.
+Brenda Higgins is a relief receptionist at Oakridge Health Centre. Her role is to cover for the regular receptionist when they are unavailable. However, she is also implicated in a significant event that occurs at the health centre: her forged initials appear on the surgery stationery safe key log after forty serialised FP10 prescription pad leaves go missing ahead of the Friday 4:00 p.m. ICB Annual Audit. This suggests that Brenda may have a more complex secret life and a deeper involvement in the story than her public face indicates.

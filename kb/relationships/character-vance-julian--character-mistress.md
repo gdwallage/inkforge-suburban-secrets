@@ -13,4 +13,4 @@ secret_dynamic: Dr. Vance's submissive lifestyle in BDSM dungeon
 power_balance: Mistress holds leverage over Dr. Vance
 ---
 
-Dr. Vance's hidden sexual activities and blackmail
+Dr. Julian Vance maintains a professional relationship with his mistress, but behind closed doors, he indulges in a hidden world of BDSM. The mistress holds significant power over him, using their intimate connection as leverage to control and manipulate him. This secret dynamic adds layers of tension and vulnerability to their interactions.

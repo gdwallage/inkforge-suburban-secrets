@@ -25,12 +25,8 @@ appearance: The building is a utilitarian, two-storey commercial structure, like
 
 # Post Office & General Stores
 
-## Spatial & Architectural Details
-<!-- Paste or edit architectural specs, floor plans, dimensions, lighting & props directly in GitHub below.
-     InkForge auto-pulls every 60s and uses parent_id to nest rooms/buildings inside streets/districts. -->
+Located on a main suburban high street, the Post Office & General Stores is a utilitarian, two-storey commercial building from the mid-20th century. Clad in faded red brick, the ground floor features large, plate-glass display windows partially obscured by a heavy, corrugated metal roller shutter when closed. The building sits between a terraced residential block and a small, independent newsagent, with a standard concrete pavement and kerb leading up to it.
 
-- Exterior: Faded red brick, white painted trim, heavy black roller shutter.
-- Interior: High ceilings, worn pale ceramic tile floor, laminate service counter.
-- Focal fixtures: A wall-mounted, dated public telephone box (or similar communication fixture) and a small, cluttered shelf of magazines.
-- Visual detail: The counter area should show signs of heavy use—scratches, taped-up notices, and stacked paperwork.
-- Signage: A slightly peeling, traditional painted fascia sign above the main window.
+Inside, the narrow, high-ceilinged space is dominated by a long, laminate-topped service counter. The flooring is worn, pale ceramic tile, and the ceiling features exposed industrial ducting and rows of fluorescent strip lighting. The interior is a mix of stale paper, weak tea, and industrial cleaning product, with acoustics that are sharp and echoey due to the hard tile surfaces and the constant low hum of refrigeration units.
+
+The counter area shows signs of heavy use, with scratches, taped-up notices, and stacks of paperwork. A wall-mounted, dated public telephone box and a small, cluttered shelf of magazines are focal fixtures. The counter area is lit by functional but harsh lighting, casting a slightly sickly, even glow over the space, regardless of the external weather. A slightly peeling, traditional painted fascia sign above the main window completes the scene.

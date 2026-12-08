@@ -18,4 +18,4 @@ power_balance: Raymond held a position of authority as a senior detective, but M
   their relationship ended.
 ---
 
-Their relationship was sophisticated and sensual, and they remain fond friends, with Raymond now retired and living in Barbados.
+Maria and Raymond had a discreet romantic relationship while Maria was cleaning the police division headquarters in Perry Barr. Their relationship was sophisticated and sensual, and they remain fond friends, with Raymond now retired and living in Barbados. Raymond provided Maria with an investigator's eye and taught her how police investigators think, which has been instrumental in her ability to uncover and manage the hidden dynamics within her community. Despite Raymond's position of authority, Maria's power comes from her knowledge and discretion, which she has maintained even after their relationship ended.

@@ -16,10 +16,4 @@ secret_dynamic: Council planning officer Arthur Kingsley was drowned at Highfiel
   Hall by a Hollis-blackmailed junior surveyor over a casino permit
 ---
 
-# SEC-08: character:hollis-darren —[orchestrated_drowning_at]→ location:highfields-hall
-
-- **Secret / Leverage:** Council planning officer Arthur Kingsley was drowned at Highfields Hall by a Hollis-blackmailed junior surveyor over a casino permit
-- **Known By (Initial):** Darren Hollis, junior surveyor
-- **Learned By Gemma:** Book 3, Act III (Ch 14)
-- **First Appears:** B3 Ch 2
-- **Payoff:** B3 Act IV surveyor arrested, casino blocked; Lichfield hotel tryst with Croft
+Council planning officer Arthur Kingsley was drowned at Highfields Hall by a junior surveyor who was blackmailed by Darren Hollis over a casino permit. This secret is known by Darren Hollis and is revealed to Gemma in Book 3, Act III, Chapter 14. The incident first appears in Book 3, Chapter 2. The payoff for this secret is the arrest of the junior surveyor and the blocking of the casino permit, leading to a tryst between Gemma and Croft at a hotel in Lichfield.

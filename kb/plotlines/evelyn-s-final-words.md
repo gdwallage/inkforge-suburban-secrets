@@ -11,4 +11,4 @@ payoff: Evelyn's implicit understanding and acceptance of Artie's true self, pro
   him with the courage to live authentically.
 ---
 
-Evelyn's final conversation with Artie is a pivotal moment that changes his life and sets the stage for his nocturnal activities.
+Evelyn's final conversation with Artie is a pivotal moment that changes his life and sets the stage for his nocturnal activities. Her acceptance and understanding of who he truly is give him the courage to embrace his authentic self.

@@ -13,10 +13,4 @@ voice: Witty, gentle
 arc: Introduced Arthur to his true self but was forced to leave due to societal pressures
 ---
 
-# Marsh, Julian
-
-## Autobiography / Source Material
-<!-- Paste or edit full character biography/autobiography directly in GitHub below.
-     InkForge auto-pulls every 60s; tap "✨ Elaborate Tabs" in Studio to refresh Public Face, Secret Life, Voice & Arc automatically. -->
-
-Met Arthur in 1986, showed him the beauty of fabrics and intimacy before being forced to leave Coventry due to police raids and societal backlash.
+Julian Marsh met Arthur Pendelton in 1986 and introduced him to the beauty of fabrics and intimacy. Their relationship flourished until police raids and societal backlash forced Julian to leave Coventry and flee. Julian now works as a junior tailor in a bespoke men's outfitter, maintaining a discreet public face while harboring a secret past with Arthur.

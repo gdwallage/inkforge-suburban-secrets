@@ -7,7 +7,7 @@ title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
 open_actions: 51
-completed_actions: 10
+completed_actions: 11
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -26,20 +26,21 @@ chapters_reviewed:
 - 21-the-grateful-partner
 - 22-the-mask-slips-at-home
 - 24-the-awakening
+- 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T09:26:19.210938+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
+updated_at: '2026-12-08T16:28:57.485100+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/02-the-sunday-obligation.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/02-the-sunday-obligation-de-ai-line-edit.diff.json
 applied: true
-quality_score: 100
+quality_score: 94
 quality_score_before: 94
-added_words: 433
-removed_words: 480
+added_words: 275
+removed_words: 56
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 51 (10 done) · **Chapters Reviewed:** 17
+**Status:** Open Actions · **Open Actions:** 51 (11 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -2491,3 +2492,32 @@ The primary issue is the excessive *Inflation* in the latter half of the chapter
 
 The collective effect of these editorial changes is a profound shift from a descriptive, slightly literary tone to a highly polished, tautly controlled thriller voice. The edits consistently prioritize **precision over poetry** and **immediacy over abstraction**. By replacing flowery language with clinical terminology (e.g., "transactional hygiene," "precise tension"), the narrative grounds the high-stakes action in a world of sharp, calculated danger. The most significant shifts—the introduction of the "live wire" metaphor and the naming of the antagonist—successfully heighten the internal and external tension, ensuring that the characters' intellectual prowess is immediately balanced by acute, physical danger.
 <!-- /CHAPTER:24-the-awakening -->
+
+<!-- CHAPTER:02-the-sunday-obligation -->
+### The Sunday Obligation (`02-the-sunday-obligation`)
+*Score:* 94 -> 94/100 · *Markup:* +275 / -56 words (8 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:28 UTC
+
+Processed Editor Action:
+- [x] Strip doubled chapter title headings printed back-to-back in the body text across **Chapters 2, 3, 4, 5, 6, 9, 12, 21, 22, 23, and 24** (`02-the-sunday-obligation` through `24-the-awakening`).
+
+#### Narrative Effect of Markup
+## Narrative Effect of the Markup
+
+### Change 1 (Insertion)
+
+**Where / Beat:** Transition from the previous scene to the arrival at Number 4 The Wickets.
+**What Changed:** Insertion of a detailed moment where the protagonist handles Mark’s spare car keys, noting their weight and origin (a minor procedural oversight).
+**Narrative Effect:** This insertion grounds the protagonist in a specific, tactile moment of lingering connection and unresolved detail. The keys are not just an object; they are a "heavy anchor," immediately establishing a tone of weighty introspection and foreboding. By contrasting the keys' significance with the later description of the Sunday morning arriving with a "low, grinding sigh" rather than a "hopeful chirp," the edit reinforces the theme that the protagonist’s routine is already compromised by underlying tension.
+
+### Change 2 (Deletion)
+
+**Where / Beat:** Scene where the protagonist is searching inside the heavy black cashmere.
+**What Changed:** Deletion of the internal monologue focusing on the "sudden, sharp friction of the unknown against the perfectly calibrated surface of her routine," and the detailed description of her searching fingertips and the resulting "low, relentless, synthetic rattle."
+**Narrative Effect:** The original text used high-level, abstract language ("perfectly calibrated surface," "sharp friction") to describe the disruption. Removing this internal commentary streamlines the action, making the tension less intellectualized and more immediate. The focus shifts from *how* the protagonist feels about the disruption to the physical reality of the search itself. This move accelerates the pace and increases the sense of claustrophobic urgency as she searches for the source of the rattle.
+
+***
+
+### Overall Narrative Shift
+
+The overall narrative shift moves the text from a state of highly introspective, abstract tension to one of grounded, physical immediacy. The insertion of the keys provides a tangible, weighted starting point, anchoring the character in the burden of her past and her current situation. Simultaneously, the deletion of the internal monologue sharpens the action, replacing philosophical rumination with urgent, tactile searching. The result is a more streamlined, less self-conscious narrative voice that drives the plot forward with greater momentum and palpable dread.
+<!-- /CHAPTER:02-the-sunday-obligation -->

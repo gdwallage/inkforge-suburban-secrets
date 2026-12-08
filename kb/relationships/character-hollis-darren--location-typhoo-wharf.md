@@ -14,7 +14,4 @@ secret_dynamic: Holds the air-gapped Panasonic Toughbook master ledger; site of 
 power_balance: ''
 ---
 
-# character:hollis-darren —[controls]→ location:typhoo-wharf
-
-- **Public:** Industrial canal-side storage depot in Digbeth.
-- **Hidden / Story Link:** Holds the air-gapped Panasonic Toughbook master ledger; site of Book 5's scorched-earth arson plot and flood trap.
+Industrial canal-side storage depot in Digbeth. This hidden location serves as a critical site for Hollis Darren's operations, housing an air-gapped Panasonic Toughbook master ledger. In Book 5, it becomes the focal point of a scorched-earth arson plot and a flood trap, highlighting its strategic importance.
