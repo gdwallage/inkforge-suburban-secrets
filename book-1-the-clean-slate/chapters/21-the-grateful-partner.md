@@ -14,21 +14,21 @@ active_secrets:
 
 The Saturday morning clinic at Oakridge Health Centre was a ghost shift, a hushed, expensive mausoleum of professional competence. Outside, the first sharp frost of late November had silvered the lawn bordering Roman Road, crusting the fallen pine needles in brittle, diamond rime. At eight-fifteen, the low winter sun was a cold, blinding disc slicing through the bare birch branches, casting long, geometric bars of amber across the polished, cream-coloured linoleum of the empty waiting room.
 
-Inside consulting suite one, the air was a deliberate, controlled warmth, smelling of polished cherry veneer, expensive beeswax polish, and the rich, dark aroma of fresh Colombian roast drifting from the polished chrome Gaggia machine situated on the credenza. The scent was not comforting; it was the smell of money that had been carefully curated and meticulously maintained.
+Inside consulting suite one, the air was a deliberate, controlled warmth, smelling of polished cherry veneer, expensive beeswax polish, and the rich, dark aroma of fresh Colombian roast drifting from the polished chrome Gaggia machine situated on the credenza. The scent wasn't comforting; it was the smell of money that had been carefully curated and meticulously maintained.
 
-Dr. Julian Vance sat behind his mahogany executive desk. He wore an impeccably tailored three-piece charcoal flannel suit from Anderson & Sheppard, the wool heavy and structured. His crisp sea-island cotton shirt featured double cuffs fastened with subdued platinum cufflinks, and a muted silk tie in claret. His silver hair had been cut and brushed with surgical precision; his silver-framed spectacles caught the morning light with a cool, professional authority, the look of a man who had spent his career standing at the apex of provincial medical establishment.
+Dr. Julian Vance sat behind his mahogany executive desk. He wore an impeccably tailored three-piece charcoal flannel suit from Anderson & Sheppard, the wool heavy and structured. His crisp sea-island cotton shirt featured double cuffs fastened with subdued platinum cufflinks, and a muted silk tie in claret. His silver hair had been cut and brushed with surgical precision; his silver-framed spectacles caught the morning light with a cool, professional authority—the look of a man who had spent his career at the apex of the provincial medical establishment.
 
-Yet, as Gemma Lewis walked into the suite, Vance’s hands—resting flat against the burgundy leather desk blotter—tightened until his knuckles showed pale, almost translucent beneath the skin. The subtle tremor was barely perceptible, but to Gemma, whose hyper-focused attention was trained on micro-discrepancies in behaviour, it was a glaring, catastrophic flaw in the façade.
+Yet, as Gemma Lewis walked into the suite, Vance’s hands—resting flat against the burgundy leather desk blotter—tightened until his knuckles showed pale, almost translucent beneath the skin. The subtle tremor was barely perceptible, but to Gemma, whose attention was trained on micro-discrepancies in behaviour, it was a glaring flaw in the façade.
 
-He did not wait for her to approach the desk.
+He didn't wait for her to approach the desk.
 
-The moment the solid-core timber door clicked shut behind her, the sound echoing too loudly in the vacuum of the clinical silence, Vance stood up. He did not rise with the lazy, seated authority of a senior clinician accustomed to his own power. He rose with the sharp, almost reverent alignment of a junior officer acknowledging the commanding general.
+The moment the solid-core timber door clicked shut behind her, the sound echoing too loudly in the vacuum of the clinical silence, Vance stood up. He didn't rise with the lazy, seated authority of a senior clinician accustomed to his own power. He rose with the sharp, almost reverent alignment of a junior officer acknowledging the commanding general.
 
 "Gemma," Vance said. His voice was quiet, stripped entirely of the booming, patronizing public-school cadence he deployed in committee meetings. It carried a dry, raspy tremor—the throat of a man who had spent fourteen hours on a plastic custody mattress in Perry Barr, listening to the clatter of steel hatch-plates and the impersonal geometry of the police station.
 
 "Good morning, Julian," Gemma replied, closing the heavy door and turning the thumb-latch until the acoustic seal sighed shut with a soft, authoritative *thwump*.
 
-She did not carry clinical audit files today, nor did she need to. Beneath her camel wool coat, she wore an ink-navy fine-gauge cashmere crewneck tucked into high-waisted charcoal wool trousers—clothing that spoke of silent, efficient wealth. But beneath the cashmere, resting intimately against her ribs and sternum, the emerald plunge bodysuit was warm, supple, and incandescent. It was a silent, sovereign corset, holding her shoulders back and her chin high, a secret architecture of power that few, if any, people in this pristine suite would ever know about.
+She didn't carry clinical audit files today, nor did she need to. Beneath her camel wool coat, she wore an ink-navy fine-gauge cashmere crewneck tucked into high-waisted charcoal wool trousers—clothing that spoke of silent, efficient wealth. But beneath the cashmere, resting intimately against her ribs and sternum, the emerald plunge bodysuit was warm, supple, and incandescent. It was a silent, sovereign corset, holding her shoulders back and her chin high, a secret architecture of power that few in this pristine suite would ever know about.
 
 Vance stepped around the mahogany desk. He moved with the hesitancy of a man approaching a very large, very dangerous animal. He didn't offer his hand for a polite shake. Instead, he stopped three feet away, his gaze dropping to the polished floor for half a second in involuntary submission before rising slowly to meet her slate-hazel eyes.
 
@@ -48,9 +48,9 @@ He paused, his silvered features suddenly stripped of their professional polish,
 
 The collateral file—the physical prints from The Sanctuary—they weren’t in the safe.
 
-He paused, his silvered features suddenly stripped of their professional polish, revealing the exposed, brittle terror underneath. The scent of expensive cedarwood from the credenza seemed to thicken in the small, quiet office, a suffocating, luxurious aroma that did nothing to mask the underlying clinical smell of disinfectant and stale coffee. "It’s not just the embezzlement, Gemma. It’s a whole other layer. A ledger, physical prints, detailing who runs what. It’s not just about property development; it’s about the night economy, the gambling dens in Digbeth, the venues. It’s the infrastructure. And I think—I think it’s linked to the missing temazepam, the whole dispensary mess, and the pressure on the whole estate."
+He paused, his silvered features suddenly stripped of their professional polish, revealing the exposed, brittle terror underneath. The scent of expensive cedarwood from the credenza seemed to thicken in the small, quiet office, a suffocating, luxurious aroma that did nothing to mask the underlying clinical smell of disinfectant and stale coffee. "It’s not just the embezzlement, Gemma. It’s a whole other layer. A ledger, physical prints, detailing who runs what. It’s not just about property development; it’s about the night economy, the gambling dens in Digbeth, the venues. It’s the infrastructure. And I think—I think it's linked to the missing temazepam, the whole dispensary mess, and the pressure on the whole estate."
 
-The word *infrastructure* hung in the clinical air, vast and heavy, jarring against the backdrop of the oak-paneled surgery. It was the collision of the high-street financial architecture and the grime of the industrial Black Country, right here, in a quiet cul-de-sac in Sutton Coldfield.
+The word *infrastructure* hung in the clinical air, vast and heavy, jarring against the backdrop of the oak-paneled surgery. It was the collision of high-street financial architecture and the grime of the industrial Black Country, right here, in a quiet cul-de-sac in Sutton Coldfield.
 
 Vance took a half-step closer, his movements carefully measured, like a man walking across thin ice. His eyes were wide, moist with a profound, terrifying gratitude that seemed too vast, too heavy to fit within the confines of his bespoke flannel waistcoat.
 
@@ -68,21 +68,21 @@ Vance lifted a thick, ivory document envelope from the box and placed it squarel
 
 "Sit down, Gemma. Please."
 
-Gemma did not take the low, uncomfortable patient chair. She walked instead to the high-backed oxblood leather wing chair Vance usually reserved for private neurological consults—a chair that suggested weighty decisions and quiet authority. She smoothed her trousers, a nervous tick of control, crossed her legs at the ankles, and looked at the documents.
+Gemma didn't take the low, uncomfortable patient chair. She walked instead to the high-backed oxblood leather wing chair Vance usually reserved for private neurological consults—a chair that suggested weighty decisions and quiet authority. She smoothed her trousers, a nervous tick of control, crossed her legs at the ankles, and looked at the documents.
 
 Vance remained standing on the other side of the desk, leaning his hands flat on the leather blotter, looking down at her. His posture was impeccably professional, yet the tension in his shoulders betrayed the seismic shift he was attempting to enact.
 
-"That document," he began, his voice firming into the clear, cultivated precision that usually characterised his presentations at the executive level. "It is a revised Operational Governance & Delegated Authority Instrument for Oakridge Health Centre. Effective eight a.m. this Monday."
+"That document," he began, his voice firming into the clear, professional tone that usually characterised his executive presentations. "It is a revised Operational Governance & Delegated Authority Instrument for Oakridge Health Centre. Effective eight a.m. this Monday."
 
-Gemma tilted her head, the movement precise, almost mechanical. Her mind, accustomed to the relentless pattern-matching of clinical records and financial ledgers, was already dissecting the legal syntax. "Explain it."
+Gemma tilted her head, the movement precise. Her mind, used to the relentless pattern-matching of clinical records and financial ledgers, was already dissecting the legal syntax. "Explain it."
 
 "For five years," Vance stated, his eyes fixed on the paper, as if the legal text were the only thing anchoring him to sanity, "the partnership agreement has required two partner signatures for any operational expenditure above five hundred pounds, and full clinical partner sign-off on staffing, contractor appointments, and dispensary protocols." He tapped the cream parchment lightly with his signet ring. "That ends today. Under this new instrument, you are appointed Executive Managing Director of the practice."
 
-The title felt monumental, a sudden, violent displacement of power. Gemma’s eyes narrowed slightly, her AuDHD mind instantly commencing the deep-dive analysis. She wasn't just reading a job title; she was mapping a new, complex system of oversight, rules, and control. "Total operational independence."
+The title felt heavy, a sudden, stark shift in power. Gemma’s eyes narrowed slightly, her AuDHD mind instantly commencing the deep-dive analysis. She wasn't just reading a job title; she was mapping a new, complex system of oversight, rules, and control. "Total operational independence."
 
 "Total," Vance confirmed without hesitation, a relieved breath escaping him. "Your spending limit without partner consultation is raised to fifty thousand pounds per quarter. You have sole hiring and firing authority for all non-clinical administrative and reception staff. You have exclusive administrative control over the Controlled Drugs vault, the destruction schedules, and the regional EPS tracker. Neither I, nor Dr. Morris, nor Dr. Henderson can override an administrative directive issued under your signature."
 
-He pushed the document toward her. She leaned forward, the faint scent of his cologne—something expensive, tailored, and slightly desperate—washing over her. This wasn't a professional promotion; it was a tactical deployment.
+He pushed the document toward her. She leaned forward, the faint scent of his cologne—something expensive, tailored, and slightly desperate—washing over her. This wasn't a professional promotion; it was a strategic handover.
 
 Vance glanced down at his own signature, bold and permanent, already executed at the bottom of the page. Beside his name, the spaces for Morris and Henderson were already countersigned—pre-authorized under his senior partner proxy. The move was absolute.
 
@@ -97,8 +97,6 @@ Vance hesitated, and for the first time, the cultivated façade cracked, showing
 He pointed to the envelope. "Inside is a private retainer agreement. You are appointed Senior Compliance Advisor to Vance Healthcare Consultancy. A private consulting fee of three thousand pounds per month, paid on the first of every month via automated BACS transfer into an independent personal current account in your sole name. Not a joint account. Not an account tied to Davies Wealth Management. An offshore account with Barclays Premier in Douglas, Isle of Man."
 
 The statement settled over the quiet room like a sudden, dense fog. It was a declaration of financial separation, a private, invisible line drawn into the tightly managed architecture of their suburban life. The money wasn't a bribe; it was structural reinforcement, a piece of her own sovereign defence. Gemma finally picked up the envelope, not opening it, but weighing it in her hand. The quiet, cold certainty in her core affirmed the shift. She had been handed keys, not just to the clinic, but to a carefully maintained, secretive ecosystem of privilege and risk.
-
-The statement settled over the quiet room like a sudden, dense fog. It was a declaration of financial separation, a private, invisible line drawn into the tightly managed architecture of their suburban life. The money wasn't a bribe; it was structural reinforcement, a piece of her own sovereign defence. Gemma finally picked up the envelope, not opening it, but weighing it in her hand, the crisp, thick paper feeling impossibly substantial. The quiet, cold certainty in her core affirmed the shift. She had been handed keys, not just to the clinic, but to a carefully maintained, secretive ecosystem of privilege and risk.
 
 Thirty-six thousand pounds a year.
 
@@ -124,7 +122,7 @@ She reached out with steady, deliberate fingers, her touch precise and non-negot
 
 “Thank you, Gemma,” Vance choked out, his eyes shining with a desperate, almost frightened relief. “Thank you.”
 
-“However,” Gemma added, standing up with a fluid, royal grace that made Vance instinctively step back half a pace, a subconscious reaction to the sudden shift in the gravitational pull of the room. Her boots, practical leather, clicked with a sharp, rhythmic authority against the parquet border. “There is one condition.”
+“However,” Gemma added, standing up with a fluid, deliberate grace that made Vance instinctively step back half a pace, a subconscious reaction to the sudden shift in the gravitational pull of the room. Her practical leather boots clicked with a sharp, rhythmic authority against the parquet border. “There is one condition.”
 
 Vance straightened his back immediately, the professional mask snapping back into place, though it was now coated in a desperate sheen of compliance. “Anything. Name it.”
 
@@ -134,18 +132,18 @@ The request was surgical, not generous. It was a systemic modification.
 
 Vance nodded frantically, already calculating the administrative burden. “Consider it done. I will sign the clinical variance requisition before lunch. I’ll have the updated staffing rota for the clinic posted this afternoon.”
 
-“Good,” Gemma said, picking up her black leather gloves. The smell of the cold, clean disinfectant in the corridor was suddenly comforting. “Now pour yourself another cup of coffee, Julian. You have a private hip injection in Edgbaston at eleven, and you wouldn’t want your hands to shake when you’re dealing with the consultant.”
+“Good,” Gemma said, pulling on her black leather gloves. The smell of the cold, clean disinfectant in the corridor was suddenly reassuring. “Now pour yourself another cup of coffee, Julian. You’ve got a private hip injection in Edgbaston at eleven, and you wouldn’t want your hands shaking when you’re dealing with the consultant.”
 
-She turned toward the door, her authority a tangible force pushing against the ornate brass handle.
+She turned towards the door, her presence a solid weight against the ornate brass handle.
 
-“Gemma?” Vance called out as her hand brushed the cool metal.
+“Gemma?” Vance called as her hand brushed the cool metal.
 
-She looked back over her shoulder. Vance stood behind his desk, not in the supplicant posture of moments ago, but in a state of suspended, profound awe—the man who had been saved, now utterly subject to the will of the woman who held the pen.
+She looked back over her shoulder. Vance was still behind his desk, not in the supplicant slump from moments ago, but utterly subdued—the man who had been saved, now entirely subject to the woman who held the clipboard.
 
 “Will I see you on Monday?”
 
-Gemma’s lips parted into a faint, devastating smile, a flash of pure, cold logic.
+Gemma’s lips curved into a faint, cold smile.
 
-“I run this clinic, Julian,” she whispered, the words settling like absolute law. “I’ll be here at seven-fifteen.”
+“I run this clinic, Julian,” she whispered, the words settling like absolute fact. “I’ll be here at seven-fifteen.”
 
-She opened the door and stepped out into the bright, freezing morning, the scent of winter damp and distant traffic replacing the heavy fragrance of his cologne, leaving the senior partner standing alone in the quiet, rescued light of his empire.
+She opened the door and stepped out into the bright, freezing morning. The scent of winter damp and distant traffic replaced the heavy whiff of his cologne, leaving the senior partner standing alone in the quiet, rescued light of his own empire.
