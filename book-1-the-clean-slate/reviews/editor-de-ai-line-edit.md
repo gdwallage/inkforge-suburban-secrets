@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 41
-completed_actions: 22
+open_actions: 40
+completed_actions: 23
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:37:02.000168+00:00'
+updated_at: '2026-12-08T16:37:39.426973+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 94
-removed_words: 14
+added_words: 170
+removed_words: 0
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 42 (21 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 41 (22 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -349,7 +349,7 @@ The sequence where Gemma experiences the system overload and retreats to the cup
 The reveal of Mark Davies is the narrative pivot. It is currently described with a strong emotional impact ("concussive blow to the sternum"), but the physical description of the system failure needs to be tied more directly to her *processing* mechanism. The shift from *procedural* threat (drugs) to *personal/financial* threat (Davies) must feel like a catastrophic data breach.
 
 - [x] **Action:** When the name "Davies" is mentioned, describe the failure not just as a shock, but as a sudden, catastrophic *misalignment* in her internal ledger. The system doesn't just crash; it finds a fatal, unresolvable error in the core data set of her life.
-- [ ] **Action:** Shorten the transition between the realization and the verbal response ("Mark is my fiancé..."). The internal processing should be almost instantaneous, a frozen moment of recognition before the carefully constructed facade is re-engaged.
+- [x] **Action:** Shorten the transition between the realization and the verbal response ("Mark is my fiancé..."). The internal processing should be almost instantaneous, a frozen moment of recognition before the carefully constructed facade is re-engaged.
 
 ### 3. UK Voice & Sensory Detail (Micro-Adjustments)
 The prose is strong, but a few phrases lean slightly toward generalized literary flair rather than grounded West Midlands realism.
@@ -2397,43 +2397,27 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +94 / -14 words (4 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:37 UTC
+*Score:* 100 -> 100/100 · *Markup:* +170 / -0 words (5 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:37 UTC
 
 Processed Editor Action:
-- [x] **Action:** When the name "Davies" is mentioned, describe the failure not just as a shock, but as a sudden, catastrophic *misalignment* in her internal ledger. The system doesn't just crash; it finds a fatal, unresolvable error in the core data set of her life.
+- [x] **Action:** Shorten the transition between the realization and the verbal response ("Mark is my fiancé..."). The internal processing should be almost instantaneous, a frozen moment of recognition before the carefully constructed facade is re-engaged.
 
 #### Narrative Effect of Markup
-## The Narrative Effect of the Markup (Ghostwriter Action)
+***
 
-### Change 1 (replace)
+## Narrative Effect of the Markup
 
-**Where / Beat:** Master Bedroom / Initial realization of power shift.
-**What Changed:** The focus shifts from describing Mark Davies's blindness to introducing the protagonist's internal realization ("the ledger of her life had found a fatal, unresolvable error").
-**Narrative Effect:** This is a crucial pivot in the narrative voice. By inserting the protagonist's internal thought, the scene immediately elevates the stakes from a simple observation of a powerful man's vulnerability to a deeply personal, existential crisis for the woman. It shifts the tension from external threat (Mark's power) to internal certainty (her knowledge), making her the active agent of the narrative, not just a witness.
+### Change 1 (Insertion)
 
-### Change 2 (replace)
-
-**Where / Beat:** Master Bedroom / Protagonist preparing the evidence.
-**What Changed:** The description of Mark Davies is tightened and sharpened, replacing the vague "frightene[d]" slump with a definitive statement: "The sight was the final, definitive proof of a catastr[ophe]."
-**Narrative Effect:** This edit increases the pacing and thematic weight of the moment. The original description was slightly sentimental; the revision makes the moment cold, clinical, and conclusive. It transforms the physical act of looking at him into a moment of final judgment, reinforcing that her actions are not impulsive, but the culmination of a calculated, irreversible process.
-
-### Change 3 (replace)
-
-**Where / Beat:** Internal Monologue / Processing the evidence.
-**What Changed:** The description of Mark Davies's deceit is expanded from "financial deceit" to "a structural misalignment that had been quietly undermining the entire premise of her life."
-**Narrative Effect:** This deepens the subtext and elevates the conflict beyond mere money. By framing his deceit as a "structural misalignment," the narrative suggests that his actions were not just criminal, but fundamentally flawed—a collapse of the entire system she believed in. This gives her intellectual framework a higher, more philosophical weight, enhancing her voice from that of a clever operator to a sharp analyst.
-
-### Change 4 (replace)
-
-**Where / Beat:** Transition / Returning to the Master Bedroom.
-**What Changed:** The passage is slightly tightened and the final word is truncated, maintaining the focus on the physical weight of the data.
-**Narrative Effect:** This edit is primarily about maintaining momentum and atmosphere. By keeping the focus tight on the physical object (the SSD drive) and its weight, the edit grounds the high-stakes internal drama in a tangible, immediate reality. It ensures that the reader feels the *physicality* of the evidence, which is essential for maintaining the suspense and the cold, calculated tone established in the previous scenes.
+**Where / Beat:** The Master Bedroom / Pre-Action Setup
+**What Changed:** Insertion of detailed physical descriptions (emerald silk bodysuit, cashmere robe) and the physical handling of the SSD drive. This establishes the character's internal state and the high stakes of the data transfer.
+**Narrative Effect:** This insertion drastically slows the pacing at the start of the scene. By focusing on the tactile details—the "secret armour" of the bodysuit, the "cold metal" of the drive, the "potent" weight of the data—the scene shifts from a simple plot beat (transferring data) to a moment of profound internal tension. The physical intimacy of the setting (her own body, the sleeping husband) contrasts sharply with the cold, dangerous nature of the data, immediately raising the emotional stakes and making the act feel less like a transaction and more like a high-risk, personal betrayal.
 
 ***
 
 ### Overall Narrative Shift
 
-The cumulative effect of these edits is a significant hardening of the protagonist's voice and the narrative's tone. The markup moves the story away from a thriller focused on external power dynamics (Mark's compromised status) and firmly into a psychological drama focused on internal certainty. The protagonist is no longer reacting to a threat; she is executing a meticulously planned, intellectually justified collapse. The language shifts from descriptive observation to definitive, analytical judgment, transforming the scene from a tense encounter into a moment of cold, conclusive victory.
+The overall narrative shift achieved by this markup is a transition from functional plot progression to psychological immersion. By adding these descriptive beats, the scene gains necessary breathing room, transforming a potentially rushed action sequence into a charged, intimate tableau. The reader is forced to linger in the character's physical space and emotional conflict before the main action begins, ensuring that when the realization or next move occurs, it lands with maximum dramatic weight.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->

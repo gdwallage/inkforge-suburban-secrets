@@ -11,6 +11,16 @@ active_secrets:
 - SEC-06
 ---
 
+he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield.
+
+She slipped the heavy aluminium SSD drive into the pocket of her robe, her fingers wrapping around the cold metal. The physical weight of the data, the sheer reality of it, was potent.
+
+She looked down at Mark Davies sleeping in their bed. The sight was the final, definitive proof of a catastrophic misalignment in her internal ledger; the core data set of her life had found an unresolvable error. He was a frightened, dishonest clerk whose entire structure of power now rested inside the drive in her robe pocket.
+
+Gemma turned silently on her bare feet, slipped through the bedroom door into the upstairs hallway, and walked toward the kitchen. The cool tile floor was a stark counterpoint to the sudden, internal heat of her resolve. Her domestic cage—her engagement, her lie—was over.
+
+And the real game was about to begin.
+
 At one-fifteen on Sunday morning, the kitchen of Number 4 The Wickets was a study in cold, precise luxury: charcoal, quartz, and the deep, quiet hum of the ventilation unit. Outside, the freezing fog had lifted, leaving the black sky over Little Aston glittering with sharp, merciless winter stars.
 
 Gemma Lewis stood by the vast bi-fold doors, barefoot on the heated ivory porcelain tiles. She had shed the black cashmere wrap, wearing only the Madame Vionnet emerald silk plunge bodysuit. The twenty-two-momme satin pooled against her lower back, conforming to her hips, while the black Chantilly eyelash lace plunged down her sternum, holding her breasts with precise, measured tension.
