@@ -1,6 +1,6 @@
 # kb/relationships
 
-## Documents
+## Relationships & Secret Leverage Edges
 - [character-bennett-chloe--location-lumina-studios](character-bennett-chloe--location-lumina-studios.md)
 - [character-campbell-maria--character-cross-raymond](character-campbell-maria--character-cross-raymond.md)
 - [character-campbell-maria--character-vance-julian](character-campbell-maria--character-vance-julian.md)
@@ -25,3 +25,13 @@
 - [character-pendelton-arthur--location-number-7-oakridge-green](character-pendelton-arthur--location-number-7-oakridge-green.md)
 - [character-vance-julian--character-mistress](character-vance-julian--character-mistress.md)
 - [character-vance-julian--location-the-sanctuary](character-vance-julian--location-the-sanctuary.md)
+- [secret-sec-01--vance-julian--oakridge-health-centre](secret-sec-01--vance-julian--oakridge-health-centre.md)
+- [secret-sec-02--vance-julian--the-sanctuary](secret-sec-02--vance-julian--the-sanctuary.md)
+- [secret-sec-03--sterling-roger--oakridge-green](secret-sec-03--sterling-roger--oakridge-green.md)
+- [secret-sec-04--trent-marcus--bennett-chloe](secret-sec-04--trent-marcus--bennett-chloe.md)
+- [secret-sec-05--pendelton-arthur--number-7-oakridge-green](secret-sec-05--pendelton-arthur--number-7-oakridge-green.md)
+- [secret-sec-06--davies-mark--hollis-darren](secret-sec-06--davies-mark--hollis-darren.md)
+- [secret-sec-07--patel-dev--highfields-hall](secret-sec-07--patel-dev--highfields-hall.md)
+- [secret-sec-08--hollis-darren--highfields-hall](secret-sec-08--hollis-darren--highfields-hall.md)
+- [secret-sec-09--davies-mark--number-4-oakridge-green](secret-sec-09--davies-mark--number-4-oakridge-green.md)
+- [secret-sec-10--hollis-darren--typhoo-wharf](secret-sec-10--hollis-darren--typhoo-wharf.md)
