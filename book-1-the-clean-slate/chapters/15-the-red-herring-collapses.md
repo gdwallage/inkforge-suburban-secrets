@@ -13,19 +13,19 @@ active_secrets:
 
 # Chapter 15: The Red Herring Collapses
 
-The sirens began two miles away, near the junction of Roman Road and the Lichfield bypass—a faint, rising yelp that sliced through the leaden November noon. It was the specific, mournful sound of emergency vehicles navigating the commuter belt, a soundtrack to hidden transgression.
+The sirens started two miles out, near the junction of Roman Road and the Lichfield bypass—a faint, rising yelp that cut through the heavy November noon. It was the specific, mournful sound of emergency vehicles navigating the commuter belt, the soundtrack to some hidden transgression.
 
 Gemma Lewis stood inside the locked master bedroom of Number 4 The Wickets.
 
 Her watch read eleven-twenty-six. Thirty-four minutes remained before Sunita Patel’s noon deadline, a small, arbitrary marker of a structured day she was currently dismantling.
 
-The house was empty, cold, and possessed that dead, echoing stillness of a suburban residence whose secrets had outgrown its manicured walls. Daisy and Leo were safely cocooned at nursery and school; Mark’s grey BMW was parked fifteen miles east at the Coleshill Office Park, its engine ticking away like a distant, uncaring heart.
+The house was empty, cold, and possessed that dead, echoing stillness of a suburban home whose secrets had outgrown its manicured walls. Daisy and Leo were safely cocooned at nursery and school; Mark’s grey BMW was parked fifteen miles east at the Coleshill Office Park, its engine ticking away like a distant, uncaring heart.
 
-Gemma had not taken off her camel coat. Beneath the heavy wool, her ivory silk blouse was damp at the armpits, clinging to the emerald plunge bodysuit that held her spine rigid, a bizarre uniform for a forensic inquiry into marital infidelity and corporate embezzlement. Her AuDHD brain was firing in clean, geometric vectors—no panic, no domestic hesitation, only the cool, relentless pursuit of data. Every noise from the cul-de-sac outside was parsed, evaluated, and filed: the wet drip of Scots pine needles onto the gravel, the heavy braking of a diesel delivery van shuffling along Roman Road, and now, the approaching two-tone howl of police sirens, a loud, disruptive interruption that merely registered as an anomalous spike in the acoustic profile of the neighbourhood.
+Gemma hadn't taken off her camel coat. Beneath the heavy wool, her ivory silk blouse was damp at the armpits, clinging to the emerald plunge bodysuit that held her spine rigid—a bizarre uniform for a forensic inquiry into marital infidelity and corporate embezzlement. Her AuDHD brain was firing in clean, sharp vectors: no panic, no domestic hesitation, only the cool, relentless pursuit of data. Every noise from the cul-de-sac outside was parsed, evaluated, and filed: the wet drip of Scots pine needles onto the gravel, the heavy braking of a diesel delivery van shuffling along Roman Road, and now, the approaching two-tone howl of police sirens, a loud, disruptive interruption that merely registered as an anomaly in the neighbourhood’s acoustic profile.
 
 In her right hand, Gemma held the tool Artie Pendelton had slipped into her coat pocket yesterday afternoon: a heavy-gauge, hardened spring-steel tension wrench and a diamond-tipped rake pick, machined on his Colchester lathe to a tolerance of three microns—tools designed not for brute force, but for precision entry.
 
-She knelt on the Wilton carpet beside Mark’s mahogany writing bureau in the corner of his first-floor study. The room smelled of expensive, stale pipe tobacco and the ghost of lemon polish. The bureau looked like a standard reproduction Chippendale piece—brass swan-neck handles, cross-banded burr walnut veneer, three locking drawers below the sloped writing flap. But Gemma’s fingers, sensitized by four days of acute tactile awakening, did not search the drawers.
+She knelt on the Wilton carpet beside Mark’s mahogany writing bureau in the corner of his first-floor study. The room smelled of expensive, stale pipe tobacco and the ghost of lemon polish. The bureau looked like a standard reproduction Chippendale piece—brass swan-neck handles, cross-banded burr walnut veneer, three locking drawers below the sloped writing flap. But Gemma’s fingers, sensitized by four days of acute tactile awakening, didn't search the drawers.
 
 She ran her bare fingertips along the left plinth base where the timber met the skirting board. She was looking for the systemic flaw, the structural deceit; the pattern that betrayed the perfect façade. Two inches in from the bracket foot, her nail caught an imperceptible seam in the wood, a minute interruption in the flawless grain.
 
@@ -35,7 +35,7 @@ She pressed down with the heel of her palm, applying steady, even weight, ignori
 
 Behind the polished walnut fascia sat a SentrySafe electronic fire chest, bolted through the floor joists with two half-inch coach screws. The safe was a piece of deliberately chosen bourgeois security—a statement of financial prudence, a monument to predictable middle-class fear. Mounted on the steel door was a digital keypad with an emergency tubular keyway.
 
-Gemma did not have Mark’s six-digit electronic PIN. But Mark Davies was a creature of predictable, middle-class vanity, a man whose entire self-worth was predicated on the flawless presentation of his status. He did not invent complex alphanumeric variations; he used the dates that affirmed his stability.
+Gemma didn't have Mark’s six-digit electronic PIN. But Mark Davies was a creature of predictable, middle-class vanity, a man whose entire self-worth was predicated on the flawless presentation of his status. He didn't invent complex alphanumeric variations; he used the dates that affirmed his stability.
 
 She touched the rubber buttons:
 
@@ -65,7 +65,7 @@ Second, a clear plastic pouch containing twenty-five thousand pounds in pristine
 
 And third, resting beneath the banknotes, a bound ledger. It was bound in heavy black rexine leather, protected by ornate brass corner protectors, looking less like a personal account book and more like an archaeological find, a record of illicit history.
 
-Gemma lifted the ledger. The weight felt disproportionate for its size, substantial with the accumulated gravity of coded transactions.
+Gemma lifted the ledger. The weight felt substantial, accumulated with the gravity of coded transactions.
 
 On the front cover, debossed in gold foil, was a single, chilling corporate identifier:
 
@@ -91,43 +91,43 @@ Gemma felt the familiar tremor of dissociation, the sudden, overwhelming shock o
 
 Wail.
 
-The sound was not distant—it was a physical wedge driven through the high-stakes silence of the study. The sirens were on Roman Road now. Not two miles away, but less than four hundred yards.
+The sound was no longer distant—it was a physical wedge driven through the high-stakes silence of the study. The sirens were on Roman Road now. Not two miles away, but less than four hundred yards.
 
 Gemma’s head snapped toward the study window. The rain, which had been a gentle, rhythmic hiss against the glass, suddenly felt like a torrential downpour. Through the wet, distorting pine canopy, she saw blue light flashing violently.
 
 Two marked West Midlands Police BMW X5 interceptors, tires screeching a vicious protest against the wet asphalt, swung off Roman Road. They accelerated up the approach, a violent, blurred streak of emergency lights, and blew past the mouth of The Wickets at an obscene fifty miles an hour.
 
-They did not turn into her close.
+They didn't turn into her close.
 
 They tore straight up the hill toward the gates of the parish church—and beyond, toward the private gravel driveway of Dr. Julian Vance’s five-bedroom Georgian rectory on Church Lane.
 
 Croft was moving.
 
-At eleven-forty-five, Church Lane was already choked with emergency response units, a chaotic, wet tide of blue and red. The scent of diesel and burnt rubber mixed with the damp, rich smell of the wet loam of the estate gardens.
+At eleven-forty-five, Church Lane was already choked with emergency response units—a wet, messy tide of blue and red. The smell of diesel and burnt rubber mixed with the damp, rich scent of the estate gardens’ loam.
 
-Gemma moved with the focused, silent efficiency of someone who has found the single, perfect thread in a tangled mess. She tucked the heavy rexine ledger inside a plain canvas tote bag, a protective, anonymous shroud, and walked out the back door.
+Gemma moved with a quiet, focused efficiency, like someone who’d found the one good thread in a tangled mess. She slipped the heavy rexine ledger into a plain canvas tote bag, making it anonymous, and walked out the back door.
 
-She parked her Skoda behind the parish hall, avoiding the immediate surge of onlookers, and walked up the sloping stone lane on foot under the dripping lime trees.
+She parked her Skoda behind the parish hall, avoiding the immediate crowd, and walked up the sloping stone lane under the dripping lime trees.
 
-Outside the wrought-iron gates of The Old Rectory, DI Karen Croft stood beside her unmarked dark blue Mondeo. She was a study in utilitarian defiance: her black leather biker jacket was slick with the persistent drizzle, her broad shoulders hunched against the wind, her copper-auburn hair plastered to her skull. Her face, framed by the harsh, fluorescent glare of the flashing lights, was a mask of grim, uncompromising authority.
+Outside the wrought-iron gates of The Old Rectory, DI Karen Croft stood beside her unmarked dark blue Mondeo. She was tough and practical: her black leather biker jacket was slick with the persistent drizzle, her broad shoulders hunched against the wind, her copper-auburn hair plastered to her skull. Her face, framed by the harsh, fluorescent glare of the flashing lights, was a mask of grim, uncompromising authority.
 
-Two tactical uniform constables in high-visibility jackets and Kevlar vests were positioning themselves at the front portico, their presence a blunt, physical declaration of state power.
+Two tactical constables in high-visibility jackets and Kevlar vests were positioning themselves at the front portico, their presence a blunt statement of state power.
 
-The heavy front door of the rectory was pulled open, not by a polite visitor, but by the relentless force of the operation.
+The heavy front door of the rectory was pulled open, not by a polite visitor, but by the sheer force of the operation.
 
-Dr. Julian Vance was standing on his own doorstep, flanked by two detectives. He looked profoundly broken. The cultivated sheen of his tweed shooting coat and wellington boots—symbols of his patrician world—was ruined by the wet, muddy splatter of the affair. His silver hair was wild, his expensive spectacles askew, and his hands were cuffed behind his back with rigid steel speed-cuffs.
+Dr. Julian Vance was standing on his own doorstep, flanked by two detectives. He looked utterly ruined. The cultivated sheen of his tweed shooting coat and wellington boots—the uniform of his privileged world—was ruined by the wet, muddy splatter of the affair. His silver hair was wild, his expensive spectacles askew, and his hands were cuffed behind his back with rigid steel speed-cuffs.
 
 A detective, a man in a thick charcoal suit, stepped forward, his voice cutting through the noise of the converging emergency vehicles. “Dr. Vance, we have the cash envelope from your glovebox, detailing the illicit transactions, along with the forged phone link records. The door-knocker DNA matched the victim at Number 12 Wayside Drive. This is a serious matter.”
 
-Vance didn't flinch. He merely stood there, exposed, the careful façade of the privileged physician shattered by the relentless, quiet sweep of procedural law. He looked less like a criminal and more like a man whose entire, insulated world had been dismantled in a single, brutal, wet afternoon.
+Vance didn't flinch. He just stood there, exposed, the careful façade of the privileged physician shattered by the quiet, relentless machinery of the law. He looked less like a criminal and more like a man whose entire, insulated world had been dismantled in a single, brutal, wet afternoon.
 
-Gemma watched, the canvas bag heavy against her side, feeling the sudden, terrifying shift from the methodical certainty of the ledger to the brutal reality of the street. The red herring—the quiet, respectable life of the suburban elite—had just been ripped open, and the rotten, systemic truth was spilling out onto the wet pavement.
+Gemma watched, the canvas bag heavy against her side, feeling the sudden, terrifying shift from the methodical certainty of the ledger to the brutal reality of the street. The quiet, respectable life of the suburban elite had just been ripped open, and the rotten truth was spilling out onto the wet pavement.
 
-Behind Vance, in the damp, limestone hallway of Number 12 Wayside Drive, his wife—Lady Victoria—was screaming. It was a high, aristocratic, hysterical shriek that didn't sound like grief, but like a siege. It echoed off the wet, polished stone walls and the manicured rhododendrons.
+Behind Vance, in the damp, limestone hallway of Number 12 Wayside Drive, his wife—Lady Victoria—was screaming. It was a high, aristocratic, hysterical shriek that sounded less like grief and more like a siege. It echoed off the wet, polished stone walls and the manicured rhododendrons.
 
 “Take your hands off him! Do you know who his grandfather was? I am calling the Chief Constable! I am calling our Member of Parliament!”
 
-Croft didn't even bother to turn her head. She stood on the gravel driveway, her heavy, worn black leather biker jacket doing little to stop the pervasive chill of the late afternoon, her hands jammed deep into her pockets, watching Vance being led down the stone steps with a cold, contemptuous detachment that felt utterly professional.
+Croft didn't even bother to turn her head. She stood on the gravel driveway, her heavy, worn black leather biker jacket doing little to stop the pervasive chill of the late afternoon, her hands jammed deep into her pockets, watching Vance being led down the stone steps with a cold, contemptuous detachment that was utterly professional.
 
 A detective sergeant, a man whose uniform looked several sizes too large, stepped forward, holding a plastic-coated card. “Julian Vance. I am arresting you on suspicion of the murder of Roger Sterling on Monday, November seventeenth, contrary to common law. You do not have to say anything, but it may harm your defence if you do not mention when questioned…”
 
@@ -135,9 +135,9 @@ Vance staggered on the bottom riser. The expensive leather of his shoes looked s
 
 As they hauled him toward the caged rear of the police van, Vance’s hollow, bloodshot eyes swept across the gathering crowd of rubbernecking neighbours. They stood huddled under the boughs of ancient oak trees, their faces a mixture of morbid curiosity and thinly veiled disgust.
 
-He saw Gemma standing by the parish wall, a solitary point of severe stillness in the chaos.
+He saw Gemma standing by the parish wall, a solitary point of stillness in the chaos.
 
-Vance’s mouth opened, a desperate, thin line of soundless panic. For a terrifying, breathless second, Gemma thought he was going to scream her name. She thought he was going to point at her canvas bag, point at the clinic, confess to the T28 destruction certificate, and drag them all down into the abattoir.
+Vance’s mouth opened, a desperate, thin line of soundless panic. For a terrifying, breathless second, Gemma thought he was going to scream her name. She thought he was going to point at her canvas bag, point at the clinic, confess to the T28 destruction certificate, and drag them all down into the mire.
 
 Gemma did not flinch. She did not look away.
 
@@ -181,25 +181,25 @@ Gemma watched the backs of the police van, a hulking slab of institutional grey 
 
 Her AuDHD brain processed the scene in a cold, terrifying second. The red herring had collapsed.
 
-Croft was arresting the wrong man. She was charging down a blind alley, paved with suburban arrogance and the seductive lie of surface forensics, completely blind to the fact that Arthur Cross had scrubbed the floor with Solv-Strip Forty, that Cross had likely disposed of the body in the Minworth canal basin, and that the real architect of the supply chain sat comfortably in a corporate park in Coleshill, managing the flow of dirty money.
+Croft was arresting the wrong man. She was charging down a blind alley, convinced by the seductive lie of surface forensics, utterly blind to the fact that Arthur Cross had scrubbed the floor with Solv-Strip Forty, that Cross had likely dumped the body in the Minworth canal basin, and that the real architect of the supply chain was sitting comfortably in a corporate park in Coleshill, managing the flow of dirty money.
 
-The air tasted of damp concrete and the faint, metallic tang of the Birmingham industrial runoff from the Ring Road. The rain had stopped, leaving the cobbled lane slick and black, reflecting the harsh, sodium-yellow glare of the nearest streetlamp.
+The air tasted of damp concrete and the faint, metallic tang of Birmingham industrial runoff from the Ring Road. The rain had stopped, leaving the cobbled lane slick and black, reflecting the harsh, sodium-yellow glare of the nearest streetlamp.
 
 “He didn’t do it, Inspector,” Gemma whispered, the words barely cutting through the heavy stillness of the aftermath.
 
-Croft’s jaw tightened, a hard, familiar knot of professional dismissal. “You’re loyalty is touching, Gemma, but it’s bloody stupid. The DNA doesn’t lie. It’s right there on the brass knocker.”
+Croft’s jaw tightened, a familiar knot of professional dismissal. “Your loyalty is touching, Gemma, but it’s bloody stupid. The DNA doesn’t lie. It’s right there on the brass knocker.”
 
 “DNA proves he touched a brass knocker, Karen,” Gemma stated softly.
 
-The use of Croft’s first name hit the air like an electric spark, a sudden, violent discharge.
+The use of Croft’s first name hit the air like a sudden, violent discharge.
 
-Croft froze. Her amber eyes, usually set in a permanent squint of cynical assessment, dilated, a dark, startled heat flaring behind them. No civilian, no clerk, no solicitor, had called her Karen on an active crime scene in fifteen years. The formal, professional barrier—the impermeable armour of a career West Midlands Police officer—had fractured, exposed by the simple, unguarded utterance.
+Croft froze. Her amber eyes, usually set in a permanent squint of cynical assessment, widened, a dark, startled heat flaring behind them. No civilian, no clerk, no solicitor, had called her Karen on an active crime scene in fifteen years. The formal, professional barrier—the armour of a career West Midlands Police officer—had fractured, exposed by the simple, unguarded utterance.
 
-Gemma took a step closer, dissolving the distance between the patrol officer and the administrative clerk. She brought her face into the cold circle of Croft’s personal space, a deliberate, controlled intrusion. The scent of mulberry silk and warm skin drifted up between them, sharp and intoxicating in the damp, cool air—a sensory contradiction to the grit and oil of the police environment.
+Gemma took a step closer, dissolving the distance between patrol officer and administrative clerk. She brought her face into Croft’s personal space, a deliberate, controlled intrusion. The scent of mulberry silk and warm skin drifted up between them, sharp and intoxicating in the damp, cool air—a sensory contradiction to the grit and oil of the police environment.
 
 “Julian touched the knocker because he went to the house at nine-fifteen to deliver cash,” Gemma murmured, her voice dropping into a low, hypnotic register that held Croft pinned to the rough gravel. “He pushed the door open. He found Sterling dead on the floor. But Julian didn’t kill him. The killer was already upstairs, searching the bedroom.”
 
-Croft stared at her, her breath hitched slightly in her throat, a faint sound of physical resistance to the sheer weight of the information. “And how the hell would you know that? You’re talking about an inside job, a staged scene. How the hell are you supposed to know the killer was already in the house, ransacking?”
+Croft stared at her, her breath catching slightly, a faint sound of physical resistance to the sheer weight of the information. “And how the hell would you know that? You’re talking about an inside job, a staged scene. How the hell are you supposed to know the killer was already in the house, ransacking?”
 
 Gemma paused, letting the question hang, perfectly balanced. She didn't fidget. Her gaze, hyper-focused and relentless, was fixed on the subtle twitch in Croft’s left shoulder, a barely perceptible tremor that betrayed the sudden, unwelcome intrusion of doubt.
 
