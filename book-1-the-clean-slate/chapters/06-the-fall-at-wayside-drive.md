@@ -54,7 +54,7 @@ She shifted her weight against the cold brick, her dark eyes flashing with a sha
 
 Maria’s gaze swept the periphery of the crime scene, not at the vehicles, but at the invisible boundaries of the property. "That tells you something. The man who fell wasn't just a drunk; he was paranoid. He was waiting for something, or someone, to come through that front door."
 
-Gemma’s mind snapped back to the tool rack in Sterling’s Jaguar E-Type, visible through a high window near the entrance. She remembered the heavy, hexagonal steel tyre lever, an innocuous piece of bespoke equipment, lying abandoned on the leather floor mat. She remembered the smell of the solvent—*Solv-Strip Forty*—that she had noted in the club's maintenance logs; a chemical that required a specific Aston commercial trade depot account for purchase.
+Gemma’s mind snapped back to the tool rack in Sterling’s Jaguar E-Type, visible through a high window near the entrance. She remembered the distinct, empty space on the leather floor mat where the heavy, hexagonal steel tyre lever should have been. She remembered the smell of the solvent—*Solv-Strip Forty*—that she had noted in the club's maintenance logs; a chemical that required a specific Aston commercial trade depot account for purchase.
 
 "He was worried about being *found*," Gemma murmured, the theory forming instantly in her mind.
 
@@ -81,6 +81,8 @@ Croft didn't spare a glance for the neighbours. She ducked beneath the yellow ta
 She didn't wait for a reply, turning and walking up the sweeping gravel drive toward the imposing portico of "The Laurels." Maria felt the sudden, undeniable force of the woman’s presence—magnetic, terrifying, and utterly uncompromising. Croft didn't have the smooth, polished flannel of men like Mark Davies or Julian Vance; she was grit, forged in industrial smoke, immune to the social posturing of this gilded cage.
 
 "That’s DI Karen Croft," Maria whispered to Gemma, leaning in close, her voice dropping to a low, conversational murmur that was instantly swallowed by the rising industrial whine of the police radio. "Major Investigation Team out of Lloyd House. She’s been trying to put a noose around Darren Hollis’s neck for four years. If she’s here, she already knows Sterling’s commercial company wasn't just selling suburban bungalows."
+
+Gemma’s eyes drifted past the manicured hedge and toward the low-slung garage structure attached to the main house. The floodlights illuminated the Jaguar E-Type, parked beneath the eaves. Her focus snagged on the tool rack, a neat array of specialized instruments. She saw the familiar, precise order of the equipment, but her pattern recognition caught the void—a distinct, empty space where a heavy, hexagonal steel tyre lever should have been. It wasn't just missing; the absence felt deliberate, a small, manufactured gap in the scene’s otherwise perfect tableau.
 
 As Croft disappeared through the front door, a figure separated itself from the shadows of the pine hedge twenty feet to their left.
 

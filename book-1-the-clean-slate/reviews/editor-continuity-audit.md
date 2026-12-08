@@ -6,8 +6,8 @@ style_label: Continuity, Ground Rules & Secrets Audit
 title: Continuity, Ground Rules & Secrets Audit — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 10
-completed_actions: 1
+open_actions: 9
+completed_actions: 2
 chapters_reviewed:
 - 01-the-running-balance
 - 06-the-fall-at-wayside-drive
@@ -16,19 +16,19 @@ chapters_reviewed:
 - 19-the-airport-intercept
 - 23-the-laptop-breakthrough
 has_markup: true
-updated_at: '2026-12-08T07:52:32.901185+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/01-the-running-balance.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/01-the-running-balance-continuity-audit.diff.json
+updated_at: '2026-12-08T07:53:13.744795+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/06-the-fall-at-wayside-drive.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/06-the-fall-at-wayside-drive-continuity-audit.diff.json
 applied: true
-quality_score: 94
-quality_score_before: 94
-added_words: 42
-removed_words: 15
+quality_score: 100
+quality_score_before: 100
+added_words: 102
+removed_words: 14
 ---
 
 # Editor Report: Continuity, Ground Rules & Secrets Audit
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 10 (1 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 9 (2 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -70,10 +70,32 @@ The cumulative effect of these edits is a refinement of the central conflict, mo
 <!-- /CHAPTER:01-the-running-balance -->
 
 <!-- CHAPTER:06-the-fall-at-wayside-drive -->
-### Chapter 6: The Fall at Wayside Drive (`06-the-fall-at-wayside-drive`)
-*Source:* Independent Full-Manuscript EPUB Review · *Updated:* 2026-12-08 01:50 UTC
+### The Fall at Wayside Drive (`06-the-fall-at-wayside-drive`)
+*Score:* 100 -> 100/100 · *Markup:* +102 / -14 words (2 passages) · *Status:* Applied · *Updated:* 2026-12-08 07:53 UTC
 
-- [ ] `06-the-fall-at-wayside-drive`: Fix murder weapon location mismatch — in Sterling's garage outside *The Laurels*, have Gemma notice the **empty space / missing hexagonal steel tyre lever** on the Jaguar E-Type's tool rack or floor mat (instead of seeing the lever still lying there), so it matches Chapters 15 and 19 where the weapon is recovered from Cross's Mercedes in the Minworth canal.
+Processed Editor Action:
+- [x] `06-the-fall-at-wayside-drive`: Fix murder weapon location mismatch — in Sterling's garage outside *The Laurels*, have Gemma notice the **empty space / missing hexagonal steel tyre lever** on the Jaguar E-Type's tool rack or floor mat (instead of seeing the lever still lying there), so it matches Chapters 15 and 19 where the weapon is recovered from Cross's Mercedes in the Minworth canal.
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**[Change 1 (replace)]**
+
+*   **Where / Beat:** Observation of the Jaguar E-Type/Tool Rack
+*   **What Changed:** Replaced the description of the lever as "lying abandoned" with the observation of a "distinct, empty space... where the heavy, hexagonal steel tyre lever should have been."
+*   **Narrative Effect:** This subtle shift moves the focus from a simple, passive observation (a piece of abandoned equipment) to an active, investigative realization. By emphasizing the *absence* rather than the presence, the edit immediately elevates the tension and suggests that the object's removal is significant—it is a missing piece of evidence, not just clutter.
+
+**[Change 2 (insert)]**
+
+*   **Where / Beat:** Approaching the Garage/Initial Observation
+*   **What Changed:** Inserted a detailed sequence of sensory and visual setup (drifting eyes, manicured hedge, floodlights, neat array of specialized instruments) before the character notices the missing lever.
+*   **Narrative Effect:** This insertion slows the pacing dramatically, creating a deliberate moment of heightened focus. By establishing the meticulous order of the garage first, the eventual discovery of the "void" (the missing lever) carries much greater weight. The detailed setup allows the reader to experience the character's pattern recognition process, making the discovery feel more earned and psychologically impactful.
+
+***
+
+**Overall Narrative Shift**
+
+The combined effect of these changes transforms a procedural observation into a critical moment of narrative discovery. The initial version presented a piece of evidence; the revised version frames the evidence as a deliberate *absence*. By slowing the pace and building the scene's meticulous atmosphere before revealing the void, the edit elevates the scene from a simple recollection to a moment of mounting suspense, signaling to the reader that the character is not just remembering a detail, but actively piecing together a crime.
 <!-- /CHAPTER:06-the-fall-at-wayside-drive -->
 
 <!-- CHAPTER:14-the-partner-s-escrow -->
