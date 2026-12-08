@@ -6,7 +6,7 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 14
+open_actions: 19
 completed_actions: 0
 chapters_reviewed:
 - 23-the-laptop-breakthrough
@@ -14,20 +14,21 @@ chapters_reviewed:
 - 14-the-partner-s-escrow
 - 17-croft-in-the-shadows
 - 20-the-unspoken-spark
+- 09-the-neighbour-s-log
 has_markup: true
-updated_at: '2026-12-08T08:54:54.621975+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/08-the-interview-room-clash.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/08-the-interview-room-clash-de-ai-line-edit.diff.json
+updated_at: '2026-12-08T09:01:55.998005+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/09-the-neighbour-s-log.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/09-the-neighbour-s-log-de-ai-line-edit.diff.json
 applied: true
-quality_score: 94
+quality_score: 100
 quality_score_before: 94
-added_words: 357
-removed_words: 496
+added_words: 77
+removed_words: 371
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 14 (0 done) · **Chapters Reviewed:** 5
+**Status:** Open Actions · **Open Actions:** 19 (0 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -233,3 +234,101 @@ The overall narrative shift across these edits is a move from **stylized, high-c
 
 - [ ] `20-the-unspoken-spark`: Cut the doubled beat where Croft's thumb strokes Gemma's wrist and she whispers *"Your heart is hammering, Gemma. It's not fear. It's recognition."*
 <!-- /CHAPTER:20-the-unspoken-spark -->
+
+<!-- CHAPTER:09-the-neighbour-s-log -->
+### The Neighbour's Log (`09-the-neighbour-s-log`)
+*Score:* 94 -> 100/100 · *Markup:* +77 / -371 words (24 passages) · *Status:* Applied · *Updated:* 2026-12-08 09:01 UTC
+
+## Developmental & Continuity Editorial Audit: Chapter 9
+
+**Overall Assessment:**
+This chapter is exceptionally strong. It successfully maintains the low-heat, high-tension intellectual atmosphere required for the current phase of the narrative. The pacing is deliberate, serving the function of a discovery scene rather than an action scene, which perfectly suits Gemma’s cognitive state and the nature of the evidence (systemic, not physical). The integration of Artie Pendelton as a 'human sensor'—someone who translates physical observation into systemic data—is a brilliant narrative device, and the technical language (tolerances, microns, metadata) is used with genuine authority.
+
+**Continuity & Lore Check:**
+*   **Knowledge Asymmetry:** Flawless. Gemma is not acting as a detective; she is acting as a system analyst, translating Artie’s observations into actionable intelligence (the 'metadata' of the crime). This maintains the integrity of her character and the series premise.
+*   **Timeline Consistency:** Excellent. The log entries provide a precise, chronological bridge between the external pressure (DI Croft’s visit) and the internal investigation (Gemma’s hyper-focus on the ledger).
+*   **West Midlands Voice:** The voice here is intentionally high-register and intellectual, which is appropriate for the setting (affluent Oakridge Green) and Gemma’s internal monologue. The *flavor* of the West Midlands is anchored by the established characters (Croft's Black Country roots, the specific geography of the cul-de-sac) rather than dialect, which is correct for this scene's focus.
+*   **Character Depth:** Artie Pendelton’s characterization is superb. His blend of meticulous engineering precision, quiet melancholy, and profound observational skill elevates him beyond a simple neighbour.
+
+**Editorial Focus (Humanizer & Sloptrim):**
+The primary area for refinement is the occasional moments where the narrator *tells* the reader the significance of a detail, rather than allowing the detail itself to build the tension. There is some repetition, particularly around the 'three-micron tolerance' metaphor, which, while thematically important, slightly dilutes the impact in the final paragraphs.
+
+***
+
+### Concrete Action Items
+
+**Pacing & Flow:**
+- [ ] **Tighten the Metaphoric Repetition:** The passage where Gemma processes the tolerance metaphor is repeated twice in quick succession. Consolidate this into a single, powerful paragraph to prevent the intellectual weight from feeling redundant.
+- [ ] **Refine the Log Analysis Climax:** The section immediately following the log entry analysis ("The connection clicked into place...") is slightly verbose. Condense the internal monologue here, focusing only on the *result* of the realization (the shift from local cash to functional, high-tolerance operation) rather than detailing the cognitive process.
+
+**Voice & Prose:**
+- [ ] **Subtlety in Description:** In the description of the house's architecture, the phrase "It possessed none of the faux-Georgian ostentation" is slightly too judgmental and expository. Rephrase to make the contrast more inherent to the house's *design* (i.e., its severity, its function) rather than a commentary on other houses.
+- [ ] **Strengthen the Final Exchange:** The final exchange between Gemma and Artie is excellent, but the transition from the technical log analysis back to the emotional/secretive conversation needs a sharper pivot. Ensure the shift from "data" to "vulnerability" is sudden and impactful.
+
+**Continuity & Lore:**
+- [ ] **Check the "Emerald Velvet" Detail:** Ensure the emerald silk plunge bodysuit is consistently referred to as 'emerald silk' or 'emerald velvet' (as used in the final exchange). If the earlier description used 'plunge bodysuit,' ensure the later, more evocative description matches the material texture. (Minor check, but consistency is key in high-stakes sensory detail.)
+
+***
+*(End of Audit)*
+
+#### Narrative Effect of Markup
+### **Narrative Effect of the Markup (De-AI & Line-Edit)**
+
+***
+
+**[Change 1]**
+*   **Where / Beat:** Opening description of the setting (Oakridge Green).
+*   **What Changed:** Replaced a comma with an em-dash (—) for emphasis.
+*   **Narrative Effect:** The em-dash creates a more dramatic, immediate pause. It forces the reader to acknowledge the contrast between the "deluge" and the "monotonous drizzle" before settling on the final, evocative image of the "tarnished pewter" sky, giving the opening a stronger, more deliberate rhythm.
+
+**[Change 2]**
+*   **Where / Beat:** Gemma's memory of Detective Croft.
+*   **What Changed:** Changed "crystalline logic" to "cold, sharp logic," and corrected a typo/fragment in the dialogue.
+*   **Narrative Effect:** The shift from "crystalline" to "sharp" makes the logic feel less pristine and more immediate and dangerous. It grounds Gemma's internal state in a sudden, aggressive clarity, enhancing the tension of her professional mindset overriding fear.
+
+**[Change 3]**
+*   **Where / Beat:** Description of the house architecture.
+*   **What Changed:** Removed the redundant modifier "rigorous" before "uncompromising geometric precision."
+*   **Narrative Effect:** This is a tightening edit. By removing the extra adjective, the description becomes punchier and more authoritative. It keeps the tone highly intellectual and severe without sounding overly descriptive or overwritten, maintaining the cold, precise voice.
+
+**[Change 4]**
+*   **Where / Beat:** Gemma's internal reaction to the shared paranoia.
+*   **What Changed:** Removed the word "crystalline" from the description of her mind's focus.
+*   **Narrative Effect:** This subtle removal prevents the language from becoming too abstract or overly polished. By simply stating her mind snapped into "sharp focus," the moment feels more visceral and less like a literary flourish, keeping the focus on the immediate, tense interaction.
+
+**[Change 5]**
+*   **Where / Beat:** Description of the music and atmosphere.
+*   **What Changed:** Changed "a perfect backdrop to" to "a perfect soundtrack to."
+*   **Narrative Effect:** "Soundtrack" is a more modern, active term than "backdrop." It frames the music not just as background noise, but as an essential, deliberate component of the psychological state of the characters, reinforcing the idea that their paranoia is a curated, high-stakes performance.
+
+**[Change 6]**
+*   **Where / Beat:** Description of the room furnishings and tools.
+*   **What Changed:** Adjusted punctuation (commas and em-dashes) to improve flow and clarity in the long descriptive sentence.
+*   **Narrative Effect:** The punctuation changes break up the dense description, allowing the reader to process the details (the wingback chair, the side table, the toolkit) in a more natural, less breathless manner. This makes the room feel more observed and less like a catalog entry.
+
+**[Change 7]**
+*   **Where / Beat:** Dialogue exchange about Gemma's work.
+*   **What Changed:** Changed "waiting on the demands" to "dealing with the demands."
+*   **Narrative Effect:** "Dealing with" is a stronger, more active verb than "waiting on." It shifts the focus from passive endurance to active engagement in a difficult, high-pressure environment, better reflecting the intensity of her professional life.
+
+**[Change 8]**
+*   **Where / Beat:** Description of the house's facade.
+*   **What Changed:** Changed "curated performance" to "curated show."
+*   **Narrative Effect:** "Show" is a more cynical and less formal word than "performance." It subtly lowers the register of the description, suggesting that the affluence is less an artistic display and more a calculated, brittle facade—a more fitting tone for a thriller dealing with hidden corruption.
+
+**[Change 9]**
+*   **Where / Beat:** Gemma's realization about domestic safety.
+*   **What Changed:** Changed "she and Mark believed in" to "she and Mark had built."
+*   **Narrative Effect:** This is a crucial shift. "Believed in" suggests a passive ideal; "had built" implies active effort, labor, and structure. By changing it to "had built," the text reinforces the idea that their domestic life was an engineered, deliberate structure—making its subsequent failure more catastrophic and personal.
+
+**[Change 10]**
+*   **Where / Beat:** The concluding exchange about the technical metaphor.
+*   **What Changed:** Deleted the entire passage.
+*   **Narrative Effect:** This is a massive pacing shift. The deletion prevents the scene from lingering too long on the technical jargon ("three microns," "completed audit"). By cutting the dialogue, the narrative forces the reader to move forward immediately, leaving the intellectual weight of the metaphor hanging in the air and allowing the tension to carry the scene rather than explaining it.
+
+***
+
+### **Overall Narrative Shift**
+
+The collective effect of these editorial changes is a decisive shift from a highly descriptive, somewhat academic prose to a tauter, more immediate, and psychologically pressurized narrative. The edits consistently strip away unnecessary adverbs and overly polished language ("crystalline," "backdrop," "believed in"), replacing them with stronger verbs and more cynical phrasing ("sharp," "soundtrack," "had built," "show"). The overall tone becomes less about observing a perfect, elegant world and more about the brittle, engineered nature of that perfection—a perfect setup for a high-stakes thriller where the failure of the system is imminent.
+<!-- /CHAPTER:09-the-neighbour-s-log -->
