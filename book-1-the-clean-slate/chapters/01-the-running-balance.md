@@ -70,7 +70,7 @@ She leaned closer to the steel cabinet, the cold metal radiating a sterile chill
 
 The blue ink of entry forty-two was shaky. The stroke on the final '2' had a hesitant, almost apologetic pause, where the ballpoint had rested on the parchment long enough for the ink to bloom slightly into the fibre. Julian Vance, the Clinical Director, hadn't written this in a rush between consultations. He had written it while his hand was genuinely trembling—a subtle tell, the kind of minute somatic failure that screamed of underlying financial or moral distress, hidden beneath the polished veneer of the affluent commuter belt.
 
-Her gaze slid past the register to the reserve stationery drawer, nestled within the high-security safe. The drawer was positioned just below the main counter. She noticed it then: the lock was subtly misaligned, an almost imperceptible shift in the brass fitting. The safe, usually impenetrable, had been tampered with. And inside, the crisp, brown paper band surrounding the batch of serialised blank FP10 prescription pads—Batch OAK-8840 through OAK-8879—had been torn cleanly, savagely, in half. The edges of the paper were ragged, not neatly trimmed or discarded. It looked like someone had hastily butchered evidence, tearing the physical proof of the serial numbers in a desperate, violent moment.
+Her gaze slid past the register to the reserve stationery drawer, nestled within the high-security safe. The drawer was positioned just below the main counter. She noticed it then: the lock was subtly misaligned, an almost imperceptible shift in the brass fitting. The safe, usually impenetrable, had been tampered with. And inside, the crisp, brown paper band surrounding the batch of serialised blank FP10 prescription pads—400 serialized NHS forms, batch B-905400 to B-905799—had been torn cleanly, savagely, in half. The edges of the paper were ragged, not neatly trimmed or discarded. It looked like someone had hastily butchered evidence, tearing the physical proof of the serial numbers in a desperate, violent moment.
 
 She made a mental note: a full electronic stationery reconciliation, running against the EPS server tracker, would be required first thing Monday morning. This was not a simple filing error; this was deliberate removal.
 
@@ -152,7 +152,7 @@ The brutal, uncompromising language sank into her bones. It wasn't just a threat
 
 “He's been over-ordering controlled drugs,” Gemma said, the pieces clicking into place with painful clarity. “The balance discrepancies in the FP10 manifests. He's been diverting medication. Selling it.”
 
-“Selling it to people who don't ask questions,” Maria agreed. “Your missing prescriptions, batch OAK-8840 through OAK-8879, have been cashed at various pharmacies across the West Midlands—Solihull, Walsall, Wednesbury. Each time, a different patient name on the form, different pharmacy, different date. But the handwriting on the signature box is always his. That’s not carelessness; that’s a supply chain.”
+“Selling it to people who don't ask questions,” Maria agreed. “Your missing prescriptions, serial batch B-905400 to B-905799, have been cashed at various pharmacies across the West Midlands—Solihull, Walsall, Wednesbury. Each time, a different patient name on the form, different pharmacy, different date. But the handwriting on the signature box is always his. That’s not carelessness; that’s a supply chain.”
 
 Gemma felt a cold knot form in her stomach. “This is pharmaceutical fraud, prescription fraud, drug trafficking...”
 
@@ -194,7 +194,7 @@ The simple phrase, utterly ordinary, was terrifying.
 
 Gemma retreated to the sterile quiet of the dispensary. The air tasted faintly of industrial antiseptic and the sharp, chemical bite of Solv-Strip Forty. The Controlled Drugs Register, bound in rigid green card and tucked securely beneath the laminate counter, lay open. This was her anchor, the thing that told her what was supposed to be true. She traced the entries for temazepam, running her finger down the columns for each day in November. The physical act of tracing the columns, the neat, bureaucratic handwriting, was a grounding mechanism; it allowed her mind to process the catastrophic data without dissolving into panic.
 
-The initial anomaly had been the paper trail—the forty stolen FP10 prescription pads, serial batch `OAK-8840`–`OAK-8879`. That was the administrative breach, pointing to a vulnerability in the practice’s security. But the clinical governance demanded a deeper, more visceral dive.
+The initial anomaly had been the paper trail—the four stolen FP10 prescription pads, serial batch B-905400 to B-905799. That was the administrative breach, pointing to a vulnerability in the practice’s security. But the clinical governance demanded a deeper, more visceral dive.
 
 She turned the pages, her eyes scanning the logbook with the methodical precision of a forensic accountant tracking down a missing ledger entry. The Friday before the audit, the stockroom safe had been logged with a running balance of two hundred tablets. But when she had counted them on Monday morning—the day after the initial paperwork discrepancy had been flagged—the count was one hundred and sixty.
 
@@ -230,7 +230,7 @@ Arthur swallowed hard. "I... I don't. I just delivered it. It was left for me."
 
 Gemma looked down at the letter, then back at the register, then to the burner phone Mark had discarded in his overcoat lining—a silent, vibrating piece of evidence of his own financial infidelity.
 
-"Someone is blackmailing him," Gemma stated, the pieces clicking into a single, horrifying mosaic. "The missing temazepam. The missing palliative ampoules. He's trying to raise cash, or he's trading pharmaceuticals."
+"Someone is blackmailing him," Gemma stated, the pieces clicking into a single, horrifying mosaic. "The missing temazepam. The missing palliative ampoules. And the sheer volume of the paperwork—the four hundred serialized forms, the B-905400 batch—it suggests he's not just raising cash, he's trading pharmaceuticals and manipulating the entire paper trail."
 
 She picked up her phone and called Maria.
 

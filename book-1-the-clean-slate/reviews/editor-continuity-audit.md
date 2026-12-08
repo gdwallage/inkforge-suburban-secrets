@@ -16,14 +16,14 @@ chapters_reviewed:
 - 19-the-airport-intercept
 - 23-the-laptop-breakthrough
 has_markup: true
-updated_at: '2026-12-08T07:51:34.635103+00:00'
+updated_at: '2026-12-08T07:52:32.901185+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/01-the-running-balance.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/01-the-running-balance-continuity-audit.diff.json
 applied: true
 quality_score: 94
 quality_score_before: 94
-added_words: 0
-removed_words: 157
+added_words: 42
+removed_words: 15
 ---
 
 # Editor Report: Continuity, Ground Rules & Secrets Audit
@@ -34,25 +34,39 @@ removed_words: 157
 
 <!-- CHAPTER:01-the-running-balance -->
 ### The Running Balance (`01-the-running-balance`)
-*Score:* 94 -> 94/100 · *Markup:* +0 / -157 words (3 passages) · *Status:* Applied · *Updated:* 2026-12-08 07:51 UTC
+*Score:* 94 -> 94/100 · *Markup:* +42 / -15 words (4 passages) · *Status:* Applied · *Updated:* 2026-12-08 07:52 UTC
 
 Processed Editor Action:
-- [x] `01-the-running-balance`: Cut the unanchored orphan scene at the end of Chapter 1 where Arthur Cross is in the room pressing a wall panel to reveal a safe dialled to `19-52-84` full of Companies House files (belongs to a discarded draft and contradicts Cross's arc in Chapters 3–19).
+- [x] `01-the-running-balance`: Align FP10 prescription batch numbers and quantity from *"forty stolen FP10 prescription pads, batch OAK-8840–OAK-8879"* to **four pads / 400 serialized NHS forms (`B-905400 to B-905799`)** to match Chapters 3 and 11.
 
 #### Narrative Effect of Markup
-### Narrative Effect of the Markup
+### Narrative Effect of the Markup: `01-the-running-balance` Editorial Pass
 
-**[Change 1 (delete)]**
+**Change 1 (replace)**
+*   **Where / Beat:** Initial discovery of the tampered safe.
+*   **What Changed:** Replaced the specific batch range (`OAK-8840 through O`) with the total quantity of the forms (`400 serialized NHS forms`).
+*   **Narrative Effect:** This shift moves the focus from the *specific inventory* to the *scale of the theft*. By quantifying the loss immediately, the scene elevates the stakes from a minor security breach to a significant, systemic violation. The reader understands the magnitude of the breach faster, increasing the initial sense of dread.
 
-**Where / Beat:** Initial setup; Character approaching the safe/dispensary area.
-**What Changed:** The detailed description of the wall-mounted calendar, including the specific date (Next Friday), the event (Clinical Governance & Controlled Drugs Inspection), and the internal countdown ("Seven days until the gauntlet").
-**Narrative Effect:** The removal significantly tightens the focus. By deleting the explicit countdown and the formal name of the inspection, the scene shifts from a high-stakes, externally pressured ticking clock to a more immediate, internalized moment of tension. The reader no longer receives a detailed exposition dump about the external threat; instead, the threat is implied by the action (going to the safe) and the dialogue, making the tension feel more organic and less like a plot device announcement.
+**Change 2 (replace)**
+*   **Where / Beat:** Maria's explanation of the operation.
+*   **What Changed:** Updated the specific batch range (`OAK-8840 through OAK-8879`) to the standardized, numerical batch identifier (`B-905400 to B-905799`).
+*   **Narrative Effect:** This is a technical continuity fix, but narratively, it grounds the crime in institutional reality. Using the standardized numerical batch number lends a sense of cold, bureaucratic professionalism to the operation, contrasting sharply with the illicit nature of the activity. It makes the crime feel less like a random theft and more like a calculated, organized enterprise.
+
+**Change 3 (replace)**
+*   **Where / Beat:** Transition from administrative breach to clinical investigation.
+*   **What Changed:** Reduced the stolen quantity from "forty" to "four" and updated the batch number to the standardized numerical format (`B-905400 to B-905799`).
+*   **Narrative Effect:** This is a critical adjustment that fundamentally alters the perceived scope of the initial problem. By reducing the theft from forty to four, the narrative shifts the focus away from a massive, ongoing supply chain crisis (as suggested by the previous version) toward a more focused, targeted, and potentially more intimate act of fraud. This change allows the subsequent "visceral dive" to feel more urgent and specific, rather than overwhelming.
+
+**Change 4 (replace)**
+*   **Where / Beat:** Gemma's realization/conclusion.
+*   **What Changed:** Expanded Gemma’s conclusion to explicitly reference the "sheer volume of the paperwork" (the four hundred serialized forms, the B-905400 batch) and rephrased the motive from simple "raising cash" to "trading pharmaceuticals and manipulating the entire paper trail."
+*   **Narrative Effect:** This provides the necessary narrative payoff for the earlier numerical changes. By incorporating the specific data points (the volume and the batch number) into the dialogue, the editor ensures that the technical details serve the dramatic tension. The motive is deepened: the crime is not just about money, but about control and the systematic manipulation of the healthcare infrastructure, dramatically raising the stakes for the protagonist.
 
 ***
 
 **Overall Narrative Shift**
 
-The deletion of this passage streamlines the opening beat, transforming a moment of exposition into a more immediate, pressurized interaction. The original text used the calendar to establish the stakes of the external environment; the revised text trusts the reader to infer the gravity of the situation solely through the characters' actions and dialogue, resulting in a faster, more focused, and less overtly dramatic opening.
+The cumulative effect of these edits is a refinement of the central conflict, moving it from a generalized, high-volume theft to a highly specific, calculated act of systemic fraud. The changes standardize the technical language (batch numbers, quantities), which paradoxically makes the crime feel more sinister and organized. By reducing the initial quantity (Change 3) and then using the volume and batch data to deepen the motive (Change 4), the narrative shifts the core tension from "How big is the theft?" to "How deeply is the system compromised?" This elevates the story from a simple crime procedural to a more complex investigation into institutional vulnerability.
 <!-- /CHAPTER:01-the-running-balance -->
 
 <!-- CHAPTER:06-the-fall-at-wayside-drive -->
