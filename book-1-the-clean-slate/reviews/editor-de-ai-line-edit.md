@@ -6,17 +6,21 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 5
+open_actions: 9
 completed_actions: 0
 chapters_reviewed:
 - 23-the-laptop-breakthrough
+- 08-the-interview-room-clash
+- 14-the-partner-s-escrow
+- 17-croft-in-the-shadows
+- 20-the-unspoken-spark
 has_markup: false
-updated_at: '2026-12-08T01:56:46.367216+00:00'
+updated_at: '2026-12-08T02:01:07.295879+00:00'
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 5 (0 done) · **Chapters Reviewed:** 1
+**Status:** Open Actions · **Open Actions:** 9 (0 done) · **Chapters Reviewed:** 5
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -42,3 +46,31 @@ updated_at: '2026-12-08T01:56:46.367216+00:00'
 - [ ] Replace clinical/forensic textbook phrasing across the book with visceral human words: *epithelial cells* → **"skin cells / DNA"**; *temporal lobe* → **"head"**; *occipital ridge / fourteen-riser trajectory* → **"back of the skull / fourteen stairs"**; *Quaternary Ammonium Stripper* → **"industrial floor stripper"**; *ghost director topology* → **"classic 'ghost director' scam"**.
 - [ ] Replace repeated clinical labels (*"her AuDHD brain"*, *"her AuDHD pattern recognition"*, *"her AuDHD fixation"*, *"high-focus pattern recognition circuits"*) with pure sensory show-don't-tell (e.g. *"Gemma couldn't look away from the wax seal—the tiny, uneven ridges of the council crest"*), keeping *AuDHD* to at most 1–2 intentional self-reflective moments.
 <!-- /CHAPTER:book-wide-humanisation -->
+
+<!-- CHAPTER:08-the-interview-room-clash -->
+### Chapter 8: Stitched Duplicate Beat (`08-the-interview-room-clash`)
+*Source:* Structural & Emotional Review · *Updated:* 2026-12-08 02:01 UTC
+
+- [ ] `08-the-interview-room-clash`: Cut the stitched duplicate exchange where Croft's *"Explain that, Mrs. Lewis"* demand and Gemma's *"I admit I followed the protocol"* defence play out twice in slightly different versions.
+<!-- /CHAPTER:08-the-interview-room-clash -->
+
+<!-- CHAPTER:14-the-partner-s-escrow -->
+### Chapter 14: Stitched Duplicate & Lecture Trim (`14-the-partner-s-escrow`)
+*Source:* Structural & Emotional Review · *Updated:* 2026-12-08 02:01 UTC
+
+- [ ] `14-the-partner-s-escrow`: Cut the back-to-back repeated *"So, Cross is gone"* exchange between Sunita and Gemma, and trim the long explanatory lecture so the scene snaps.
+<!-- /CHAPTER:14-the-partner-s-escrow -->
+
+<!-- CHAPTER:17-croft-in-the-shadows -->
+### Chapter 17: Stitched Duplicate Beat (`17-croft-in-the-shadows`)
+*Source:* Structural & Emotional Review · *Updated:* 2026-12-08 02:01 UTC
+
+- [ ] `17-croft-in-the-shadows`: Cut the doubled paste of Croft's thumb brushing below Gemma's ear and the *"Vance's Section 47 release"* speech (keep one clean version and trim lecture bloat).
+<!-- /CHAPTER:17-croft-in-the-shadows -->
+
+<!-- CHAPTER:20-the-unspoken-spark -->
+### Chapter 20: Stitched Duplicate & Chemistry Escalation (`20-the-unspoken-spark`)
+*Source:* Structural & Emotional Review · *Updated:* 2026-12-08 02:01 UTC
+
+- [ ] `20-the-unspoken-spark`: Cut the doubled beat where Croft's thumb strokes Gemma's wrist and she whispers *"Your heart is hammering, Gemma. It's not fear. It's recognition."*
+<!-- /CHAPTER:20-the-unspoken-spark -->
