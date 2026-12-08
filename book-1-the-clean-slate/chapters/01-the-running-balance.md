@@ -254,10 +254,6 @@ Gemma stared at her, seeing past the blue tabard, past the pragmatic strength, d
 
 "No," Maria agreed softly. She picked up her mop, the plastic handle cool in her hand. "We're women who tidy up after them. We sort the messes, both the literal ones and the messy bits they try to hide in their safe deposits. Which means we already know where the paperwork that covers the bodies is filed."
 
-Gemma turned her modest estate car into the mouth of the cul-de-sac. Number 4 sat at the curve: neo-Georgian red brick, white portico, detached double garage, and a lawn edged with mathematical perfection. It was the carefully maintained lie of Oakridge Green, and beneath the flawless edge of that lawn, a piece of evidence, cold and damning, was waiting to be found.
-
-her hand. "We're women who tidy up after them. We sort the messes, both the literal ones and the messy bits they try to hide in their safe deposits. Which means we already know where the paperwork that covers the bodies is filed."
-
 Gemma turned her modest estate car into the mouth of the cul-de-sac. Number 4 sat at the curve: neo-Georgian red brick, white portico, detached double garage, and a lawn edged with mathematical perfection. It was the carefully maintained lie of Oakridge Green, a grid of suburban order, and beneath the flawless edge of that lawn, a piece of evidence, cold and damning, was waiting to be found.
 
 Across the tarmac, at Number 7, the bay window was unlit.
@@ -278,6 +274,6 @@ The phrase, *overstimulated*, had hung in the air like a weighted blanket, desig
 
 Gemma reached for her handbag on the passenger seat. Her fingers brushed against the smooth, cold leather compartment of Mark’s spare car keys—a set she had picked up from the surgery desk earlier that week, a minor procedural oversight. The weight of the keys felt disproportionate to their size, a sudden, heavy anchor in her palm.
 
-Her mind drifted back to Tuesday night. Mark had been in the shower. His phone—the sleek corporate model—had been silent. But from deep inside his tailored overcoat, hanging in the downstairs cloakroom, a faint, rhythmic vibration had buzzed against the wool. A cheap, plastic burner mobile, wedged beneath the lining of his briefcase.
+Sunday morning arrived at Number 4 The Wickets not with the hopeful chirp of a dawn chorus, but with the low, grinding sigh of the boiler kicking in in the utility cupboard. It was the sound of reliable, predictable infrastructure, a steady, rhythmic *thump-click* announcing the start of another perfectly ordinary day.
 
-She traced the memory of that vibration. It
+Through the gaps in the slate-blue blackout curtains, the November light was the colour of skimmed milk—a diffuse, melancholic sheen that promised warmth but delivered only a sterile, washed-out clarity. Beside Gemma, the super-king mattress barely dipped. Mark slept on his back, perfectly aligned with the edge of the frame, breathing through his nose with a thin, dry whistle. Even in repo

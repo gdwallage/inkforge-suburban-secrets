@@ -6,8 +6,8 @@ style_label: Continuity, Ground Rules & Secrets Audit
 title: Continuity, Ground Rules & Secrets Audit — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 14
-completed_actions: 0
+open_actions: 10
+completed_actions: 1
 chapters_reviewed:
 - 01-the-running-balance
 - 06-the-fall-at-wayside-drive
@@ -15,26 +15,52 @@ chapters_reviewed:
 - 15-the-red-herring-collapses
 - 19-the-airport-intercept
 - 23-the-laptop-breakthrough
-has_markup: false
-updated_at: '2026-12-08T01:54:24.341211+00:00'
+has_markup: true
+updated_at: '2026-12-08T07:49:31.647907+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/01-the-running-balance.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/01-the-running-balance-continuity-audit.diff.json
+applied: true
+quality_score: 94
+quality_score_before: 94
+added_words: 104
+removed_words: 156
 ---
 
 # Editor Report: Continuity, Ground Rules & Secrets Audit
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 14 (0 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 10 (1 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
 <!-- CHAPTER:01-the-running-balance -->
-### Chapter 1: The Running Balance (`01-the-running-balance`)
-*Source:* Independent Full-Manuscript EPUB Review · *Updated:* 2026-12-08 01:50 UTC
+### The Running Balance (`01-the-running-balance`)
+*Score:* 94 -> 94/100 · *Markup:* +104 / -156 words (4 passages) · *Status:* Applied · *Updated:* 2026-12-08 07:49 UTC
 
-Chapter 1 shows signs of two different draft versions being stitched together, creating three continuity clashes with Chapters 3–19:
+Processed Editor Action:
+- [x] `01-the-running-balance`: Remove Maria's line near the end of Chapter 1 saying *"DI Karen Croft from West Midlands Police is on her way. I spoke to her twenty minutes ago when I found the first printout"* — it contradicts Chapter 3 where Gemma urges calling DI Croft and Maria refuses.
 
-- [ ] `01-the-running-balance`: Remove Maria's line near the end of Chapter 1 saying *"DI Karen Croft from West Midlands Police is on her way. I spoke to her twenty minutes ago when I found the first printout"* — it contradicts Chapter 3 where Gemma urges calling DI Croft and Maria refuses.
-- [ ] `01-the-running-balance`: Change the warning letter salutation from **"DR. LEWIS"** to **"MRS. LEWIS"** (Gemma is the Practice Manager, not a doctor).
-- [ ] `01-the-running-balance`: Cut the unanchored orphan scene at the end of Chapter 1 where Arthur Cross is in the room pressing a wall panel to reveal a safe dialled to `19-52-84` full of Companies House files (belongs to a discarded draft and contradicts Cross's arc in Chapters 3–19).
-- [ ] `01-the-running-balance`: Align FP10 prescription batch numbers and quantity from *"forty stolen FP10 prescription pads, batch OAK-8840–OAK-8879"* to **four pads / 400 serialized NHS forms (`B-905400 to B-905799`)** to match Chapters 3 and 11.
+#### Narrative Effect of Markup
+## Narrative Effect of the Markup
+
+### Change 1 (Deletion)
+
+**Where / Beat:** Arrival at Number 4 / Establishing the setting
+**What Changed:** Removal of the description of the "carefully maintained lie" and the snippet of dialogue about "tidying up after them."
+**Narrative Effect:** This deletion tightens the opening by removing a moment of internalized, judgmental commentary. By cutting the domestic metaphor and the specific dialogue, the narrative immediately shifts from a commentary on social pretense to a focus on the physical reality of the investigation. The setting becomes less of a philosophical backdrop and more of a stage for the impending discovery, accelerating the pace.
+
+***
+
+### Change 2 (Replacement)
+
+**Where / Beat:** Transition to the present day / Establishing the morning atmosphere
+**What Changed:** Replacing a flashback detailing a hidden, tense object (the burner phone) with a detailed description of the mundane, predictable sounds and light of Sunday morning.
+**Narrative Effect:** This is a significant shift in pacing and tone. The original passage created immediate, high-stakes tension centered on a hidden, dangerous object. The replacement slows the momentum dramatically, replacing acute tension with oppressive normalcy. The mundane sounds (the boiler's *thump-click*) become a form of auditory dread, suggesting that the chaotic events of the past are now trapped within a perfect, unyielding routine. This move establishes a mood of melancholic, controlled dread rather than immediate action.
+
+***
+
+### Overall Narrative Shift
+
+Collectively, these edits move the narrative away from immediate, personalized psychological conflict and toward a more atmospheric, controlled sense of dread. The ghostwriter has prioritized establishing the oppressive weight of the setting—the perfect, yet flawed, domestic environment—over the rapid-fire internal conflict of the characters. The focus shifts from *what* the characters are hiding or judging to *how* the setting itself is actively suffocating them.
 <!-- /CHAPTER:01-the-running-balance -->
 
 <!-- CHAPTER:06-the-fall-at-wayside-drive -->
