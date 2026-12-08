@@ -1,3 +1,7 @@
+---
+published: true
+---
+
 # Chapters — Book 1: The Clean Slate
 
 Total drafted words: **104,242** across **24** chapters.

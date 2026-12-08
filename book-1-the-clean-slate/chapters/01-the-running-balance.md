@@ -5,7 +5,7 @@ pov: Gemma Lewis
 tone: Domestic Noir / Sensory Grounding
 heat_level: 2
 status: draft
-published: false
+published: true
 active_secrets:
 - SEC-01
 ---
