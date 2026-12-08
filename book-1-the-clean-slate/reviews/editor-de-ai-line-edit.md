@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:37:39.426973+00:00'
+updated_at: '2026-12-08T16:38:35.223449+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 170
-removed_words: 0
+added_words: 333
+removed_words: 341
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 41 (22 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 40 (23 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -2397,27 +2397,37 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +170 / -0 words (5 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:37 UTC
+*Score:* 100 -> 100/100 · *Markup:* +333 / -341 words (6 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:38 UTC
 
 Processed Editor Action:
-- [x] **Action:** Shorten the transition between the realization and the verbal response ("Mark is my fiancé..."). The internal processing should be almost instantaneous, a frozen moment of recognition before the carefully constructed facade is re-engaged.
+- [x] **Action:** Review the phrase "escalating field of tension." Replace this with a more grounded, physical description of the space (e.g., "the weight of the silence," or "the charged air between them").
 
 #### Narrative Effect of Markup
-***
+***Ghostwriter Action: Review of "Escalating Field of Tension"***
 
-## Narrative Effect of the Markup
+### Change 1 (replace)
 
-### Change 1 (Insertion)
+**Where / Beat:** Bedroom scene, immediate aftermath of the data transfer.
+**What Changed:** Tightened the description of the data's impact and refined the characterization of Mark Davies. Changed "sleeping in their bed" to "settled heavily in their bed," and completed the thought from "entire s" to "entire structure of power."
+**Narrative Effect:** The streamlining of the opening sentence ("The physical weight of the data was potent") increases the pace and impact, forcing the reader into the core conflict faster. Changing "sleeping" to "settled heavily" adds a physical weight to Mark, implying he is burdened or passive, which heightens the protagonist's sense of contempt. Crucially, completing the thought to "structure of power" elevates the stakes; the issue is no longer just a dishonest job, but a systemic failure, making the protagonist's internal crisis more profound.
 
-**Where / Beat:** The Master Bedroom / Pre-Action Setup
-**What Changed:** Insertion of detailed physical descriptions (emerald silk bodysuit, cashmere robe) and the physical handling of the SSD drive. This establishes the character's internal state and the high stakes of the data transfer.
-**Narrative Effect:** This insertion drastically slows the pacing at the start of the scene. By focusing on the tactile details—the "secret armour" of the bodysuit, the "cold metal" of the drive, the "potent" weight of the data—the scene shifts from a simple plot beat (transferring data) to a moment of profound internal tension. The physical intimacy of the setting (her own body, the sleeping husband) contrasts sharply with the cold, dangerous nature of the data, immediately raising the emotional stakes and making the act feel less like a transaction and more like a high-risk, personal betrayal.
+### Change 2 (replace)
+
+**Where / Beat:** Phone call sequence, establishing the contact.
+**What Changed:** (No substantive change provided in the markup.)
+**Narrative Effect:** The passage remains strong, relying on the established sensory details (pine and smoke) and the deliberate pacing of the three-ring "gauntlet." The existing language effectively builds tension by focusing on the *sound*—the heavy-duty engine—which immediately signals ruggedness and danger, setting a high-stakes tone for the impending conversation.
+
+### Change 3 (replace)
+
+**Where / Beat:** Master bedroom, securing the drive.
+**What Changed:** Minor editorial cleanup/correction of the concluding fragment of the sentence (from "sheer re" to "sheer realit").
+**Narrative Effect:** This is a technical polish that ensures the prose maintains its intended intensity. By correcting the fragment, the focus remains tightly locked on the physical weight and reality of the data, preventing any momentary distraction and maintaining the high-stakes, internal focus of the scene.
 
 ***
 
 ### Overall Narrative Shift
 
-The overall narrative shift achieved by this markup is a transition from functional plot progression to psychological immersion. By adding these descriptive beats, the scene gains necessary breathing room, transforming a potentially rushed action sequence into a charged, intimate tableau. The reader is forced to linger in the character's physical space and emotional conflict before the main action begins, ensuring that when the realization or next move occurs, it lands with maximum dramatic weight.
+The collective impact of these edits is a subtle but powerful shift toward increased systemic tension and heightened internal stakes. By tightening the prose in the bedroom scene and clarifying that Mark Davies' failure is tied to his "structure of power," the narrative moves beyond personal betrayal and into a realm of deep, institutional conflict. This elevates the protagonist's emotional state from simple disappointment to a profound, data-driven crisis, ensuring that the tension feels not just immediate, but fundamentally existential.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
