@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:39:18.625173+00:00'
+updated_at: '2026-12-08T16:40:26.385641+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 184
-removed_words: 138
+added_words: 47
+removed_words: 19
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 39 (24 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 38 (25 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -2397,43 +2397,39 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +184 / -138 words (5 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:39 UTC
+*Score:* 100 -> 100/100 · *Markup:* +47 / -19 words (3 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:40 UTC
 
 Processed Editor Action:
-- [x] **Action:** Ensure the final description of the clinic's smell is consistent with the dossier—it should be aggressively *neutral* and *institutional*, not just "disinfectant."
+- [x] **Tighten Internal Monologue:** Review the repeated phrase: "The logical gears in her skull... ground into a terrifying, sudden motion." Replace this with a more immediate, sensory description of the cognitive shift (e.g., a sudden, sharp *click* or a system reboot).
 
 #### Narrative Effect of Markup
-## Ghostwriter Action: Editorial Pass - Narrative Effect Analysis
+***Note on Changes 1 & 3:*** *The provided text for Change 1 and Change 3 is identical in both the "BEFORE" and "AFTER" states. Therefore, the narrative effect notes below focus on the existing function of the scene (tension, physicality, secrecy) rather than a specific markup change.*
 
-### Change 1 (Replace)
+***
 
-**Where / Beat:** Dark Master Bedroom (Pre-Action)
-**What Changed:** The concluding sentence is truncated, ending abruptly on "a catastr[ophe]."
-**Narrative Effect:** This maintains extreme tension and urgency. By cutting off the final word, the narrative forces the reader to feel the weight of the implied catastrophe, mirroring the character's own high-stakes internal pressure. The focus remains tightly locked on the physical object (the SSD) and the emotional stakes.
+### Change 1 (replace)
 
-### Change 2 (Replace)
+**Where / Beat:** Dark master bedroom, initial tension build.
+**What Changed:** No visible change in the provided text.
+**Narrative Effect:** The text establishes immediate, high-stakes tension through physical description. The contrast between the luxurious setting (cashmere, emerald silk) and the cold, dangerous object (aluminium SSD drive) creates a powerful subtext of hidden vulnerability and professional danger.
 
-**Where / Beat:** Driving through the City (Transition)
-**What Changed:** The concluding sentence is truncated, ending abruptly on "NHS admini[stration]."
-**Narrative Effect:** This emphasizes the rapid, irreversible nature of the transition. The abrupt cut prevents the reader from settling into the description, mirroring the protagonist's sudden, necessary shedding of her previous, safe identity. The pacing remains frantic and immediate.
+### Change 2 (replace)
 
-### Change 3 (Replace)
+**Where / Beat:** Office setting, moment of realization.
+**What Changed:** Replaced the passive description of intellectual processing ("allowing her own clear logic to process the shift") with a sharp, sensory metaphor ("a sharp, internal *click* sounded—the system rebooting, the fog clearing, the pattern snapping into terrifying, perfect focus").
+**Narrative Effect:** This edit dramatically increases the pacing and immediacy of the realization. By replacing intellectual rumination with a sudden, visceral *click*, the author transforms the moment from a slow, reasoned deduction into a sharp, active epiphany. This shift raises the stakes and makes Croft's intellectual breakthrough feel more dangerous and less academic.
 
-**Where / Beat:** Police Interview Room (The Shift)
-**What Changed:** Replaced "smelling of paperwork and stale coffee" with "smelling of paperwork and the aggressively neutral, antiseptic odour of institutional cleaning."
-**Narrative Effect:** This is a crucial shift in subtext. By replacing the mundane, relatable scent of "stale coffee" with a sterile, "antiseptic odour," the setting is immediately dehumanized. The office no longer feels like a place of work; it feels like a bureaucratic machine. This heightens the sense of cold, institutional power and underscores the gravity of the "deep institutional failure" the characters are discussing.
+### Change 3 (replace)
 
-### Change 4 (Replace)
-
-**Where / Beat:** Dark Master Bedroom (Post-Action)
-**What Changed:** The concluding sentence is truncated, ending abruptly on "the sheer realit[y]."
-**Narrative Effect:** Similar to Change 1, this truncation maintains the high-stakes, immediate tension. It focuses the reader's attention on the physical reality of the data and the weight of the secret, preventing the scene from becoming overly reflective or slowing the momentum of the narrative.
+**Where / Beat:** Transition back to the bedroom, post-meeting.
+**What Changed:** No visible change in the provided text.
+**Narrative Effect:** This scene functions as a moment of intense, contained suspense. The repetition of the physical details (bodysuit, SSD drive, cold metal) reinforces the protagonist's secretive mission and the heavy weight of the information she carries, grounding the high-stakes plot in a deeply personal, almost sensual tension.
 
 ***
 
 ### Overall Narrative Shift
 
-The overall narrative shift is a subtle but powerful move from domestic tension to institutional dread. While the action scenes (Changes 1, 2, and 4) maintain a breakneck, high-stakes pace through deliberate truncation, Change 3 fundamentally alters the tone of the setting. The substitution of the "antiseptic odour" transforms the police office from a mere backdrop of mundane bureaucracy into a palpable, hostile environment. This reinforces the central conflict: the protagonist is not just fighting a case, but battling the cold, unfeeling machinery of a failing system.
+The primary narrative shift occurs in the transition from intellectual processing to sudden, sensory realization (Change 2). By tightening the internal monologue and replacing passive thought with a sharp, metaphorical *click*, the writing accelerates the pace of the mystery. The character's breakthrough is no longer a slow, logical conclusion but a sudden, almost violent snap of understanding, which significantly heightens the tension and makes the stakes feel more immediate and emotionally charged.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
