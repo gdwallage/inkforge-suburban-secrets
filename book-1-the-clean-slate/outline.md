@@ -7,10 +7,24 @@ target_words: 88000
 status: draft
 published: true
 adult_content: true
-blurb: Discrepancies in the Schedule 2 Controlled Drugs register and forty stolen
-  FP10 prescription pads collide with the fatal staircase fall of property magnate
-  Roger Sterling, dragging overlooked surgery manager Gemma Lewis and cleaner Maria
-  Campbell into Birmingham's criminal underworld.
+blurb: 'Gemma Lewis manages a seemingly ordinary GP surgery, navigating the quiet
+  monotony of affluent life in Oakridge Green. But when a deficit of controlled drugs
+  and forty missing NHS prescription pads forces her hyper-focused mind into action,
+  she finds the facade of suburban calm cracking under intense pressure. The anomalies
+  lead her to a shadow world where wealth and status are maintained through extortion,
+  and where local professionals are deep in a web of illicit appetites.
+
+
+  As the secretive death of a powerful golf club captain draws in West Midlands Police,
+  Gemma finds herself reluctantly entangled with Maria Campbell, a sharp-eyed cleaning
+  service owner, and the uncompromising DI Karen Croft. Operating entirely outside
+  the law, Gemma must use her administrative insight and keen pattern recognition
+  to decode the syndicate before the blackmailer’s network consumes her life—and the
+  illusion of safety in her perfect neighbourhood.'
+jacket_tease: In the pristine, manicured suburbs of the English commuter belt, nothing
+  should ever be hidden. But when a routine drug audit exposes a network of stolen
+  prescriptions and brutal blackmail, the perfect life is revealed to be a meticulously
+  constructed lie.
 ---
 
 # Book 1: The Clean Slate — Deep Narrative & Structural Architecture
