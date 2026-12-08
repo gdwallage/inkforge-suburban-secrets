@@ -13,18 +13,20 @@ chapter_scores:
   19-the-airport-intercept: 8.5
   20-the-unspoken-spark: 8.5
   21-the-grateful-partner: 8.2
+  22-the-mask-slips-at-home: 8.5
 chapters_reviewed:
 - 18-the-office-search
 - 19-the-airport-intercept
 - 20-the-unspoken-spark
 - 21-the-grateful-partner
-updated_at: '2026-12-08T08:55:59.529236+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/21-the-grateful-partner.md
+- 22-the-mask-slips-at-home
+updated_at: '2026-12-08T08:57:44.842511+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/22-the-mask-slips-at-home.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Overall Book Score:** **8.5 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **8.5 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -219,3 +221,35 @@ Reading "The Grateful Partner" felt like stepping into a meticulously crafted no
 
 The chapter is strong in world-building, character development, and plot depth. However, the pacing and tension could be improved to keep the reader engaged throughout.
 <!-- /CHAPTER:21-the-grateful-partner -->
+
+<!-- CHAPTER:22-the-mask-slips-at-home -->
+### The Mask Slips at Home (`22-the-mask-slips-at-home`)
+*Score:* **8.5/10** · *Updated:* 2026-12-08 08:57 UTC
+
+Reading Chapter 22 felt like a deep dive into the intricate, suffocating world of suburban secrets and hidden agendas. The chapter excels in setting the scene and building tension through Gemma and Mark's interactions, which are rich with subtext and subtle power plays. Here's a structured breakdown:
+
+### 1. What Hooked You
+- **Setting and Atmosphere:** The opening vividly captures the artificial perfection of a suburban showhome, contrasting the cold, calculated exterior with the warmth of the kitchen interior. The frosty cul-de-sac and the meticulously maintained garden set a tone of sterility and control.
+- **Character Dynamics:** Gemma and Mark's exchange is electric, with Gemma's clinical detachment and Mark's smug self-assurance creating an immediate tension. The dialogue is sharp and filled with unspoken truths, hinting at deeper layers of deception and manipulation.
+
+### 2. Where Tension Dipped or Felt Artificial/AI-Written
+- **Dialogue Continuity:** There are moments where the dialogue feels a bit too neat and rehearsed, especially Mark's grandiloquent explanations. While his character is meant to be arrogant, the repeated use of phrases like "commercial acumen" and "FCA-regulated paperwork" can come across as slightly repetitive and less natural.
+- **Interior Monologue:** Gemma's internal thoughts and observations are insightful but occasionally feel too on-the-nose, as if the author is explicitly guiding the reader rather than letting the character's actions and dialogue speak for themselves.
+
+### 3. Character & UK Voice Authenticity
+- **Gemma:** Her voice is consistent and compelling, with a clinical detachment that suits her neurodivergent nature. Her internal reflections are sharp and precise, reflecting her pattern-recognition abilities.
+- **Mark:** His dialogue and mannerisms are well-crafted, capturing the essence of a self-assured, arrogant businessman. However, there are moments where his speech patterns feel a bit too polished, lacking the raw, unfiltered quality of genuine arrogance.
+
+### 6. Specific Line/Scene Suggestions
+- **Dialogue Tightening:** Consider tightening Mark's dialogue to reduce redundancy. For example, instead of repeating "commercial acumen" or "FCA-regulated paperwork," use more varied language to maintain his character's smugness without sounding repetitive.
+- **Interior Monologue:** Integrate Gemma's reflections more seamlessly into the dialogue and action. For instance, her recognition of Mark's tremor and avoidance can be shown through her actions or reactions rather than explicitly stated.
+- **Scene Flow:** The transition from Mark's initial announcement to Gemma's observation about the Skoda could be smoother. Perhaps start with a brief, more natural exchange before diving into the detailed dialogue.
+
+### 7. Overall Experience
+The chapter is strong in setting up the conflict between Gemma and Mark, with Gemma's analytical mind and Mark's calculated confidence providing a compelling dynamic. However, there are areas where the dialogue and internal monologue could be refined to enhance authenticity and natural flow.
+
+### 8. Anything Else
+The chapter's pacing is solid, but the dialogue-heavy nature of the scene can sometimes feel overwhelming. Consider breaking up the dialogue with more descriptive elements or Gemma's actions to maintain reader engagement.
+
+**Score: 8.5/10**
+<!-- /CHAPTER:22-the-mask-slips-at-home -->
