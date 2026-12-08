@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 35
-completed_actions: 28
+open_actions: 34
+completed_actions: 29
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -757,7 +757,7 @@ The cumulative effect of these editorial changes is a decisive shift from **Expo
 - [x] **Refine Silk Description:** The description of the bodysuit ("Delicate Chantilly eyelash lace framed her breasts with a continuous, subtle electric friction") is too stylized and clinical. Simplify the description to focus on the *feeling* of the fabric against her skin in the moment, rather than cataloguing the garment's features.
 
 **Sloptrim & Humanizer (Low Priority):**
-- [ ] **Check for Passive Voice:** Scan for instances where action is described abstractly (e.g., "The atmosphere snapped back"). Rephrase to ensure Gemma and Croft are always the active agents in the scene.
+- [x] **Check for Passive Voice:** Scan for instances where action is described abstractly (e.g., "The atmosphere snapped back"). Rephrase to ensure Gemma and Croft are always the active agents in the scene.
 
 ---
 
