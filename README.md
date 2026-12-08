@@ -32,5 +32,5 @@ The series is powered by an **accidental, non-police investigation model** centr
 
 ## 3. Series Drivers & World Knowledge Base
 - **[Master Series Bible](series-bible.md)** — Full four-engine psychological/tactical architecture, themes, and overarching character arcs.
-- **[Series Ground Rules](kb/ground-rules.md)** — Non-negotiable narrative guardrails (private-citizen limits, plain-English prose, knowledge asymmetry).
+- **[Series Ground Rules](kb/ground-rules/README.md)** — Non-negotiable narrative guardrails (private-citizen limits, plain-English prose, knowledge asymmetry).
 - **[Story World & Knowledge Base](kb/README.md)** — [Characters](kb/characters/README.md), [Locations](kb/locations/README.md), [Relationships](kb/relationships/README.md), [Plotlines](kb/plotlines/README.md), [Secrets Matrix](kb/secrets/README.md), [Style & Voice](kb/style/README.md), and [Master Timeline](kb/timeline/README.md).
