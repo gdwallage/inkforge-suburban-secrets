@@ -13,19 +13,19 @@ active_secrets:
 
 # Chapter 11: The Stolen Pad Trail
 
-The digital spine of the National Health Service had no memory for guilt, but it was fanatically obedient to sequential time.
+The National Health Service database held no concept of guilt, only an absolute adherence to sequential time.
 
-At seven-fifteen on Thursday morning, forty-five minutes before the front security shutters of Oakridge Health Centre rattled upward, Gemma Lewis sat locked inside the server annex behind the main reception desk. The annex was a small, climate-controlled box—four feet wide by eight feet deep—that smelled of heated copper, ozone, and dry paper dust. A high-density rack of network switches hummed behind a perforated steel door, pulsing rhythmically with tiny amber and green LEDs, a steady, mechanical heartbeat that was the only thing keeping the silent, anxious hum of her own physiology at bay.
+At seven-fifteen on Thursday morning, forty-five minutes before the front security shutters of Oakridge Health Centre rattled upward, Gemma Lewis sat locked inside the server annex behind the main reception desk. The annex was a small, climate-controlled box—four feet wide by eight feet deep—that smelled of heated copper, ozone, and dry paper dust. A high-density rack of network switches hummed behind a perforated steel door, pulsing rhythmically with tiny amber and green LEDs, a steady, mechanical rhythm that kept the anxious thrum of her own body at bay.
 
-On the desk before her sat a dual-monitor terminal connected directly to the practice’s EMIS Web database and the regional Electronic Prescription Service (EPS) tracker. Beside her keyboard rested the cloth-bound black surveyor’s notebook Artie Pendelton had slid across his mahogany table yesterday afternoon, its leather smelling faintly of aged pipe tobacco and engine oil. And in a secure folder on her encrypted phone drive lay the high-resolution photographs from Roger Sterling’s golf club locker—a detail of mundane vanity that had given way to something sharp and lethal.
+On the desk before her sat a dual-monitor terminal connected directly to the practice’s EMIS Web database and the regional Electronic Prescription Service (EPS) tracker. Beside her keyboard rested the cloth-bound black surveyor’s notebook Artie Pendelton had slid across his mahogany table yesterday afternoon, its leather smelling faintly of aged pipe tobacco and engine oil. And in a secure folder on her encrypted phone drive lay the high-resolution photographs from Roger Sterling’s golf club locker—a small detail of routine vanity that had suddenly revealed something sharp and lethal.
 
-Beneath her charcoal tailored trousers and ivory silk blouse, the emerald plunge bodysuit was becoming a second skin. It was a tight, electric corset of twenty-two-momme satin that reminded her ribcage of its own contour with every breath she took, a sensation that was both profoundly intimate and clinically precise. For eight years, the demands of suburban motherhood—the endless cycle of school run logistics, the polite camouflage of the local council, the quiet negotiation of a fractured marriage—had dulled her sensory processing to a grey, low-voltage hum. Now, in the quiet, pressurized environment of the server annex, her AuDHD brain was operating at absolute, frictionless velocity, hyper-focused on the architecture of the lie.
+Beneath her charcoal tailored trousers and ivory silk blouse, the emerald plunge bodysuit was becoming a second skin. It was a tight, electric corset of twenty-two-momme satin that reminded her ribcage of its own contour with every breath she took, a feeling that was both intensely personal and clinically exact. For eight years, the demands of suburban motherhood—the endless school run logistics, the polite camouflage of the local council, the quiet negotiation of a fractured marriage—had dulled her senses to a low, grey hum. Now, in the quiet, pressurized environment of the server annex, her AuDHD brain was running at absolute, focused speed, locked onto the architecture of the lie.
 
 Her fingers, suddenly feeling impossibly steady, flicked across the mechanical keys, pulling up the master transaction register for the four hundred serialized FP10 blanks that had been sliced from Carton Three: B-905400 through B-905799.
 
 Dr. Julian Vance had signed the retrospective T28 destruction manifest on Tuesday, his signature a flourish of cultivated privilege on NHS paper, under her direct, unyielding command. On paper, those four hundred green leaves were officially pulverised, dissolved, and incinerated under stringent NHS waste protocols. The process was clean, clinical, and utterly convincing.
 
-But paper was an illusion. The Crown’s digital spine—the regional EPS database—did not care what a senior partner scribbled in a local destruction folder. If a physical FP10 form carrying that serial range was presented at a registered pharmacy anywhere in the United Kingdom, the dispensing optical scanner would read the micro-barcode, validate the practice prescribing code, and log the transaction in the national tracker within ninety seconds. The digital record was the ultimate, unforgiving truth.
+But paper was an illusion. The regional EPS database did not care what a senior partner scribbled in a local destruction folder. If a physical FP10 form carrying that serial range was presented at a registered pharmacy anywhere in the United Kingdom, the dispensing optical scanner would read the micro-barcode, validate the practice prescribing code, and log the transaction in the national tracker within ninety seconds. The digital record was the ultimate, unforgiving truth.
 
 Gemma entered the query string into the EPS regional exceptions monitor, the command sharp and pure:
 
@@ -37,7 +37,7 @@ Then, a red alert banner flashed across the primary monitor, cutting through the
 
 *RECORDS IDENTIFIED: 14*
 
-Gemma stopped breathing, the air catching in her throat like a splinter of dry paper. Her gaze locked onto the table of results, forcing her eyes to drink in the raw, unmediated data.
+Gemma stopped breathing, the air catching in her throat like a splinter of dry paper. Her gaze locked onto the table of results, forcing her eyes to absorb the raw, unmediated data.
 
 Fourteen forms out of the four hundred had been physically run through pharmacy scanners across the West Midlands over the past twenty-one days.
 
@@ -57,7 +57,7 @@ Street narcotics. High-potency opioids and benzodiazepines, requisitioned on gen
 
 The most immediate, damning detail was the concentration of the final five transactions. They were all linked to a single commercial enterprise: *14 High Street Vape Ltd*. The dispensing records pointed to Tanya Davies, not at Davies Wealth Management, but as an authorised purchaser at this specific, legally registered vape shop. This was not a simple diversion to a local chop shop; this was a precise, sophisticated operation, one that had managed to camouflage its illicit financial flows within the legitimate, regulated commerce of a licensed retail front.
 
-Gemma reached for the mouse, her hand steadying on the plastic. She pulled up the high-resolution scanned facsimile of the first prescription: Form B-905402, dispensed in Sparkbrook on October twenty-ninth. The data, once a cold, abstract sequence of letters and numbers, now coalesced into a dark, tangible map of criminal enterprise—a complex circulatory system pumping poisonous, high-value product through the quiet veins of the West Midlands. She had found the signature. She had found the ledger.
+Gemma reached for the mouse, her hand steadying on the plastic. She pulled up the high-resolution scanned facsimile of the first prescription: Form B-905402, dispensed in Sparkbrook on October twenty-ninth. The data, once a cold, abstract sequence of letters and numbers, now formed a dark, tangible map of criminal enterprise—a complex network pumping high-value product through the quiet veins of the West Midlands. She had found the signature. She had found the ledger.
 
 The image filled the screen, luminous and stark against the dim glow of the server annex. The prescriber signature, scrawled across the bottom box, was a dense, illegible loop of blue ink. To a busy, tired dispensing technician working a late shift, it could easily have been dismissed as Julian Vance’s impatient, aristocratic signature—a hurried flourish of a man used to dictating terms.
 
@@ -92,25 +92,25 @@ Gemma had been prepared for the banality of coincidence. In the West Midlands, D
 
 She pulled up the secure personnel database, the access level requiring a high degree of administrator clearance—a privilege she was still getting used to. The file for Tanya Davies appeared: bank details, emergency contacts, National Insurance number.
 
-Gemma’s gaze snagged on the emergency contact box.
+Gemma’s eyes fell on the emergency contact box.
 
 *Name: Mark Davies.*
 *Relationship: Brother.*
 *Address: 14 Highfield Crescent, Castle Bromwich.*
 
-The clinical hum of the server annex seemed to deepen, the air suddenly heavy and suffocating. Castle Bromwich. The post-war avenue where Mark’s parents had lived, the street he used to tell her stories about, the neighbourhood that felt so far away from the manicured lawns of The Wickets.
+The clinical hum of the server annex deepened, the air growing thick and heavy. Castle Bromwich. The post-war avenue where Mark’s parents had lived, the street he used to tell her stories about, a neighbourhood that felt worlds away from the manicured lawns of The Wickets.
 
-The room tilted on its axis, the careful, predictable scaffolding of her life—the neat routines, the scheduled predictability of her existence—coming undone.
+Her carefully predictable life—the neat routines, the scheduled existence—felt suddenly unstable, tilting on its axis.
 
-Tanya wasn't a random temp. She was Mark's younger sister—the troubled, estranged sister he had casually claimed lived in Spain, the sister whose name had been scrubbed from the Sunday dinner table for five years.
+Tanya wasn't some random temp. She was Mark's younger sister—the troubled, estranged sister he’d casually claimed lived in Spain, the one whose name had been scrubbed from the Sunday dinner table for five years.
 
 Mark had deliberately placed his own sister inside the surgery.
 
-He hadn’t sent her there to triage phone calls; he had placed her there to harvest stationery. While Dr. Vance was sweating over his missing Schedule 2 temazepam and Roger Sterling’s escalating blackmail threats, Tanya had been sitting at Reception Desk South, armed with an administrative key fob and a master knowledge of the clinic's supply chain, slicing pads out of Carton Three and printing forged serial slips for the Hollis Syndicate.
+He hadn’t sent her there to triage calls; he’d put her there to harvest stationery. While Dr. Vance was sweating over his missing Schedule 2 temazepam and Roger Sterling’s escalating blackmail threats, Tanya had been sitting at Reception Desk South, armed with an administrative key fob and a master knowledge of the clinic's supply chain, slicing pads out of Carton Three and printing forged serial slips for the Hollis Syndicate.
 
-The magnitude of the deception was overwhelming. Mark wasn't merely an IFA who occasionally took risks; he was the logistical linchpin. He was using the NHS, the quiet compliance of Oakridge Health Centre, as a front to channel pharmaceutical paper directly into the clubs of Digbeth.
+The scale of the deception was immense. Mark wasn't just an IFA who occasionally took risks; he was the logistical linchpin. He was using the NHS, the quiet compliance of Oakridge Health Centre, as a front to channel pharmaceutical paper directly into the clubs of Digbeth.
 
-Gemma’s eyes scanned the digital ledger entry one last time, then cross-referenced the paper trail with the wider financial surveillance she had pieced together. The information clicked into place with the terrifying precision of a guillotine blade. The burner phone in Mark’s overcoat, the strange, high-value transfers, the flagged Lumina accounts—it all spoke to the same dark apparatus. The pads weren't just going to the local strip club; they were routed through nominee shells, likely funnelled via **14 High Street Vape Ltd**, a discreet retail front whose Electronic Payment System (EPS) transactions had been flagged by NCA-watched financial compliance officers.
+Gemma scanned the digital ledger entry one last time, then cross-referenced the paper trail with the wider financial surveillance she’d pieced together. The information snapped into focus with terrifying clarity. The burner phone in Mark’s overcoat, the strange, high-value transfers, the flagged Lumina accounts—it all pointed to the same dark apparatus. The pads weren't just going to the local strip club; they were routed through nominee shells, likely funnelled via **14 High Street Vape Ltd**, a discreet retail front whose Electronic Payment System (EPS) transactions had been flagged by NCA-watched financial compliance officers.
 
 Mark wasn't just the accountant for Darren Hollis; he was the architect of the supply chain, a domestic Trojan Horse.
 
@@ -118,13 +118,13 @@ The quiet, polite façade of their life together—the scent of polished wood an
 
 Behind Gemma, the heavy timber door of the server annex clicked, the sound sharp and deliberate, cutting through the low, electrical hum.
 
-The scent of industrial-grade antiseptic and stale paper hung heavy in the air, a familiar, sterile perfume that usually signified order. But tonight, the scent felt corrupted, thick with the coppery odour of hidden risk. The quiet, polite façade of their life together—the scent of polished wood and expensive, brittle optimism—had been a meticulously constructed stage set.
+The scent of industrial-grade antiseptic and stale paper hung heavy in the air, a familiar, sterile perfume that usually meant order. Tonight, though, the smell felt corrupted, thick with the coppery odour of hidden risk. The quiet, polite façade of their life together—the scent of polished wood and expensive, brittle optimism—had been a meticulously constructed stage set.
 
-Gemma reacted on pure, sharp instinct. The pattern she had been tracing in the EMIS server logs—the micro-discrepancy in the Controlled Drugs register that felt like a splinter under her skin—had coalesced into a catastrophic nexus. With a single, practiced flick of her wrist, she minimized the EPS exceptions monitor, cleared the personnel screen, and brought up the routine morning clinical triage list, the screen glowing a deceptively placid green.
+Gemma reacted on pure, sharp instinct. The pattern she had been tracing in the EMIS server logs—the micro-discrepancy in the Controlled Drugs register that felt like a splinter under her skin—had coalesced into a terrible knot. With a single, practiced flick of her wrist, she minimized the EPS exceptions monitor, cleared the personnel screen, and brought up the routine morning clinical triage list, the screen glowing a deceptively placid green.
 
 The door to the server annex swung inward.
 
-Maria Campbell stood in the opening, a silhouette framed by the muted hallway light. In one hand, she held a fresh plastic sack of shredded medical waste; in the other, her stainless steel vacuum nozzle looked impossibly incongruous against the clinical backdrop of the locked steel cabinets. Her dark hair was wrapped in a vibrant saffron headscarf, a defiant splash of colour, and her gold hoop earrings caught the fluorescent glare.
+Maria Campbell stood in the opening, a silhouette framed by the muted hallway light. In one hand, she held a fresh plastic sack of shredded medical waste; in the other, her stainless steel vacuum nozzle looked impossibly out of place against the clinical backdrop of the locked steel cabinets. Her dark hair was wrapped in a vibrant saffron headscarf, a defiant splash of colour, and her gold hoop earrings caught the fluorescent glare.
 
 Maria surveyed the scene: the cold metal of the dispensing cabinet, the humming, tireless servers, and Gemma's face—pale, skin stretched tight, the pupils dilated with a terrifying, focused tension. The clinical mask she usually wore was fractured, replaced by the raw, crystalline logic of someone who had just found the fault line in the foundations of their life.
 
