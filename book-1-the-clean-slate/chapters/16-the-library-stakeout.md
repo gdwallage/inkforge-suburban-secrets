@@ -12,11 +12,11 @@ active_secrets:
 
 # Chapter 16: The Library Stakeout
 
-The clock above the Oakridge Post Office counter struck twelve with a heavy, brass resonance that didn't just vibrate through the floorboards, but seemed to settle into the marrow of the structure itself—a deep, deliberate sound, like a municipal heart beating out a steady, indifferent rhythm.
+The clock above the Oakridge Post Office counter struck twelve with a heavy, brass thud that didn't just vibrate through the floorboards, but seemed to settle deep into the structure itself—a deep, indifferent rhythm, like a municipal heart keeping time.
 
-At eleven-fifty-eight, Gemma Lewis pushed through the heavy timber door. The shift from the public realm to the private was instantaneous and absolute. The mundane scent of damp winter air and stale petrol fumes clinging to the pavement outside was sucked away, replaced by the cool, dry, faintly spiced air of the administrative suite. She bypassed the cluster of pensioners, their shopping baskets rattling, who were gathered by the counter collecting their fuel vouchers. Gemma drifted through the narrow side pass-door, shedding the constraints of the outside world like a discarded shell.
+At eleven-fifty-eight, Gemma Lewis pushed through the heavy timber door. The shift from the public realm to the private was instant and absolute. The mundane smell of damp winter air and stale petrol fumes clinging to the pavement outside was sucked away, replaced by the cool, dry, faintly spiced air of the administrative suite. She bypassed the cluster of pensioners, their shopping baskets rattling, who were gathered by the counter collecting their fuel vouchers. Gemma drifted through the narrow side pass-door, shedding the constraints of the outside world like a discarded shell.
 
-Sunita Patel stood behind the ebonised oak desk, positioned perfectly within her administrative alcove. She hadn't bothered to pour a second cup of tea, keeping the service lean, ritualistic, and efficient. Sunita’s dark, almond-shaped eyes were fixed on the arched doorway, a fixed point of intense, proprietary observation. She was statuesque, regal in her high-collared black tunic, the heavy gold hoops she wore catching the pale, filtered light from the window. When Gemma walked in, the gesture of unbuttoning her camel coat felt less like an act of arrival and more like a controlled shedding of disguise. Sunita’s lips parted, not into a welcoming smile, but a slow, appreciative, highly calibrated breath.
+Sunita Patel stood behind the ebonised oak desk, positioned perfectly within her administrative alcove. She hadn't bothered to pour a second cup of tea, keeping the service lean, ritualistic, and efficient. Sunita’s dark, almond-shaped eyes were fixed on the arched doorway, a fixed point of intense, proprietary observation. She was statuesque, severe in her high-collared black tunic, the heavy gold hoops she wore catching the pale, filtered light from the window. When Gemma walked in, the gesture of unbuttoning her camel coat felt less like an arrival and more like a controlled shedding of disguise. Sunita’s lips parted, not into a welcoming smile, but a slow, appreciative, highly calibrated breath.
 
 Gemma did not drop the canvas bag onto the desk.
 
@@ -70,7 +70,7 @@ They had left the Skoda in the underground car park beneath Cambridge Street. Ge
 
 "Look at the mezzanine," Maria murmured, her lips barely moving as they stepped onto the electric escalators rising through the glass-walled atrium.
 
-Gemma glanced upward through her dark-tinted tortoiseshell sunglasses. Her internal processor immediately began cataloguing the data: the pitch of the light reflecting off the glass, the cadence of the crowd, the specific pattern of movement in the central atrium.
+Gemma glanced up through her dark-tinted tortoiseshell sunglasses. Her internal processor immediately began cataloguing the data: the pitch of the light reflecting off the glass, the cadence of the crowd, the specific pattern of movement in the central atrium.
 
 The library was bustling with students in worn winter coats, university lecturers clutching thick, annotated books, and foreign tourists drifting between the circular book rotundas. But on the second-floor gallery overlooking the main entrance, two figures stood out against the glass balustrade.
 
@@ -114,10 +114,6 @@ Gemma confirmed the suspicion, observing the subtle shift in the man's breathing
 
 The clock on the wall showed 1:58 PM. Two minutes until the window closed. The quiet in the archive was suddenly suffocating, thick with the knowledge that they were observing the final, desperate moments of a highly illegal transfer of financial evidence.
 
-"It's a timed drop. The locker reservation is the trigger point. He's not here for the architecture; he’s here for the transaction. He's the courier."
-
-The clock on the wall showed 1:58 PM. Two minutes until the window closed. The quiet in the archive was suddenly suffocating, thick with the smell of aged paper, dust motes dancing in the shafts of weak winter sunlight, and the crushing knowledge that they were observing the final, desperate moments of a highly illegal transfer of financial evidence.
-
 On the oak table before him sat a high-density, titanium-cased LaCie external hard drive, connected by an orange Thunderbolt cable to a sleek MacBook Air. The laptop, polished and inert, looked utterly out of place amidst the stacks of brittle, historical civic records.
 
 "That's not Arthur Cross," Maria whispered, her voice a low, carefully modulated hum that barely disturbed the silence. Her eyes, trained by years of observing the subtle shifts in people's shame, were locked on the man.
@@ -148,13 +144,13 @@ He saw Croft.
 
 Panic—pure, feral, suburban panic, the kind that only comes when the meticulously constructed façade of respectability is ripped away—flashed across his handsome, professional features. His composure, usually so glacially controlled, shattered like thin ice.
 
-He yanked the orange Thunderbolt cable from the MacBook, the connection snapping free with a sharp *tick*. He slammed the laptop lid shut, the sudden, loud thud echoing through the academic hush. In a frantic, unseemly gesture, he snatched the LaCie drive and the passport off the desk, stuffing them deep into the pockets of his gilet.
+He yanked the orange Thunderbolt cable from the MacBook; the connection snapped free with a sharp *tick*. He slammed the laptop lid shut, the sudden, loud thud cutting through the academic hush. In a frantic, unseemly gesture, he snatched the LaCie drive and the passport off the desk, stuffing them deep into the pockets of his gilet.
 
-"Giles Thornton!" Croft’s voice tore through the library’s protective shell like a klaxon horn, low but utterly uncompromising. "Police officer! Stay right where you are!"
+"Giles Thornton!" Croft’s voice tore through the library’s protective shell, low but utterly uncompromising. "Police officer! Stay right where you are!"
 
-But Thornton didn’t stay. He knocked his chair backward—a screeching sound of splintered wood against the polished floor—shoved past an elderly researcher who gasped and clutched her chest, and bolted toward the emergency exit stairs leading to the fourth-floor rooftop garden, his expensive suit suddenly looking ridiculous and utterly inadequate.
+But Thornton didn’t stay. He knocked his chair backward—a screech of splintered wood against the polished floor—shoved past an elderly researcher who gasped and clutched her chest, and bolted toward the emergency exit stairs leading to the fourth-floor rooftop garden, his expensive suit suddenly looking ridiculous and utterly inadequate.
 
-"Henderson! Cut the stairwell!" Croft roared, the command ringing with the specific, hard authority of the Black Country. She charged across the carpet, her heavy boots pounding the floor, not running, but moving with a terrifying, linear speed that devoured the distance.
+"Henderson! Cut the stairwell!" Croft roared, the command ringing with hard authority. She charged across the carpet, her heavy boots pounding the floor, not running, but moving with a terrifying, linear speed that devoured the distance.
 
 The reading room erupted into chaos. Books tumbled, chairs scraped back, and the polite, muffled shushing of the library was replaced by sharp, terrified shouting.
 
@@ -162,12 +158,12 @@ Gemma stepped out from behind the protective bulk of the Elkington display case,
 
 On the corner carrel where Thornton had been sitting, left behind in his desperate, scrambling flight, lay the unsealed brown envelope bearing the council’s wax seal.
 
-Gemma moved with fluid, silent grace, her attention now completely detached from the ensuing human drama, focusing only on the physical evidence. She reached the table, slid the brown envelope into the deep, protected pocket of her pea coat, her fingers brushing the wax for a fraction of a second. She retrieved Thornton’s abandoned Emirates boarding pass—a fresh piece of paper evidence—and stepped smoothly into the shadow of the archive stacks just as two uniform constables sprinted past the carrel, their heavy breathing audible.
+Gemma moved with fluid, silent grace, her attention now completely focused on the physical evidence, detached from the ensuing human drama. She reached the table, slid the brown envelope into the deep, protected pocket of her pea coat, her fingers brushing the wax for a fraction of a second. She retrieved Thornton’s abandoned Emirates boarding pass—a piece of paper evidence—and stepped smoothly into the shadow of the archive stacks just as two uniform constables sprinted past the carrel, their heavy breathing audible.
 
-Maria stepped beside her, a quiet, steady anchor in the swirling panic. She held the service door open, acting as a seamless buffer against the unfolding violence.
+Maria stepped beside her, a quiet, steady presence in the swirling panic. She held the service door open, acting as a seamless buffer against the unfolding violence.
 
 "We have the planning docket," Gemma whispered, her eyes shining with a cold, electric triumph. The logic had been satisfied; the pattern completed.
 
-"And Croft has Thornton trapped on the roof," Maria chuckled softly, a low, dark sound that was more relief than humour. "Come on, manager. Let's take the lift down before the inspector realizes who pointed her in the right direction."
+"And Croft has Thornton trapped on the roof," Maria chuckled softly, a low, dark sound that was more relief than humour. "Come on, manager. Let's take the lift down before the inspector realises who pointed her in the right direction."
 
 They slipped through the heavy, fire-rated doors into the narrow, utilitarian service corridor, leaving the shouting, the raw, violent sound of the pursuit, the sirens that were already being summoned, and the utterly collapsing conspiracy behind them.
