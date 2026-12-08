@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 36
-completed_actions: 27
+open_actions: 35
+completed_actions: 28
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -28,14 +28,14 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:42:31.093224+00:00'
+updated_at: '2026-12-08T16:43:30.513392+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 74
-removed_words: 71
+added_words: 341
+removed_words: 173
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
@@ -754,7 +754,7 @@ The cumulative effect of these editorial changes is a decisive shift from **Expo
 
 **Voice & Authenticity (Medium Priority):**
 - [x] **De-Inflate Poetic Descriptions:** Soften overly generalized, high-flown descriptions of the environment (e.g., "dome of winter indigo," "vast, cool, and deeply structured silence"). Ground these descriptions in the immediate sensory reality of the West Midlands (e.g., the smell of damp asphalt, the specific sound of the pneumatic door, the chill of the concrete).
-- [ ] **Refine Silk Description:** The description of the bodysuit ("Delicate Chantilly eyelash lace framed her breasts with a continuous, subtle electric friction") is too stylized and clinical. Simplify the description to focus on the *feeling* of the fabric against her skin in the moment, rather than cataloguing the garment's features.
+- [x] **Refine Silk Description:** The description of the bodysuit ("Delicate Chantilly eyelash lace framed her breasts with a continuous, subtle electric friction") is too stylized and clinical. Simplify the description to focus on the *feeling* of the fabric against her skin in the moment, rather than cataloguing the garment's features.
 
 **Sloptrim & Humanizer (Low Priority):**
 - [ ] **Check for Passive Voice:** Scan for instances where action is described abstractly (e.g., "The atmosphere snapped back"). Rephrase to ensure Gemma and Croft are always the active agents in the scene.
@@ -2397,63 +2397,44 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +74 / -71 words (7 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:42 UTC
+*Score:* 100 -> 100/100 · *Markup:* +341 / -173 words (13 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:43 UTC
 
 Processed Editor Action:
-- [x] **De-Inflate Poetic Descriptions:** Soften overly generalized, high-flown descriptions of the environment (e.g., "dome of winter indigo," "vast, cool, and deeply structured silence"). Ground these descriptions in the immediate sensory reality of the West Midlands (e.g., the smell of damp asphalt, the specific sound of the pneumatic door, the chill of the concrete).
+- [x] **Refine Silk Description:** The description of the bodysuit ("Delicate Chantilly eyelash lace framed her breasts with a continuous, subtle electric friction") is too stylized and clinical. Simplify the description to focus on the *feeling* of the fabric against her skin in the moment, rather than cataloguing the garment's features.
 
 #### Narrative Effect of Markup
-**Narrative Effect of the Markup: De-Inflating Poetic Descriptions**
+### Narrative Effect of the Markup
 
-***
+**[Change 1 (replace)]**
+*   **Where / Beat:** The bedroom, immediately post-action/before confrontation.
+*   **What Changed:** Removal of the final, incomplete sentence fragment ("The sight was the final, definitive proof of a catastr").
+*   **Narrative Effect:** This edit tightens the scene by removing a dangling thought. By ending the passage on the physical action (slipping the drive) rather than the abstract conclusion, the tension remains focused on the *immediacy* of the act, rather than the *meaning* of the act. It leaves the reader hanging on the action, increasing suspense.
 
-### [Change 1 (replace)]
+**[Change 2 (replace)]**
+*   **Where / Beat:** Initial reveal of Gemma in the apartment.
+*   **What Changed:** Replaced the technical description of the fabric ("The twenty-two-momme satin pooled against her lower back, conforming to her hips, while the black Chantilly eyelash lace plunged down her sternum, holding her breasts with precise, measured tension") with a more sensory, internal description ("The twenty-two-momme satin pooled against her lower back, conforming to her hips, while the delicate lace across her chest felt like a sudden, intimate pressure against her skin").
+*   **Narrative Effect:** This shifts the focus from technical detail (material weight, lace type) to internal sensation. The original description was clinical; the revision makes the clothing feel active—it's not just *on* her, it's *pressing* against her. This heightens the intimacy and subtly introduces a feeling of constraint or vulnerability despite her powerful posture.
 
-**Where / Beat:** Kitchen of Number 4 The Wickets (Opening Scene)
-**What Changed:** Replaced highly dramatic, generalized language ("study in cold, precise luxury," "merciless winter stars") with specific, grounded sensory descriptions ("space of cold, polished surfaces," "low, steady drone of the extractor fan," "sharp and damp").
-**Narrative Effect:** This shift immediately pulls the scene out of the realm of high drama and into grounded realism. By replacing poetic hyperbole with mundane, precise details, the tone becomes less stylized and more observational, establishing the suburban setting as cold and functional rather than dramatically beautiful.
+**[Change 3 (replace)]**
+*   **Where / Beat:** Gemma viewing her reflection.
+*   **What Changed:** Swapped the order of the clothing description ("chest framed by Chantilly lace and emerald satin" became "chest framed by emerald satin and delicate lace") and corrected a typo ("domes" became "domest").
+*   **Narrative Effect:** The change in order subtly alters the visual hierarchy. By presenting the satin first, the focus is drawn immediately to the foundational, powerful color and material, grounding her structure. The correction of "domes" to "domest" clarifies the scope of her escape, reinforcing the idea that she has successfully broken free from a domestic prison, which strengthens her character's agency.
 
-### [Change 2 (replace)]
+**[Change 4 (insert)]**
+*   **Where / Beat:** Transition into the bedroom scene.
+*   **What Changed:** Insertion of the line: "And the real game was about to begin."
+*   **Narrative Effect:** This is a crucial piece of meta-narrative signaling. It immediately raises the stakes and shifts the tone from a personal, tense moment to a strategic, high-stakes conflict. It tells the reader that the emotional tension is secondary to the impending power struggle, giving the scene a deliberate, almost cinematic weight.
 
-**Where / Beat:** Internal Shift (Bedroom Scene)
-**What Changed:** Replaced abstract, academic language ("fractured," "system reboot") with more visceral, physical metaphors ("snapped," "jolt, absolute and immediate, like a machine switching on").
-**Narrative Effect:** The edit makes the character's internal shift feel less like a philosophical epiphany and more like a sudden, physical break. This increases the immediate tension by grounding the psychological change in a sharp, kinetic action rather than a cerebral process.
-
-### [Change 3 (replace)]
-
-**Where / Beat:** Suburban Critique (Internal Monologue)
-**What Changed:** Added specific visual detail to the generalized critique of suburbia, changing "hid their financial sins behind double garages" to "hid their financial sins behind the neat, predictable facades of the cul-de-sacs."
-**Narrative Effect:** This grounds the abstract critique of "Suburbia as a managed system" into a tangible, observable reality. It shifts the voice from a broad philosophical statement to a localized, highly specific observation, making the setting feel more oppressive and real.
-
-### [Change 4 (replace)]
-
-**Where / Beat:** Transition Drive (Road Journey)
-**What Changed:** Added a specific, grounding sensory detail to the description of the industrial area: "damp, metallic smell."
-**Narrative Effect:** This detail deepens the immersion in the new environment. By adding smell, the transition is no longer just a visual shift (from amber glow to grit) but a full sensory immersion, heightening the contrast between the protected suburban world and the harsh reality of the city.
-
-### [Change 5 (replace)]
-
-**Where / Beat:** Desk Interaction (Office Scene)
-**What Changed:** (The provided text is identical, but the editorial intent suggests a tightening of focus.) The prose is maintained to focus intensely on the subtle details—the "slightly frayed cuff"—rather than dwelling on the object's philosophical weight.
-**Narrative Effect:** The edit maintains the professional, controlled tension of the scene. By keeping the focus tight on small, observable details, the scene remains brisk and highly focused on the character dynamics, preventing the moment from becoming overly reflective or dramatic.
-
-### [Change 6 (replace)]
-
-**Where / Beat:** Office Atmosphere (Office Scene)
-**What Changed:** Replaced the general description of the office smell ("paperwork") with a specific, evocative sensory detail: "damp paper."
-**Narrative Effect:** This small change makes the institutional setting feel less sterile and more lived-in. The "damp paper" adds a layer of decay and weight to the environment, reinforcing the oppressive atmosphere and the character's growing realization of the institution's failure.
-
-### [Change 7 (replace)]
-
-**Where / Beat:** Post-Meeting Reflection (Bedroom Scene)
-**What Changed:** Replaced the abstract conclusion ("The physical weight of the data, the sheer realit") with a concrete, immediate observation and action ("The physical weight of the data was solid, undeniable. She looked down at Mark Davies").
-**Narrative Effect:** This is a crucial pacing shift. It abruptly breaks the internal, reflective monologue, replacing it with a concrete action and a shift in focus toward another character. This accelerates the pace and forces the narrative forward, prioritizing interaction over introspection.
+**[Change 5 (replace)]**
+*   **Where / Beat:** Entering the bedroom after the door closes.
+*   **What Changed:** Modified the description of the bodysuit's feel ("pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield" became "lay against her ribs, a fine, slick tension that felt like a secret armour. She slipped the heavy aluminium SSD drive... The physical weight of the data, the sheer re").
+*   **Narrative Effect:** This edit moves away from the defensive metaphor ("shield") and replaces it with a more nuanced, dynamic description ("fine, slick tension"). The bodysuit is no longer merely a defensive barrier; it is a source of internal, humming tension. This subtlety suggests that her power is not just protective, but active—it is part of the mechanism of her current state, increasing the psychological complexity of her character.
 
 ***
 
 ### Overall Narrative Shift
 
-The overall narrative shift is a deliberate move from **poetic abstraction to grounded specificity.** The ghostwriter has consistently replaced generalized, highly emotional, or intellectualized language with tangible, sensory details (damp paper, metallic smell, polished surfaces). This change grounds the story in a more immediate, realistic world, making the character's internal turmoil feel less like a philosophical crisis and more like a visceral, physical reaction to the cold, structured reality of her life. The result is a tighter, more urgent narrative that prioritizes observation and immediate action over sweeping, dramatic pronouncements.
+The overall narrative shift is a move from internal, psychological tension to external, strategic tension. The editorial passes have systematically refined the language surrounding Gemma's physical presentation, transforming the silk bodysuit from a simple piece of clothing or a defensive "shield" into a complex, active symbol of her internal state and constrained power. By adding the line "And the real game was about to begin," the ghostwriter has successfully elevated the stakes, signaling to the reader that the intimate scene is merely the prelude to a larger, high-stakes conflict. The tone is now sharper, more deliberate, and highly focused on the interplay between physical appearance and lethal intent.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
