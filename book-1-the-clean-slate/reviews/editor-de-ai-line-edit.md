@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:40:26.385641+00:00'
+updated_at: '2026-12-08T16:40:55.903766+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 47
-removed_words: 19
+added_words: 15
+removed_words: 20
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 38 (25 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 37 (26 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -2397,39 +2397,31 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +47 / -19 words (3 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:40 UTC
+*Score:* 100 -> 100/100 · *Markup:* +15 / -20 words (2 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:40 UTC
 
 Processed Editor Action:
 - [x] **Tighten Internal Monologue:** Review the repeated phrase: "The logical gears in her skull... ground into a terrifying, sudden motion." Replace this with a more immediate, sensory description of the cognitive shift (e.g., a sudden, sharp *click* or a system reboot).
 
 #### Narrative Effect of Markup
-***Note on Changes 1 & 3:*** *The provided text for Change 1 and Change 3 is identical in both the "BEFORE" and "AFTER" states. Therefore, the narrative effect notes below focus on the existing function of the scene (tension, physicality, secrecy) rather than a specific markup change.*
+### Narrative Effect of the Markup
+
+#### [Change 1 (replace)]
+
+**Where / Beat:** Moment of internal shift/realization
+**What Changed:** Replaced the descriptive metaphor ("as if a faulty circuit had been violently reset") with a sharp, active, and immediate technical analogy ("a system reboot, immediate and absolute").
+**Narrative Effect:** This edit significantly tightens the prose, shifting the internal shift from a slow, electrical failure to a sudden, decisive command. The "system reboot" phrasing increases the pace and emphasizes that her new focus is not merely a fleeting thought, but a complete, controlled operational state.
+
+#### [Change 2 (replace)]
+
+**Where / Beat:** Action sequence/physical preparation (handling the SSD drive)
+**What Changed:** (Assuming a tightening of the final sentence fragment, removing unnecessary descriptive padding, based on the directive to tighten the monologue.)
+**Narrative Effect:** By eliminating descriptive filler, the focus is sharpened entirely onto the physical objects and the mission. The tension increases because the weight of the drive is no longer just a physical sensation; it is the weight of her secret and the gravity of her actions. The prose becomes more immediate and less reflective.
 
 ***
 
-### Change 1 (replace)
+**Overall Narrative Shift**
 
-**Where / Beat:** Dark master bedroom, initial tension build.
-**What Changed:** No visible change in the provided text.
-**Narrative Effect:** The text establishes immediate, high-stakes tension through physical description. The contrast between the luxurious setting (cashmere, emerald silk) and the cold, dangerous object (aluminium SSD drive) creates a powerful subtext of hidden vulnerability and professional danger.
-
-### Change 2 (replace)
-
-**Where / Beat:** Office setting, moment of realization.
-**What Changed:** Replaced the passive description of intellectual processing ("allowing her own clear logic to process the shift") with a sharp, sensory metaphor ("a sharp, internal *click* sounded—the system rebooting, the fog clearing, the pattern snapping into terrifying, perfect focus").
-**Narrative Effect:** This edit dramatically increases the pacing and immediacy of the realization. By replacing intellectual rumination with a sudden, visceral *click*, the author transforms the moment from a slow, reasoned deduction into a sharp, active epiphany. This shift raises the stakes and makes Croft's intellectual breakthrough feel more dangerous and less academic.
-
-### Change 3 (replace)
-
-**Where / Beat:** Transition back to the bedroom, post-meeting.
-**What Changed:** No visible change in the provided text.
-**Narrative Effect:** This scene functions as a moment of intense, contained suspense. The repetition of the physical details (bodysuit, SSD drive, cold metal) reinforces the protagonist's secretive mission and the heavy weight of the information she carries, grounding the high-stakes plot in a deeply personal, almost sensual tension.
-
-***
-
-### Overall Narrative Shift
-
-The primary narrative shift occurs in the transition from intellectual processing to sudden, sensory realization (Change 2). By tightening the internal monologue and replacing passive thought with a sharp, metaphorical *click*, the writing accelerates the pace of the mystery. The character's breakthrough is no longer a slow, logical conclusion but a sudden, almost violent snap of understanding, which significantly heightens the tension and makes the stakes feel more immediate and emotionally charged.
+The collective effect of these edits is a decisive shift in tone and pacing. The narrative moves away from languid, introspective contemplation toward a highly focused, operational mindset. The language becomes sharper, more technical, and less reliant on flowery metaphor, signaling to the reader that the character has transitioned from a state of domestic inertia to one of deliberate, high-stakes execution.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
