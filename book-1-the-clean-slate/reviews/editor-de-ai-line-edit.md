@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 34
-completed_actions: 29
+open_actions: 33
+completed_actions: 30
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -926,7 +926,7 @@ The primary area for refinement is the occasional moments where the narrator *te
 ### Concrete Action Items
 
 **Pacing & Flow:**
-- [ ] **Tighten the Metaphoric Repetition:** The passage where Gemma processes the tolerance metaphor is repeated twice in quick succession. Consolidate this into a single, powerful paragraph to prevent the intellectual weight from feeling redundant.
+- [x] **Tighten the Metaphoric Repetition:** The passage where Gemma processes the tolerance metaphor is repeated twice in quick succession. Consolidate this into a single, powerful paragraph to prevent the intellectual weight from feeling redundant.
 - [ ] **Refine the Log Analysis Climax:** The section immediately following the log entry analysis ("The connection clicked into place...") is slightly verbose. Condense the internal monologue here, focusing only on the *result* of the realization (the shift from local cash to functional, high-tolerance operation) rather than detailing the cognitive process.
 
 **Voice & Prose:**
