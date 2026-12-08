@@ -12,9 +12,9 @@ active_secrets:
 
 # Chapter 13: Maria's Discovery
 
-The brass handle of the cloakroom door rattled downward, a dull, resonant sound in the oppressive silence.
+The brass handle of the cloakroom door rattled down, a dull, resonant sound in the heavy silence.
 
-In the suffocating pitch-black beneath the rising treads of the stairs, Gemma Lewis did not freeze. Her hyper-attuned nervous system, primed by three days of adrenaline and the sharp, continuous friction of the emerald silk bodysuit—a dangerous, lovely secret she kept tucked away in the spare room—reacted with the silent, fluid velocity of something designed for immediate, precise movement. She was not a dancer, but she possessed the stillness of a predator who knew exactly where the safe place was.
+In the suffocating pitch-black beneath the rising treads of the stairs, Gemma Lewis didn't freeze. Her nervous system, primed by three days of adrenaline and the sharp, continuous friction of the emerald silk bodysuit—a dangerous, lovely secret tucked away in the spare room—reacted with the silent, fluid velocity of something designed for immediate, precise movement. She wasn't a dancer, but she possessed the stillness of a predator who knew exactly where the safe place was.
 
 Her thumb moved over the Nokia’s call log. With a single, practiced motion, she slid the heavy handset into the left pocket of her cotton nightshirt, keeping her fingertips pressed against the rubberised keys to deaden any residual vibration. The small, contained movements were a ritual, a small, perfect system of order in a life that felt increasingly like a poorly audited ledger.
 
@@ -22,7 +22,7 @@ The door swung outward into the sharp, cold glare of the halogen downlighters in
 
 Mark stood on the threshold.
 
-He was framed against the stark, unforgiving light, still clutching his half-empty glass of Merlot in his right hand. The burgundy stain on his cuff was a tiny, unnecessary flaw in the otherwise immaculate presentation of the hallway. His face was flushed—a blotchy, furious red—and his tie was pulled down, a loose, desperate knot. His hair was dishevelled, as if he’d been running his fingers through it in the study, attempting to massage away a headache that felt less like pain and more like systemic failure. His eyes were wide, darting, carrying that feral, cornered look of an executive whose perfectly constructed spreadsheet had suddenly sprouted teeth and started to bleed.
+He was framed against the stark, unforgiving light, still clutching his half-empty glass of Merlot in his right hand. The burgundy stain on his cuff was a tiny, unnecessary flaw in the otherwise immaculate presentation of the hallway. His face was flushed—a blotchy, furious red—and his tie was pulled down, a loose, desperate knot. His hair was dishevelled, as if he’d been running his fingers through it in the study, trying to massage away a headache that felt less like pain and more like systemic failure. His eyes were wide, darting, carrying that feral, cornered look of an executive whose perfectly constructed spreadsheet had suddenly sprouted teeth and started to bleed.
 
 "Gemma?" he barked, his voice sharp, brittle with tension, the kind of sound that suggested controlled combustion. "What the hell are you doing in the dark? This is a bloody mess."
 
@@ -87,13 +87,13 @@ Gemma stepped inside, easing the heavy exterior door shut behind her. The silenc
 
 Maria dipped a stiff-bristled scrubbing brush into the bucket, the rhythmic scrape against the tile the only sound. “Croft’s team finished bagging the upstairs bedroom at midnight. The estate solicitor, old Mr. Crabtree from Sutton Coldfield, called me at six this morning. He wants the kitchen, the hall, and the staircase cleared of forensic dust and biological staining before Sterling’s sister arrives from Bournemouth this afternoon to view the property. They’re rushing it, the lot of them.”
 
-Maria sat back on her heels, wiping her forehead with the back of her forearm. Her dark eyes—sharp, bright, and completely awake—swept over Gemma.
+Maria sat back on her heels, wiping her forehead with the back of her forearm. Her dark eyes, sharp and totally awake, swept over Gemma.
 
 “You look at that corner by the larder shelf,” Maria said, pointing with the handle of the brush toward the far corner of the pantry. “Don’t look at the shine; look at the dirt.”
 
-Gemma walked across the cold, wet tiles, her boot soles silent. The pantry was lined with floor-to-ceiling shelving of oiled pine, stacked with artisanal olive oils, jars of preserved peaches, and cases of vintage claret. In the corner, beneath the lowest shelf where fifty-pound sacks of potatoes were usually stored, sat four oversized square quarry flags.
+Gemma walked across the cold, wet tiles, her boot soles silent. The pantry was lined with floor-to-ceiling shelving of oiled pine, stacked with olive oils, jars of peaches, and cases of claret. In the corner, beneath the lowest shelf where fifty-pound sacks of potatoes were usually stored, sat four oversized square quarry flags.
 
-Gemma knelt down, her focus immediately snapping to the grout lines. Her pattern recognition kicked in, clinical and precise.
+Gemma knelt down, her focus immediately snapping to the grout lines. She started assessing, clinical and precise.
 
 Three of the flags were bedded in fifty-year-old lime mortar, dark grey and crumbly with age—the authentic, historical grime of the property. The fourth flag, a two-foot square of red Staffordshire clay, was different. It had a hairline gap running along its perimeter, barely a millimeter wide, sealed with a pliable black silicone bead that had been dusted with fine brick powder to perfectly mimic mortar. It was a seam, a fault line in the otherwise perfect façade of the pantry.
 
@@ -103,7 +103,7 @@ Maria nodded, confirming the assessment. “The mortaring is too neat, too clini
 
 Maria leaned forward, her gaze dropping to the specific point where the hairline fracture met the baseboard. She pulled a small, high-powered 365nm UV torch from the pocket of her tabard.
 
-“This is the important part, darling,” she said, the street-smart confidence in her tone now shifting into something colder, something purely investigative. She shone the ultraviolet light precisely along the seam.
+“This is the important bit, darling,” she said, the street-smart confidence in her tone now shifting into something colder, purely investigative. She shone the ultraviolet light precisely along the seam.
 
 The light didn't just illuminate the crack; it activated the hidden residue.
 
@@ -119,7 +119,7 @@ Maria shifted the torch slightly, moving it down the wall-safe area that had bee
 
 “And look here,” she said, tapping the wall lightly. “Fleet-yellow crowbar paint transfers. Not the deep, industrial red you’d get from a genuine bit of burglary, but a lighter, almost synthetic yellow. They were forcing something into this wall, and they wiped the paint off afterwards, but the UV catches the oils in the primer.”
 
-Maria straightened up, the mop and bucket suddenly seeming insignificant. The scrubbing was an act of cover; the discovery was the reality.
+Maria straightened up, the mop and bucket suddenly seeming insignificant. The scrubbing was a cover; the discovery was the reality.
 
 “The police are looking for a struggle, for violence, for a motive tied to the missing Controlled Drugs and the stolen pads,” Maria explained, her cadence softening only slightly, the warmth of her Handsworth roots tempering the forensic edge. “But the truth, the real truth, is this: they’re looking at the consequences. I’m looking at the setup. This house isn't a crime scene, Gemma. It’s a meticulously staged theatre. Someone wanted this to look like a violent, tragic accident, so they could scrub the ledger clean, so they could sell the house, and so they could make the whole damn thing disappear into the suburban gloom.”
 
@@ -135,21 +135,21 @@ A beam of stark, electric purple light sliced through the heavy air, instantly b
 
 Gemma pivoted, watching as the purple radiance swept across the entrance to the pantry, tracking along the herringbone pattern of the polished terracotta tiles in the service corridor that fed into the grand reception hall where Roger Sterling’s body lay.
 
-The floor, which had looked impeccably pristine under the harsh daylight, now seemed to glow with an eerie, fluorescent constellation of pale blue and greenish-white smears. It was not just a faint sheen; it was a chemical signature, a ghost of a recent, frantic labour.
+The floor, which had looked impeccably pristine under the harsh daylight, now seemed to glow with an eerie, fluorescent constellation of pale blue and greenish-white smears. It was a chemical signature, a ghost of a recent, frantic labour.
 
 “Someone scrubbed this corridor,” Gemma breathed, her throat tightening, the academic detachment of her mind momentarily shattered by the visual evidence. “With an alkaline detergent. Something commercial.”
 
 Maria moved the torch beam forward, her movements economical and deliberate, like a dancer executing a complex, necessary routine. She leaned in, the purple light illuminating the stiff, gold-threaded cuffs of her uniform jacket and the careful tension in her shoulders.
 
-“Not just *an* alkaline detergent, Gemma. They used Solv-Strip Forty,” she said, the grimness settling deep in her tone, a weight of knowledge she carried from years spent in kitchens and clinical environments. “It’s a commercial stripping agent. Used on high-traffic commercial vinyl—specifically, in hospital operating theatres, or deep-industrial kitchens. It dissolves floor wax, grease, and biological proteins in ninety seconds flat. Sparkle & Shine uses it on industrial fry-up kitchens, but this specific formula? You can’t buy it at your local B&Q. You need a commercial wholesaler’s licence to get it out of the depot in Aston.”
+“Not just *an* alkaline detergent, Gemma. They used Solv-Strip Forty,” she said, the grimness settling deep in her tone, a weight of knowledge she carried from years spent in kitchens and clinical environments. “It’s a commercial stripping agent. Used on high-traffic commercial vinyl—specifically, in hospital operating theatres, or deep-industrial kitchens. Sparkle & Shine uses it on industrial fry-up kitchens, but this specific formula? You can’t buy it at your local B&Q. You need a commercial wholesaler’s licence to get it out of the depot in Aston.”
 
 She stopped the beam, allowing the purple circle to rest against the base of the pantry doorframe, precisely where the pine architrave met the terracotta.
 
 There, nestled in the tight angle where the surface texture shifted, was a distinct, luminescent footprint. It was not the heavy, broad impression of a police issue boot, nor was it a generic slip-on. It was the sharp, narrow impression of an Italian leather driving loafer, the profile unmistakable, with five precise, raised rubber studs running across the ball of the foot.
 
-Gemma stared, mesmerised by the tiny, glowing evidence. Her mind, which was usually a highly regimented filing cabinet of facts, stuttered. She felt the familiar, terrifying sensation of her internal system overloading.
+Gemma stared, mesmerised by the tiny, glowing evidence. Her mind, usually a highly regimented filing cabinet of facts, stuttered. She felt the familiar, terrifying sensation of her internal system overloading.
 
-Her memory, usually a calm, navigable landscape, suddenly became a frantic, high-speed playback of Sunday morning. Mark, meticulously preparing for his day, slipping out of his house slippers and into his pair of black leather Tod’s Gommino driving loafers before he left to ‘run down to the business park.’ The loafers he wore when he was supposed to be closing the accounts at the Coleshill office.
+Her memory, suddenly, became a frantic playback of Sunday morning. Mark, meticulously preparing for his day, slipping out of his house slippers and into his pair of black leather Tod’s Gommino driving loafers before he left to ‘run down to the business park.’ The loafers he wore when he was supposed to be closing the accounts at the Coleshill office.
 
 “Mark wears Tod’s,” Gemma whispered, the words barely audible above the distant, low hum of the transformer unit outside the grounds.
 
@@ -157,23 +157,21 @@ Her memory, usually a calm, navigable landscape, suddenly became a frantic, high
 
 Maria tilted the torch beam, dragging the purple glow three feet forward, following the faint, chemical-slick trail.
 
-“This floor wasn't scrubbed before Sterling fell,” she stated, her voice dropping into that ominous, steady cadence—the voice of absolute, unflinching certainty. “The footprints lead out of the pantry, down the hall toward the staircase, and then back out through the conservatory. Someone was in this house on Monday night, after Roger Sterling broke his neck. They cracked the safe, or they tried to. And then they went down to the kitchen sink, grabbed a bucket, poured industrial stripper over their own tracks, and mopped the corridor from the front hall to the back door to obliterate their forensic footprint before disappearing into the Staffordshire rain.”
+“This floor wasn't scrubbed before Sterling fell,” she stated, her voice dropping into a steady, absolute certainty. “The footprints lead out of the pantry, down the hall toward the staircase, and then back out through the conservatory. Someone was in this house on Monday night, after Roger Sterling broke his neck. They cracked the safe, or they tried to. And then they went down to the kitchen sink, grabbed a bucket, poured industrial stripper over their own tracks, and mopped the corridor from the front hall to the back door to obliterate their forensic footprint before disappearing into the Staffordshire rain.”
 
-She paused, letting the weight of the theory settle, allowing Gemma the necessary time to absorb the seismic shift in the narrative. The accident was a fabrication.
+She paused, letting the theory settle, giving Gemma time to process the shift in the narrative. The accident was a fabrication.
 
 “I heard footsteps upstairs, Gemma,” Maria continued, her voice now tight. “Julian Vance had wept in the dispensary safe room yesterday. Soft, deliberate footsteps. Not the heavy tread of a thief, but the quiet, measured steps of someone who owned the place, or had high-level access. And then the sound of the rear conservatory door clicking shut. Not shut by the wind, but *closed*.”
 
-The puzzle pieces clicked together with sickening, terrible precision.
+The pieces clicked into place with terrible precision.
 
-The killer hadn’t just pushed Roger Sterling down the stairs. The killer had stayed in the house. The killer had searched the upstairs study, rifled the pantry safe—the same safe Croft mentioned—and then methodically scrubbed the crime scene with commercial chemicals to obliterate their forensic footprint before vanishing. The cleanup was meticulous. It was a professional operation, disguised by the mundane tragedy of a fall.
+The killer hadn’t just pushed Roger Sterling down the stairs. The killer had stayed in the house. They had searched the upstairs study, rifled the pantry safe—the same safe Croft mentioned—and then methodically scrubbed the crime scene with commercial chemicals to obliterate their forensic footprint before vanishing. The cleanup was meticulous. It was a professional operation, disguised by the mundane tragedy of a fall.
 
-Gemma stood up from the runner, her tailored camel wool coat feeling suddenly too heavy, too restrictive. Her intellect, usually buffered by the quiet routine of her suburban life, now felt like a finely tuned machine running at dangerously high RPMs.
+Gemma stood up from the runner, her tailored camel wool coat feeling suddenly too heavy, too restrictive. Her intellect, usually buffered by the quiet routine of her suburban life, now felt like a machine running at dangerous speed.
 
-“Maria,” Gemma said, her voice steadying into a cold, unyielding iron. The shock had been replaced by the crystalline logic of the Decoder. “Last night, Mark’s burner phone rang in the cloakroom. I answered it.”
+“Maria,” Gemma said, her voice steadying into a cold, unyielding iron. The shock had been replaced by sharp logic. “Last night, Mark’s burner phone rang in the cloakroom. I answered it.”
 
 Maria watched the clean-up crew pack their gear, the meticulous way they wiped the stainless-steel counter, the careful bagging of the carpet fibres. It was a professional operation, disguised by the mundane tragedy of a fall.
-
-Gemma stood up from the runner, her tailored camel wool coat feeling suddenly too heavy, too restrictive. Her intellect, usually buffered by the quiet routine of her suburban life, now felt like a finely tuned machine running at dangerously high RPMs. She didn't waste a single movement.
 
 Maria knelt down again, pulling the forensic kit from the plastic trolley. The morning light was starting to filter through the greasy windowpane, a weak, yellow fog attempting to soften the sharp edges of the pantry. She switched on the handheld 365nm UV torch.
 
@@ -183,7 +181,7 @@ Maria held the torch steady, tracing the delicate geometry of the imprint. It wa
 
 She switched off the UV torch. The purple glare vanished, plunging the pantry back into the mundane yellow gloom of the morning fog, leaving only the faint ghost of the print, a silent, damning piece of data.
 
-"Maria," Gemma said, her voice steadying into a cold, unyielding iron. The shock had been replaced by the crystalline logic of the Decoder. "Last night, Mark’s burner phone rang in the cloakroom. I answered it."
+"Maria," Gemma said, her voice steadying into a cold, unyielding iron. "Last night, Mark’s burner phone rang in the cloakroom. I answered it."
 
 Maria stopped breathing. The sharp, humid air of the pantry suddenly felt too thick to inhale. She felt the shift—the rapid, terrifying acceleration of the crisis.
 
@@ -201,7 +199,7 @@ Maria’s jaw dropped. The Post Office. Dev and Sunita. The bastion of quiet, pr
 
 "She said: Sunita will be waiting."
 
-The silence that followed was heavy enough to crush bone. The whirring of the dehumidifier in the corner seemed deafening. Outside, the distant, relentless rumble of the Birmingham morning traffic drifted through the leaded windows—thousands of commuters driving down the A38, listening to radio reports, entirely blind to the corporate abattoir running beneath their feet. The world was still performing its routine, oblivious to the sheer scale of the wreckage unfolding.
+The silence that followed was heavy. The whirring of the dehumidifier in the corner seemed deafening. Outside, the distant, relentless rumble of the Birmingham morning traffic drifted through the leaded windows—thousands of commuters driving down the A38, listening to radio reports, entirely blind to the corporate abattoir running beneath their feet. The world was still performing its routine, oblivious to the sheer scale of the wreckage unfolding.
 
 Maria looked at Gemma for five long seconds. The warmth, the playful banter, the protective confidence—it was all gone. In its place was the raw, unblinking respect of two women who recognized that their world was on fire, and that their domestic life had just become an open-source intelligence leak in a high-stakes financial war.
 

@@ -6,7 +6,7 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 27
+open_actions: 35
 completed_actions: 0
 chapters_reviewed:
 - 23-the-laptop-breakthrough
@@ -18,20 +18,21 @@ chapters_reviewed:
 - 10-the-confession-in-the-dispensary
 - 11-the-stolen-pad-trail
 - 12-the-second-mobile-rings
+- 13-maria-s-discovery
 has_markup: true
-updated_at: '2026-12-08T09:08:10.606720+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/12-the-second-mobile-rings.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/12-the-second-mobile-rings-de-ai-line-edit.diff.json
+updated_at: '2026-12-08T09:09:40.597399+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/13-maria-s-discovery.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/13-maria-s-discovery-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 147
-removed_words: 384
+added_words: 30
+removed_words: 152
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 27 (0 done) · **Chapters Reviewed:** 9
+**Status:** Open Actions · **Open Actions:** 35 (0 done) · **Chapters Reviewed:** 10
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -654,3 +655,134 @@ The following items are marked for refinement. They are not errors, but opportun
 
 The overall narrative shift is a move from a slightly formal, overwritten prose style toward a tighter, more visceral, and grounded voice. The edits consistently eliminate passive phrasing and unnecessary adverbs, replacing them with stronger, more immediate sensory language (e.g., "hard, predatory look," "sharp, electric hum"). This tightening raises the stakes by making the internal and external moments feel less like observations in a sterile environment and more like immediate, high-tension confrontations. The result is a faster, more urgent, and more humanized reading experience.
 <!-- /CHAPTER:12-the-second-mobile-rings -->
+
+<!-- CHAPTER:13-maria-s-discovery -->
+### Maria's Discovery (`13-maria-s-discovery`)
+*Score:* 100 -> 100/100 · *Markup:* +30 / -152 words (21 passages) · *Status:* Applied · *Updated:* 2026-12-08 09:09 UTC
+
+## Developmental & Continuity Editorial Audit: Chapter 13: Maria's Discovery
+
+**Overall Assessment:** This chapter is structurally sound, maintaining the high-tension, claustrophobic domestic noir atmosphere established in the preceding sections. The pacing is excellent, moving from intimate domestic tension (Gemma/Mark) to forensic discovery (Maria/Pantry) to a sudden, high-stakes information dump (The burner phone). The integration of the deep character dossiers is effective, particularly Maria's transition from observer to operative.
+
+However, there are several instances where the prose leans into generalized dramatic language or where the procedural details could be tightened to enhance the West Midlands realism and maintain the razor-sharp tension.
+
+***
+
+### 🔍 Continuity & Knowledge-Asymmetry Check
+
+**Timeline Consistency (Ch 12 -> Ch 13 -> Ch 14):**
+The transition is strong. The ending of Ch 12 (Sunita waiting) sets up the urgency, and Ch 13 delivers the immediate, vital information (Cross is dead, ledger needed at Post Office). The opening of Ch 14 (Post Office setting) is a clean, logical follow-through.
+
+**Lore Check (Procedural Accuracy):**
+*   **The Print:** The detailed description of the five-stud Gommino heel print and the use of *Solv-Strip Forty* is excellent and highly specific. This elevates the scene from generic crime fiction to genuine forensic noir.
+*   **The Timeline:** The timing (Monday night cleanup, Thursday morning discovery) is consistent and builds pressure effectively.
+*   **The Conflict:** The collision of the 'accident' narrative with the 'meticulous staging' is the core strength of the chapter.
+
+**Action Items for Continuity:**
+- [ ] **Minor Detail Check:** Ensure the specific model of the burner phone (Nokia) is consistent with the timeline/setting. If the story is set in the present day, a modern, cheap Android/feature phone might be more realistic than a classic Nokia, unless the author intends a deliberate anachronism. *If the Nokia is intentional, keep it.*
+
+***
+
+### ✍️ Voice, Pacing & AI Cliché Audit (Humanizer/Sloptrim)
+
+The prose is generally strong, but certain phrases feel inflated or overly literary, which can dilute the grounded, understated tone required for West Midlands realism. The tension is sometimes signaled through *telling* rather than *showing*.
+
+**Pacing:**
+The pacing is excellent in the first half (Gemma/Mark confrontation) and the second half (Pantry discovery). The final shift—from forensic analysis to the burner phone revelation—is expertly executed, creating a massive spike in heat level.
+
+**Voice Authenticity (West Midlands Realism):**
+*   **Maria's Voice:** Her voice is strong, but occasionally the descriptive language around her actions ("slow, deliberate grace," "economical and deliberate") risks becoming too generalized. Her internal philosophy (knowledge as armor) is excellent; ensure her external speech maintains that sharp, practical, Handsworth cadence.
+*   **Gemma's Voice:** Her internal "crystalline, relentless logic" is well-represented, but the descriptions of her physical state sometimes use overly dramatic metaphors ("a breastplate of absolute, sovereign command"). Keep the metaphors grounded in systems and processes.
+*   **Tone:** The shift from "domestic theatre" to "high-stakes financial war" is powerful. Ensure the language used in the final confrontation remains *understated* despite the massive stakes.
+
+**AI Clichés / Inflation:**
+*   **Over-Staging:** Phrases like "a masterclass in sleepy, domestic weariness" or "a profound anchor in her palm" are slightly inflated. They summarize the emotion rather than letting the action speak.
+*   **Rhythm by Rule:** The repeated use of complex, high-register adjectives (e.g., "oppressive silence," "unflinching certainty," "crystalline logic") sometimes feels like forced literary flourish rather than natural thought.
+
+***
+
+### 🛠️ Concrete Action Items (The Edit)
+
+Here are the specific edits to sharpen the prose, ground the voice, and maintain the razor-sharp tension:
+
+**A. Stylistic Tightening (Focus: Reducing Inflation and Enhancing Groundedness)**
+
+- [ ] **Target:** *Paragraph 2 (Gemma's reaction).* The description of her reaction is too dramatic. **Action:** Trim the overly poetic language ("silent, fluid velocity of something designed for immediate, precise movement"). Focus on the *system* of her reaction, not the *poetry* of it.
+- [ ] **Target:** *Paragraph 4 (Mark's description).* The description of his eyes ("feral, cornered look of an executive whose perfectly constructed spreadsheet had suddenly sprouted teeth and started to bleed") is too much. **Action:** Simplify this. Use a single, sharp, concrete image of his anxiety (e.g., "The look of a man whose numbers had just gone wrong").
+- [ ] **Target:** *Paragraph 10 (Maria's analysis).* The phrase "The scrubbing was an act of cover; the discovery was the reality" is a summary statement. **Action:** Integrate this idea into a character action or dialogue line, letting Maria *show* the difference between the two, rather than stating it.
+- [ ] **Target:** *Paragraph 17 (Gemma's internal shift).* The description of her coat feeling "too heavy, too restrictive" is a cliché way to signal stress. **Action:** Replace this with a physical, systemic sensation related to her hyperfocus or neurodivergence (e.g., a sudden spike in sensory input, a need to re-categorize data, or a specific physical tension).
+
+**B. Voice Refinement (Focus: Maria's Cadence and Gemma's Logic)**
+
+- [ ] **Target:** *Maria's Dialogue:* When Maria speaks, ensure her Handsworth cadence is reflected not just in her warmth, but in her *directness*. She should be practical and slightly blunt, even when delivering forensic insights.
+- [ ] **Target:** *Gemma's Final Monologue:* The line "The shock had been replaced by the crystalline logic of the Decoder" is telling. **Action:** Let the logic *manifest* in the dialogue instead. When she speaks, her sentences should become shorter, more declarative, and purely informational—a shift from emotional response to data processing.
+
+**C. Continuity Polish (Focus: Final Scene)**
+
+- [ ] **Target:** *Final Scene Transition:* The repetition of the "The purple glare cut through the gloom..." section is redundant. **Action:** Consolidate the forensic discovery into one powerful, singular moment. The transition from the physical print to the mental realization of the burner phone call needs to be seamless, not separated by repeated description.
+
+***
+
+### 🚀 Recommended Next Steps (Summary)
+
+The chapter is ready for a final polish. Focus the remaining edits on **reducing the literary varnish** and **increasing the procedural grit**. The core plot mechanics are flawless, but the language sometimes elevates the scene beyond the grounded, understated tension that makes this series work.
+
+#### Narrative Effect of Markup
+## Narrative Effect of the Markup (De-AI / Humanizer Pass)
+
+### Change 1 (Replace)
+**Where / Beat:** Cloakroom/Stairwell Entry
+**What Changed:** Streamlining descriptive language ("oppressive silence" to "heavy silence") and tightening the description of Gemma's reaction and internal state (removing "hyper-attuned nervous system" and clarifying the final phrase).
+**Narrative Effect:** This edit grounds the scene immediately. By simplifying the language, the focus shifts from a highly clinical, almost overly descriptive internal monologue to a more visceral, physical reaction. The change makes Gemma's response feel less like a programmed system overload and more like a natural, immediate physical response to danger, increasing the tension through restraint.
+
+### Change 2 (Replace)
+**Where / Beat:** Hallway/Observation of Subject
+**What Changed:** Minor grammatical cleanup and tightening of phrasing (e.g., "attempting to massage away a h" to "trying to massage away a head").
+**Narrative Effect:** This is a subtle polish that improves the rhythm of the description. The original phrasing felt slightly labored or overly academic. The revision makes the description flow more naturally, allowing the reader to absorb the subject's agitated state without the narrative getting bogged down in overly complex syntax.
+
+### Change 3 (Replace)
+**Where / Beat:** Interrogation/Observation of Maria
+**What Changed:** Removing redundant adjectives ("sharp, bright, and completely awake" to "sharp and totally awake").
+**Narrative Effect:** This tightening enhances the pace of the observation. The original list of adjectives slowed the beat down. By condensing the description, the focus remains sharp and immediate, emphasizing the *quality* of Maria's awareness rather than listing its components, which heightens the subtle threat she poses to Gemma.
+
+### Change 4 (Replace)
+**Where / Beat:** Pantry/Discovery
+**What Changed:** Streamlining inventory descriptions (removing specifics like "artisanal" and specific quantities) and replacing the descriptive phrase "Her pattern recognition" with an active, character-driven statement ("She started assessing, clinical and precise").
+**Narrative Effect:** This is a crucial shift from passive description to active characterization. The original description was expository; the revision immediately puts Gemma into action. By replacing the abstract "pattern recognition" with a concrete, active assessment, the scene gains momentum and establishes Gemma's professional, highly controlled mindset, raising the stakes of the discovery.
+
+### Change 5 (Replace)
+**Where / Beat:** Examination of Seam
+**What Changed:** Replacing the informal "important part" with the slightly more formal "important bit," and tightening the description of the shift in tone (removing "something colder, something purely investigative" to "something colder, purely investigative").
+**Narrative Effect:** The change elevates the dialogue slightly, giving the exchange a more deliberate, professional weight. The streamlined tone emphasizes that the shift in her demeanor is not just an emotional reaction, but a calculated professional pivot, which is vital for maintaining the reader's belief in her competence.
+
+### Change 6 (Replace)
+**Where / Beat:** Post-Discovery/Realization
+**What Changed:** Replacing the conjunction "The scrubbing was an act of cover; the discovery was the reality" with a more direct, punchy semi-colon structure ("The scrubbing was a cover; the discovery was the reality").
+**Narrative Effect:** This is a classic narrative tightening. The original phrasing was slightly wordy. The revision delivers the realization with immediate impact, making the transition from mundane chore to profound discovery sharper and more dramatic. It increases the emotional punch of the moment.
+
+### Change 7 (Replace)
+**Where / Beat:** Floor Examination
+**What Changed:** Removing the redundant clause "It was not just a faint sheen" to make the chemical signature statement more direct.
+**Narrative Effect:** This edit increases the immediacy and certainty of the discovery. By cutting the qualifying phrase, the text asserts the significance of the smears instantly. The reader is forced to accept the finding as a definitive, critical piece of evidence, escalating the tension and the investigative urgency.
+
+### Change 8 (Replace)
+**Where / Beat:** Chemical Analysis
+**What Changed:** Refining the technical detail by replacing the generic ending ("Sparkle &") with a specific, contextualized explanation ("Sparkle & Shine uses it on industrial fry-up kitchens, but this specific formula? You can’").
+**Narrative Effect:** This change grounds the technical information in the specific setting of the story. Instead of simply listing a product, the revision uses the product knowledge to narrow the scope of the crime, suggesting a highly specific, targeted operation. This adds depth to the mystery and makes the characters' expertise feel more relevant to the plot.
+
+### Change 9 (Replace)
+**Where / Beat:** Memory Flashback
+**What Changed:** Restructuring the memory trigger to be more sudden and impactful ("Her memory, usually a calm, navigable landscape, suddenly became..." to "Her memory, suddenly, became..."). Also, adding specific detail to the footwear ("Tod’s Gommino driving loafers").
+**Narrative Effect:** The structural change heightens the suddenness of the memory intrusion, making the flashback feel less like a gentle drift and more like a sharp, involuntary mental seizure—a more terrifying and effective representation of her system overloading. The specific detail of the loafers adds texture and realism, humanizing the otherwise clinical description of her mental state.
+
+### Change 10 (Replace)
+**Where / Beat:** Deduction/Footprint Analysis
+**What Changed:** Tightening the cadence of the statement and making the action more visceral by specifying the tool used ("poured industrial stripper ov" to "grabbed a bucket, poured industrial stripper ov").
+**Narrative Effect:** This edit shifts the tone from merely stating facts to presenting a forceful, conclusive argument. The revision makes the deduction feel less like a recitation of evidence and more like a definitive, damning judgment. The active language ("grabbed a bucket, poured") also adds a sense of physical momentum to the final image, driving the scene toward the next confrontation.
+
+***
+
+### Overall Narrative Shift
+
+The overall narrative shift across these edits is a transition from **over-description to high-impact efficiency.** The original text often used lengthy, academic, or overly flowery language to describe internal states and objects. The revised text strips away this excess, replacing it with sharper verbs, tighter syntax, and more specific, grounded details. This editorial pass successfully transforms the prose from a highly analytical, almost passive report into a taut, kinetic thriller. The characters feel more immediate, the stakes feel higher, and the pacing is consistently accelerated, making the narrative feel less like a study of a case and more like a relentless pursuit.
+<!-- /CHAPTER:13-maria-s-discovery -->
