@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 45
-completed_actions: 18
+open_actions: 44
+completed_actions: 19
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:34:00.787572+00:00'
+updated_at: '2026-12-08T16:35:07.623256+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 3
-removed_words: 178
+added_words: 81
+removed_words: 56
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 46 (17 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 45 (18 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -319,7 +319,7 @@ The overall narrative shift across these edits is a deliberate move from **forma
 *Source:* Plain-English Humanisation Review · *Updated:* 2026-12-08 01:56 UTC
 
 - [x] Replace clinical/forensic textbook phrasing across the book with visceral human words: *epithelial cells* → **"skin cells / DNA"**; *temporal lobe* → **"head"**; *occipital ridge / fourteen-riser trajectory* → **"back of the skull / fourteen stairs"**; *Quaternary Ammonium Stripper* → **"industrial floor stripper"**; *ghost director topology* → **"classic 'ghost director' scam"**.
-- [ ] Replace repeated clinical labels (*"her AuDHD brain"*, *"her AuDHD pattern recognition"*, *"her AuDHD fixation"*, *"high-focus pattern recognition circuits"*) with pure sensory show-don't-tell (e.g. *"Gemma couldn't look away from the wax seal—the tiny, uneven ridges of the council crest"*), keeping *AuDHD* to at most 1–2 intentional self-reflective moments.
+- [x] Replace repeated clinical labels (*"her AuDHD brain"*, *"her AuDHD pattern recognition"*, *"her AuDHD fixation"*, *"high-focus pattern recognition circuits"*) with pure sensory show-don't-tell (e.g. *"Gemma couldn't look away from the wax seal—the tiny, uneven ridges of the council crest"*), keeping *AuDHD* to at most 1–2 intentional self-reflective moments.
 <!-- /CHAPTER:book-wide-humanisation -->
 
 <!-- CHAPTER:08-the-interview-room-clash -->
@@ -2397,34 +2397,49 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +3 / -178 words (8 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:34 UTC
+*Score:* 100 -> 100/100 · *Markup:* +81 / -56 words (6 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:35 UTC
 
 Processed Editor Action:
-- [x] Replace clinical/forensic textbook phrasing across the book with visceral human words: *epithelial cells* → **"skin cells / DNA"**; *temporal lobe* → **"head"**; *occipital ridge / fourteen-riser trajectory* → **"back of the skull / fourteen stairs"**; *Quaternary Ammonium Stripper* → **"industrial floor stripper"**; *ghost director topology* → **"classic 'ghost director' scam"**.
+- [x] Replace repeated clinical labels (*"her AuDHD brain"*, *"her AuDHD pattern recognition"*, *"her AuDHD fixation"*, *"high-focus pattern recognition circuits"*) with pure sensory show-don't-tell (e.g. *"Gemma couldn't look away from the wax seal—the tiny, uneven ridges of the council crest"*), keeping *AuDHD* to at most 1–2 intentional self-reflective moments.
 
 #### Narrative Effect of Markup
-### Narrative Effect of the Markup
+### Narrative Notes on Editorial Markup
 
-#### [Change 1 (delete)]
-**Where / Beat:** Opening Scene / Setup
-**What Changed:** Complete removal of the initial physical setup (Gemma's description, the SSD drive, and Mark Davies' slumped state).
-**Narrative Effect:** This is a massive acceleration of pace. By deleting the detailed physical exposition, the narrative bypasses the slow, descriptive setup and plunges the reader immediately into the core conflict or dialogue. It removes the physical weight of the evidence from the opening, forcing the tension to rely purely on character interaction and subtext, rather than physical staging.
+**[Change 1 (replace)]**
+* **Where / Beat:** Transition from inertia to focus.
+* **What Changed:** Removed the direct clinical label ("her AuDHD mind") and reframed the shift from a personal trait to a reaction to the environment.
+* **Narrative Effect:** This edit makes Gemma's internal shift feel less like a label being applied to her and more like a powerful, earned psychological event. By focusing on the *dissolving* of the inertia and the *settling* of clarity, the narrative grounds her unique cognitive ability in the immediate sensory experience, making her transformation feel more visceral and less diagnostic for the reader.
 
-#### [Change 2 (replace)]
-**Where / Beat:** Tension Build-up / Dialogue
-**What Changed:** Replaced the clinical phrase "underlying problem" with the visceral metaphor "underlying rot."
-**Narrative Effect:** This edit dramatically elevates the stakes. "Problem" suggests a solvable issue, a procedural hurdle, or a technical flaw. "Rot" is a deeply metaphorical term that implies systemic decay, moral corruption, and an unstoppable, insidious threat. This shift injects immediate thematic weight and subtext, signaling to the reader that the conflict is not merely a case to be solved, but a moral crisis.
+**[Change 2 (replace)]**
+* **Where / Beat:** Reviewing the LEX-01 drive data.
+* **What Changed:** Replaced the truncated phrase "only someone who saw the underlyi" with "only someone who could trace the."
+* **Narrative Effect:** This small change shifts the focus from a general, observational ability ("saw") to a specific, active, and methodical skill ("could trace"). This reinforces Gemma's competence as an investigative analyst, emphasizing her ability to follow a complex, invisible thread of deceit rather than just noticing it.
 
-#### [Change 3 (replace)]
-**Where / Beat:** Opening Scene / Setting Description
-**What Changed:** Corrected capitalization of the opening pronoun/subject ("he" to "He").
-**Narrative Effect:** While a technical fix, this micro-edit contributes significantly to the overall voice and polish. It ensures the narrative maintains a professional, immediate, and immersive tone, preventing any grammatical stumbles that could pull the reader out of the scene's tension.
+**[Change 3 (replace)]**
+* **Where / Beat:** After the phone call, processing the information.
+* **What Changed:** Replaced "The precise logic" with "The crystalline, relentless logic."
+* **Narrative Effect:** The addition of "crystalline" and "relentless" elevates the description of her thought process. It moves beyond simple precision (which is expected) to suggest an almost uncompromising, perfect structure. This heightens the tension, making the logic feel less like a helpful tool and more like a dangerous, powerful force—a live wire—that is now actively threatening her.
+
+**[Change 4 (replace)]**
+* **Where / Beat:** Croft recognizing Gemma's skill.
+* **What Changed:** Simplified the description of Gemma's analytical focus from "the hyper-focused eye for the missing batch number, the ability to map abstract finan[cial schemes]" to "the eye that saw the missing batch number, the ability to map abstract financial theo[ries]."
+* **Narrative Effect:** This edit tightens the prose and makes the praise more immediate and impactful. By streamlining the description, the focus shifts from a list of skills to the core *function* of her mind. It makes Croft’s respect feel less like a formal assessment and more like a sudden, visceral realization of Gemma's unique genius.
+
+**[Change 5 (replace)]**
+* **Where / Beat:** Gemma's internal response to the data.
+* **What Changed:** Replaced the clinical framing ("Gemma felt the familiar spike of focus, the analytical response triggered by an environment that matched her own internal framework") with a more physical and sensory description ("A familiar, precise pressure built behind her eyes, the sudden, sharp need to impose order on the chaos").
+* **Narrative Effect:** This is a significant shift away from clinical language. By describing the focus as a physical pressure and a need to "impose order on the chaos," the scene becomes more embodied. The reader experiences Gemma's mental state through her body, making her intense focus feel like a powerful, almost involuntary physical drive rather than a predictable psychological mechanism.
+
+**[Change 6 (replace)]**
+* **Where / Beat:** Croft defining Gemma's role.
+* **What Changed:** Replaced the phrase "Pattern recognition" with the more conversational and collaborative "The way the pieces fit together."
+* **Narrative Effect:** This small change softens the moment of recognition. While "Pattern recognition" is technically accurate, "The way the pieces fit together" is more accessible and human. It grounds Croft's compliment in a shared, practical understanding of the investigation, making the partnership feel less like a formal contract and more like a sudden, intuitive alliance.
 
 ***
 
 ### Overall Narrative Shift
 
-The editorial pass successfully transforms the manuscript from a descriptive, potentially procedural account into a sharp, high-stakes thriller. The removal of heavy exposition (Change 1) tightens the pacing, while the replacement of clinical language with visceral metaphor (Change 2) deepens the thematic resonance, shifting the conflict from a mere "problem" to a profound, dangerous "rot." The result is a narrative that feels less like a case file and more like an urgent, character-driven confrontation.
+The overall narrative shift across these edits is a deliberate move away from clinical, diagnostic language toward embodied, visceral experience. By replacing terms like "AuDHD mind" and "analytical response" with descriptions of physical pressure, crystalline logic, and the active *tracing* of data, the writing successfully integrates Gemma's unique cognitive abilities into the action. This makes her intelligence feel less like a character trait that needs explaining and more like a powerful, natural force that drives the plot, significantly increasing the stakes and the reader's emotional investment in her success.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
