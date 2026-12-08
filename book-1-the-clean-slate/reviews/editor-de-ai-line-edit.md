@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 48
-completed_actions: 15
+open_actions: 47
+completed_actions: 16
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -93,7 +93,7 @@ The transition from the end of Chapter 22 (Gemma walks upstairs) to the start of
 
 - [x] **Tone Adjustment:** Reduce the dramatic, poetic language in the opening and closing sections. Shift the internal voice from 'sovereign strategist' to 'hyper-efficient, highly precise analyst.'
 - [x] **Pacing Tightening:** Condense the initial description of the room and Mark's state. The focus must quickly shift from the ambiance to the *device*.
-- [ ] **Word Choice Refinement:** Replace high-stakes, general vocabulary (e.g., "torrent," "crystalline," "sovereign") with precise, clinical, and understated language that suits Gemma's professional persona.
+- [x] **Word Choice Refinement:** Replace high-stakes, general vocabulary (e.g., "torrent," "crystalline," "sovereign") with precise, clinical, and understated language that suits Gemma's professional persona.
 - [ ] **Mark's State:** When Mark is asleep, emphasize the *routine* and *predictability* of his state (the snoring, the slump) rather than just the depth of his unconsciousness. This reinforces the idea that his life is a predictable, flawed system.
 
 ***
