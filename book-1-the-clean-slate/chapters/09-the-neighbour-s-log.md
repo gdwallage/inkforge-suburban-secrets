@@ -13,7 +13,7 @@ active_secrets:
 
 # Chapter 9: The Neighbour's Log
 
-The rain had done its worst, not in a deluge, but in a steady, monotonous drizzle that settled over Oakridge Green, leaving the sky the dull, exhausted colour of tarnished pewter.
+The rain had done its worst—not a deluge, but a steady, monotonous drizzle that settled over Oakridge Green, leaving the sky the dull, exhausted colour of tarnished pewter.
 
 Gemma Lewis guided her Skoda estate onto The Wickets. The wet gravel of the driveway offered a muted, sighing crunch beneath the rubber of the tyres. She cut the engine. The sudden cessation of the hum felt disproportionately loud, sucking the remaining noise out of the cul-de-sac. For a long stretch of time, she sat motionless, staring at the flawless, yet utterly fraudulent, geometry of Number 4.
 
@@ -21,7 +21,7 @@ The red brick facade of her own house seemed to possess a sickly, self-satisfied
 
 Beneath the heavy, camel-coloured coat and the charcoal wool trousers, the emerald silk plunge bodysuit felt like a dangerous, second skin, clinging to her ribs. It was an anchor, a physical reminder of the internal conflict—the meticulous, structured chaos of her own mind against the ordered lie of her life.
 
-Her skin still registered the phantom chill where Detective Inspector Karen Croft’s breath had ghosted across her cheek in consulting room three hours prior. The memory was not a tremor of fear, but a surge of cold, crystalline logic. She could still hear the low, gravelly rasp of Croft’s voice, devoid of any regional softness, pure, blunt Authority: *I’d check his briefcase, Gemma... the people who wrote his contracts are usually the next ones to bleed.*
+Her skin still registered the phantom chill where Detective Inspector Karen Croft’s breath had ghosted across her cheek in consulting room three hours prior. The memory was not a tremor of fear, but a surge of cold, sharp logic. She could still hear the low, gravelly rasp of Croft’s voice, devoid of any regional softness, pure, blunt Authority: *I’d check his briefcase, Gemma... the people who wrote his contracts are usually the next ones to bleed.*
 
 Gemma shifted, her hyper-focused mind mapping the logistics of that advice. Contracts. Paperwork. The bureaucratic sin that was often far more potent than the blood-soaked spectacle.
 
@@ -39,7 +39,7 @@ The cul-de-sac was hushed. The low, repetitive *drip-drip* of moisture from the 
 
 Gemma walked across the blackened asphalt, her boots clicking softly against the concrete setts of the curb. She moved up the pea-gravel drive of Number 7.
 
-The house was a magnificent, severe piece of late-1960s modernist architecture: dark brown Ibstock facing bricks, deep horizontal cedar eaves, and floor-to-ceiling glass panels set into dark, uncompromising stained timber frames. It possessed none of the faux-Georgian ostentation of the surrounding properties; it was austere, functional, and engineered with the rigorous, uncompromising geometric precision of a high-end engineering drafting board.
+The house was a severe piece of late-1960s modernist architecture: dark brown Ibstock facing bricks, deep horizontal cedar eaves, and floor-to-ceiling glass panels set into dark, uncompromising stained timber frames. It possessed none of the faux-Georgian ostentation of the surrounding properties; it was austere, functional, and engineered with rigorous geometric precision.
 
 She stepped onto the cold stone porch and pressed the heavy brass bell push. The click was sharp and definite.
 
@@ -73,11 +73,7 @@ Gemma felt a sudden, strange jolt—not of social awkwardness, but of shared und
 
 "Finesse," he echoed, his eyes flicking up to hers, "is simply the application of the correct force at the correct point. Nothing more, nothing less. Like ensuring that the clearance between two components meets the specified three-micron tolerance. If you let that tolerance slip, the whole system fails."
 
-The phrase hung in the silence—a technical articulation of absolute, necessary integrity. It felt like a deliberate offering, a subtle, intellectual probe. Gemma didn't flinch. She met his gaze, feeling the crystalline clarity of her own mind snap into sharp focus, recognizing the thread of shared paranoia, the knowledge that things—systems—could fail quietly, under the most impeccable exterior.
-
-"I suppose," Gemma replied, her voice steady, matching his quiet cadence, "that is often the case."
-
-The phrase hung in the silence—a technical articulation of absolute, necessary integrity. It felt like a deliberate offering, a subtle, intellectual probe. Gemma didn't flinch. She met his gaze, feeling the crystalline clarity of her own mind snap into sharp focus, recognizing the thread of shared paranoia, the knowledge that things—systems—could fail quietly, under the most impeccable exterior.
+The phrase hung in the silence—a technical articulation of absolute, necessary integrity. It felt like a deliberate offering, a subtle, intellectual probe. Gemma didn't flinch. She met his gaze, feeling the clarity of her own mind snap into sharp focus, recognizing the thread of shared paranoia, the knowledge that things—systems—could fail quietly, under the most impeccable exterior.
 
 "I suppose," Gemma replied, her voice steady, matching his quiet cadence, "that is often the case."
 
@@ -91,23 +87,23 @@ Artie stepped back, opening the heavy timber door wide. The scent of old polishe
 
 The entrance hall of Number 7 was immaculate, quiet, and possessed an acoustic hush that reminded Gemma of a provincial library, perfectly preserved and sealed against the chaos of the outside world. The walls were lined with framed monochrome photographs: precise black-and-white prints of aero-engine turbine assemblies from Armstrong Siddeley, technical cross-sections of fuel injection valves from Lucas Aerospace, and a single, dignified portrait of Evelyn on their wedding day in Kenilworth in 1991, her hand resting on Artie’s tweed sleeve with unshakeable devotion.
 
-From the sitting room at the end of the hall, music played at whisper-quiet volume on a vintage Quad tube amplifier: Ralph Vaughan Williams’s Fantasia on a Theme by Thomas Tallis. The sweeping, melancholic strings rose and fell like waves of grey mist over an ancient meadow, a perfect backdrop to the high-functioning paranoia of the suburban elite.
+From the sitting room at the end of the hall, music played at a whisper-quiet volume on a vintage Quad tube amplifier: Ralph Vaughan Williams’s Fantasia on a Theme by Thomas Tallis. The sweeping, melancholic strings rose and fell like grey mist over an ancient meadow, a perfect soundtrack to the high-functioning paranoia of the suburban elite.
 
 Artie led her into the sitting room.
 
-The room was furnished with heavy 1960s rosewood sideboards, a low Danish modern coffee table, and the high-backed wingback armchair upholstered in worn rose-pink damask angled into the bay window. On the small mahogany side table beside the chair, where most men in the parish kept a glass of scotch or a golf magazine, sat an engineer's toolkit of observation: a pair of Carl Zeiss Jena Jenoptem 8x50W binoculars in a worn black leather case, a mechanical split-second stopwatch with a nickel-plated casing, and a black, cloth-bound surveyor’s field notebook with an elastic strap.
+The room was furnished with heavy 1960s rosewood sideboards, a low Danish modern coffee table, and the high-backed wingback armchair, upholstered in worn rose-pink damask, angled toward the bay window. On the small mahogany side table beside the chair—where most men in the parish kept a glass of scotch or a golf magazine—sat an engineer's toolkit of observation: a pair of Carl Zeiss Jena Jenoptem 8x50W binoculars in a worn black leather case, a mechanical split-second stopwatch with a nickel-plated casing, and a black, cloth-bound surveyor’s field notebook with an elastic strap.
 
 Artie set the secateurs on the sideboard, gesturing toward the sofa. "Sit down, Gemma. I’ll bring the tray. You look as if you’ve been wrestling with a difficult tolerance issue all day."
 
 "Let me help, Artie," she said instinctively, her hands still carrying the residue of the morning's frantic inventory count.
 
-"No, no," he said gently, waving a long, elegant hand. "You spend your working week waiting on the demands of doctors and patients, on the frantic, messy demands of the human body. In this house, guests sit. You are a guest here, Gemma. You are here for the quiet, for the calibration."
+"No, no," he said gently, waving a long, elegant hand. "You spend your working week dealing with the demands of doctors and patients, the frantic, messy demands of the human body. In this house, guests sit. You are a guest here, Gemma. You are here for the quiet, for the calibration."
 
 He disappeared down the corridor toward the kitchen, the gentle clinking of ceramic and silverware following him.
 
 Gemma stood by the bay window. She looked through the delicate mesh of the lace curtains. The view was extraordinary. Because of the eighty-degree curvature of The Wickets, the window provided a direct, unobstructed geometric sightline across the street: she could see Number 4’s front portico, the entire tarmac apron, the double garage doors, and the first-floor window of Mark’s locked study.
 
-The lace diffused the light from outside, making the interior of Number 4 invisible to anyone standing on the road, while providing the observer inside with crystalline clarity. The house was a fortress of domestic perfection, a carefully curated performance of middle-class affluence.
+The lace diffused the light from outside, making the interior of Number 4 invisible to anyone standing on the road, while providing the observer inside with crystalline clarity. The house was a fortress of domestic perfection, a carefully curated show of middle-class affluence.
 
 *He’s been watching our house for eight years,* Gemma thought, her AuDHD brain processing the angles. Not out of malice. Out of survival. He wasn’t interested in the *people* in the house; he was interested in the system, the physical stability of the structure—a man who saw the world in microns, in measurements, in the absolute necessity of zero tolerance.
 
@@ -137,9 +133,7 @@ He tapped the field notebook lightly, his finger hovering over a series of handw
 
 "It’s not the grand gesture that fails," he continued, his voice dropping slightly, becoming more confidential, "it’s the tolerances. The minute, unacknowledged wobble in the joint. If you let that tolerance slip—if you allow even a three-micron variance in the mechanism—the whole system fails."
 
-The technical metaphor, so far removed from the mundane act of tea drinking, resonated profoundly within Gemma. The three-micron tolerance—that infinitesimal measurement of acceptable deviation—was exactly what she was seeing in the ledger, in the subtle shift in Mark’s behaviour, in the way the police were suddenly knocking on the door of her highly structured life. The domestic safety she and Mark believed in was not a solid structure; it was a mechanism held together by precarious margins.
-
-The technical metaphor, so far removed from the mundane act of tea drinking, resonated profoundly within Gemma. The three-micron tolerance—that infinitesimal measurement of acceptable deviation—was exactly what she was seeing in the ledger, in the subtle, almost imperceptible shifts in Mark’s behaviour, in the way the police were suddenly knocking on the highly structured, meticulously polished door of her life. The domestic safety she and Mark had built, brick by cautious brick, was not a solid, immutable structure; it was a mechanism, precarious and fragile, held together by margins so thin they could be swept away by a misplaced breath.
+The technical metaphor, so far removed from the mundane act of tea drinking, resonated profoundly within Gemma. The three-micron tolerance—that infinitesimal measurement of acceptable deviation—was exactly what she was seeing in the ledger, in the subtle shift in Mark’s behaviour, in the way the police were suddenly knocking on the door of her highly structured life. The domestic safety she and Mark had built was not a solid structure; it was a mechanism held together by precarious margins.
 
 Gemma followed the internal pressure, the intense, quiet hum of her hyper-focused mind, until it found its anchor.
 
@@ -204,10 +198,6 @@ Gemma stared at the entry, the technical jargon—*three-micron tolerance*—and
 
 Artie nodded, the weight of the knowledge settling heavily between them. "It is the difference between a successful operation and a complete system failure. The difference between a whisper and a shout, Gemma. The difference between an unsolved file and a completed audit. And that is what the men who run this town are interested in."
 
-"Three microns," she breathed, the sound barely audible, still feeling the cold precision of the word on her tongue. "That's not a mistake. That's engineering. That's certainty."
-
-Artie nodded, the weight of the knowledge settling heavily between them. "It is the difference between a successful operation and a complete system failure. The difference between a whisper and a shout, Gemma. The difference between an unsolved file and a completed audit. And that is what the men who run this town are interested in."
-
 The initial shock of the finding—the tiny, almost invisible deviation in the paper flow—had been the trigger. Now, the log, painstakingly compiled over the last few days, provided the anatomy of the malignancy. It showed where the rot went beyond the paper trail and into the tarmac, past the manicured hedges of Oakridge Green.
 
 Her gaze dropped to the following timestamp, the precise, cold calligraphy of the notation.
@@ -250,24 +240,24 @@ Artie did not flinch. He looked at her with a deep, sorrowful wisdom that seemed
 
 "Because Detective Inspector Croft is a hammer, Gemma. A beautifully efficient, incredibly powerful hammer. And when a hammer strikes a house like Number Four, it doesn't just crush the man who broke the law, or the syndicate agent who took the cash. It crushes the roof over the children's heads."
 
-He leaned forward, the shadow of his frame engulfing the page. "It crushes the narrative. It destroys the illusion of normalcy. It turns a domestic problem—a shaky marriage, a misplaced FP10 pad—into a national security incident. And in this town, Gemma, the difference between a procedural search and a complete life implosion is thinner than a cigarette paper."
+He leaned forward, his shadow falling across the page. "It ruins the narrative. It kills the pretence of a normal life. It turns a domestic mess—a shaky marriage, a misplaced FP10 pad—into a national security incident. And in this town, Gemma, the line between a routine police search and a complete life implosion is thinner than a cigarette."
 
-He explained the reality of the West Midlands bureaucracy: the immediate, brutal sweep of the state. A warrant meant immediate arrests, not just of Mark, but of anyone associated with the peripheral noise—the neighbour, the cleaner, the spouse. The joint accounts would freeze instantly. The local community would be exposed, the narrative dismantled.
+He laid out the reality of the West Midlands bureaucracy: the state’s immediate, brutal reach. A warrant meant instant arrests, not just of Mark, but of anyone tied to the periphery—the neighbour, the cleaner, the spouse. The joint accounts would freeze straight away. The local community would be exposed, the story dismantled.
 
-"You have Leo and Daisy to think of," he repeated, his tone gentle, almost paternal. "Artie isn't asking you to be a hero, Gemma. I am asking you to be smart. I am asking you to be a survivor."
+"You’ve Leo and Daisy to think of," he repeated, his tone soft, almost like a father. "Artie isn't asking you to be a hero, Gemma. I’m asking you to be smart. I’m asking you to survive."
 
-He pushed the notebook across the mahogany table until it rested against her teacup, a cold, black slab of paper weight.
+He pushed the notebook across the mahogany table until it rested against her teacup, a heavy, black slab of paper.
 
-"Take it," Artie said softly. "You are the one who understands how their paper works. You see the structure. You know how to operate in the metadata. You decide when the trap is sprung, and how it snaps."
+"Take it," Artie said quietly. "You’re the one who understands how their paperwork works. You see the structure. You know how to operate in the metadata. You decide when the trap springs, and how it snaps."
 
-Gemma stared at the black buckram notebook. The terror was still there, a low, persistent hum beneath the surface, but it was no longer paralyzing. It was simply data. The weight of it, the weight of the truth it contained, felt terrifyingly, utterly correct.
+Gemma stared at the black buckram notebook. The terror was still there, a low, constant thrum, but it wasn't paralyzing anymore. It was just information. The weight of it, the weight of the truth it held, felt terrifyingly, utterly right.
 
-She wasn't a victim waiting for the police to batter down her front door and expose her life as a series of financial discrepancies and marital failures. She was the one holding the ledger. She was the node in the network, the one who could translate the systemic failure into a actionable piece of intelligence.
+She wasn't some victim waiting for the police to batter down her door and expose her life as a series of financial blunders and marital failures. She was the one holding the ledger. She was the point where the system broke, the one who could turn the failure into actionable intelligence.
 
-She looked at Artie, her slate-hazel eyes burning with a fierce, quiet resolve that mirrored the polished, unforgiving surfaces of the vehicles outside.
+She looked at Artie, her slate-hazel eyes fixed with a fierce, quiet resolve that matched the polished, unforgiving surfaces of the cars outside.
 
 "Thank you, Artie," she said, the words tasting metallic.
 
-Artie allowed a small, weary smile to surface. He picked up his teacup at last, watching the mist begin to creep up from the tarmac, blurring the sharp edges of the streetlamp and the shadowy shapes of the night.
+Artie allowed a small, weary smile to surface. He picked up his teacup at last, watching the mist start to rise from the tarmac, blurring the streetlamp and the shadowy shapes of the night.
 
-"Be careful, my dear," he whispered. "When men like Darren Hollis realize the books don't balance, they don't look for accountants. They look for matches."
+"Be careful, my dear," he whispered. "When men like Darren Hollis realise the books don't balance, they don't look for accountants. They look for matches."
