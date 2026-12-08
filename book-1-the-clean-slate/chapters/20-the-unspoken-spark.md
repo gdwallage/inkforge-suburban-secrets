@@ -13,27 +13,27 @@ active_secrets:
 
 # Chapter 20: The Unspoken Spark
 
-Friday evening arrived at Oakridge Health Centre under a dome of winter indigo that seemed to have swallowed the Scots pines along Roman Road. The light, when it came, was thin and bruised.
+Friday evening arrived at Oakridge Health Centre under a sky the colour of winter indigo that seemed to have swallowed the Scots pines along Roman Road. The light, when it came, was thin and bruised.
 
-By five o’clock, the final patient had departed. The automatic front sliding doors were locked, their pneumatic arms hissing into weekend mode, and the reception lights were reduced to the dim green emergency beacons reflecting off thirty-six teal plastic chairs—institutional fixtures designed for polite, temporary suffering.
+By five o’clock, the last patient had gone. The automatic front sliding doors were locked, their pneumatic arms hissing into weekend mode, and the reception lights were reduced to the dim green emergency beacons reflecting off thirty-six teal plastic chairs—institutional fixtures designed for polite, temporary misery.
 
-In the administrative corridor, the silence was vast, cool, and deeply structured. It was a silence that only perfection could sustain.
+In the administrative corridor, the silence was vast, cool, and deeply structured. It was the kind of quiet that only a place running perfectly could sustain.
 
-Gemma Lewis stood alone behind the laminate counter of reception south. The clinical daybooks lay stacked neatly, bound with the official red and white ribbon of NHS administration. She had spent the last two hours conducting the final weekend reconciliation. The ledgers, documenting every dose of every Scheduled 2 medication, were balanced to the penny. The physical security of the clinic was absolute: the four hundred missing prescription leaves—the insidious, blank FP10 pads from batch `OAK-8840`–`OAK-8879`—were permanently insulated beneath the countersigned T28 destruction manifest, sealed, and out of sight. The dispensary safe, a hulking steel monolith, was locked.
+Gemma Lewis stood alone behind the laminate counter. The clinical daybooks lay stacked neatly, bound with the official red and white ribbon of NHS administration. She’d spent the last two hours doing the final weekend reconciliation. The ledgers, documenting every dose of every Scheduled 2 medication, were balanced to the penny. The clinic’s physical security was absolute: the four hundred missing prescription leaves—the blank FP10 pads from batch `OAK-8840`–`OAK-8879`—were permanently tucked beneath the countersigned T28 destruction manifest, sealed, and out of sight. The dispensary safe, a heavy steel block, was locked.
 
 Dr. Julian Vance had spent his afternoon consulting behind closed doors in suite one, moving through the day with the quiet, humbled reverence of a man who had been spared the gallows, perhaps aware of the systemic rot just outside his polished mahogany door.
 
-Beneath her tailored charcoal cigarette trousers and ivory silk shirt, the emerald plunge bodysuit was warm against her skin. It had ceased to be an exotic secret, a mere dalliance from the Great Western Arcade; it was now an essential layer of armour. Its twenty-two-momme satin held her spine in an unyielding, almost regal posture, a deliberate act of structural correction. The delicate Chantilly eyelash lace framed her breasts with a continuous, subtle electric friction, a physical counterpoint to the intellectual rigour she was applying to the running balance sheet. This suit of armour, she thought, was the only thing that stopped the persistent, low-grade systemic pressure—the relentless, exhausting effort to maintain the illusion of calm that she felt crushing, much like Mark’s low-level, judgemental hum about her being "overstimulated" when she failed to match a figure.
+Beneath her tailored charcoal cigarette trousers and ivory silk shirt, the emerald plunge bodysuit was warm against her skin. It had stopped being an exotic secret, a mere dalliance from the Great Western Arcade; it was now an essential layer of armour. Its twenty-two-momme satin held her spine in an unyielding, almost regal posture, a deliberate act of structural correction. The delicate Chantilly eyelash lace framed her breasts with a continuous, subtle electric friction, a physical counterpoint to the intellectual rigour she was applying to the running balance sheet. This suit of armour, she thought, was the only thing stopping the persistent, low-grade systemic pressure—the relentless, exhausting effort to maintain the illusion of calm that she felt crushing, much like Mark’s low-level, judgemental hum about her being "overstimulated" when she failed to match a figure.
 
-A sharp, rhythmic rap sounded on the frosted glass of the staff side-entrance door, a sound too solid, too deliberate to be merely a delivery driver.
+A sharp, rhythmic rap sounded on the frosted glass of the staff side-entrance door, a sound too solid, too deliberate to be a delivery driver.
 
 Three raps. Unhurried. A signal.
 
-Gemma did not jump. Her AuDHD pattern recognition, honed by years of hyper-focusing on administrative minutiae, had tracked the dark blue Ford Mondeo pulling onto the wet gravel five minutes ago, its engine ticking softly as it cooled beneath the security lights, a mechanical sound that felt profoundly out of place against the suburban quiet.
+Gemma didn't jump. Her AuDHD pattern recognition, honed by years of hyper-focusing on administrative minutiae, had tracked the dark blue Ford Mondeo pulling onto the wet gravel five minutes ago, its engine ticking softly as it cooled beneath the security lights, a mechanical sound that felt profoundly out of place against the suburban quiet.
 
 She walked down the short, brightly lit corridor, the immaculate linoleum cool beneath her leather-soled boots. She pressed the electronic release buzzer, the mechanism giving a satisfyingly authoritative *thwump*, and turned the heavy brass thumb-latch.
 
-The solid-core timber door swung inward, releasing a burst of the raw, cold night air.
+The solid-core timber door swung inward, releasing a burst of raw, cold night air.
 
 Detective Inspector Karen Croft stood on the concrete step.
 
@@ -48,10 +48,6 @@ Under her left arm, Croft carried the buff cardboard evidence folder Gemma had h
 Gemma stepped back to let her inside, her spine remaining perfectly straight beneath the restrictive, lovely tension of the silk. "I run the clinic, Inspector," she replied, her voice modulated to a precise, measured neutrality that masked the frantic, delicious spike of adrenaline. "The clinic doesn't sleep until I sign the registers. It’s a matter of CQC compliance, you know."
 
 Croft stepped over the threshold, the heavy tread of her boots sinking into the polished floor.
-
-The door swung shut behind her, the magnetic lock engaging with a heavy, final *clack* that sealed the two worlds together.
-
-The scent of her filled the narrow corridor instantly: worn steerhide, cold night air, the faint bitterness of menthol tobacco, and the warm, musky heat of a woman who had spent twelve hours wading through the muck of a regional dragnet. It was a visceral, utterly disruptive smell that swept away the scent of surgical spirit and industrial floor polish, replacing sterile politeness with the immediate, charged reality of the hunt.
 
 The door swung shut behind her, the magnetic lock engaging with a heavy, final *clack* that sealed the two worlds together.
 
@@ -77,23 +73,23 @@ Gemma held Croft’s gaze without a flicker of evasion. The urge to retreat, to 
 
 Croft inhaled sharply, a sound like static electricity. “I ran him down because you pointed the spotlight,” she rasped softly. She pushed off from the counter, her heavy frame suddenly moving with a lethal deliberation. She took two slow, measured steps forward, closing the distance between them until her broad shoulders cast a heavy, undeniable shadow over Gemma.
 
-The heat radiating from Croft was immense, a physical furnace of adrenaline and controlled aggression. Gemma could feel it against her face—the raw, uncompromising physical presence of a woman who was entirely, utterly unafraid of her own power. It felt like a dangerous, compelling counterpoint to the quiet, predictable control of her life with Mark, the endless cycles of their lights-out missionary routine, the low, anxious hum of her own internal systems.
+The heat radiating off Croft was immense, a physical furnace of adrenaline and controlled aggression. Gemma felt it against her face—the raw, uncompromising presence of a woman entirely unafraid of her own power. It felt like a dangerous, compelling counterpoint to the quiet, predictable control of her life with Mark, the endless, low hum of their routine.
 
 Croft extended the buff folder, the brittle, official paper a stark contrast to the lived-in textures of her jacket and boots.
 
 Gemma reached out to take it.
 
-As Gemma’s fingers closed over the card, Croft’s right hand did not pull away. Croft’s fingers slid smoothly along the edge of the folder, moving past the paper until her bare, calloused palm rested flat against Gemma’s forearm. The contact was immediate, startling, and absolute.
+As Gemma’s fingers closed over the card, Croft’s right hand did not withdraw. Her fingers slid smoothly along the edge of the folder, moving past the paper until her bare, calloused palm rested flat against Gemma’s forearm. The contact was immediate, startling, and absolute.
 
 The touch was firm, warm, and heavy.
 
-Through the thin ivory silk of Gemma’s sleeve, Croft’s calloused fingers felt like hot iron—a solid, undeniable presence against the delicate barrier of expensive fabric. It was a clash of worlds: the polished, controlled suburbia of the ivory silk and the brutal, unforgiving reality of the West Midlands street.
+Through the thin ivory silk of Gemma’s sleeve, Croft’s calloused fingers felt like hot iron—a solid, undeniable presence against the delicate barrier of expensive fabric. It was a clash of worlds: the polished, controlled suburbia of the ivory silk against the brutal, unforgiving reality of the West Midlands street.
 
-Gemma’s breath caught in her throat, a sudden, sharp hitch that felt less like panic and more like a system overload. Her pupils dilated, her AuDHD sensory processing locking onto the exact, precise friction of Croft’s skin against hers. A sharp, intoxicating shudder ran down her spine, a low, internal tremor that pooled in the lower curve of her abdomen, right where the emerald silk held her tight.
+Gemma’s breath hitched, a sudden, sharp catch that felt less like panic and more like a system overload. Her pupils dilated, her AuDHD sensory processing locking onto the exact, precise friction of Croft’s skin against hers. A sharp, intoxicating tremor ran down her spine, a low internal pull that pooled in her lower abdomen, right where the emerald silk held her tight.
 
-Croft did not remove her hand. Her thumb began to stroke the side of Gemma’s wrist—a slow, mesmerizing, profoundly possessive movement that traced the racing pulse beneath Gemma’s skin. The movement was less a gesture and more a claim.
+Croft did not remove her hand. Her thumb began to stroke the side of Gemma’s wrist—a slow, mesmerizing, profoundly possessive movement that traced the racing pulse beneath her skin. The movement was less a gesture and more a claim.
 
-“Your heart is hammering, Gemma,” Croft whispered, her voice dropping into an intimate, dangerous register that made the empty corridor shrink to nothing. The words were not a question, but an observation, a definitive diagnosis of Gemma's sudden, internal state. “It’s not fear. It’s recognition.”
+“Your heart is hammering, Gemma,” Croft whispered, her voice dropping into an intimate, dangerous register that made the empty corridor shrink to nothing. The words were not a question, but a definitive diagnosis of Gemma's sudden, internal state. “It’s not fear. It’s recognition.”
 
 The emerald silk held her tight, a sheath of vibrant, audacious colour against the dull, beige sterility of the clinical corridor. Gemma felt the cool, clinical air of the Oakridge Health Centre drafting room, a stark contrast to the contained, feverish heat blooming between them.
 
@@ -139,21 +135,17 @@ Gemma absorbed this, the logical gears grinding into motion. The pieces—the cl
 
 “Are you arresting him?” Gemma asked. Her voice was flat, clinical, perfectly devoid of sentimentality. The spark had been lit and immediately, surgically extinguished.
 
-The logical gears in her skull, usually whirring with the predictable, comforting rhythm of a completed Excel spreadsheet, ground into a terrifying, sudden motion. The pieces—the clean audit, the missing Schedule 2 tablets, the suspicious fall of the captain, the corporate veneer of the wealth management firm—suddenly locked into a systemic whole. It wasn’t a solitary act of greed; it was an engineered scaffolding of criminality, reinforced by shell companies and signed off with the innocuous signature of a man who worried about his FTSE 100 projections.
+Croft shook her head slowly, the heavy black leather of her jacket creaking a low, resonant sound that echoed in the clinically sterile corridor. The air in the clinic, usually scented with antiseptic and mild Earl Grey, felt suddenly charged, thick with the smell of high-stakes desperation.
 
-“Are you arresting him?” Gemma asked. Her voice was flat, clinical, perfectly devoid of sentimentality, an automatic response to the catastrophic clarity of the data. The spark had been lit, and the logic had immediately, surgically extinguished the domestic complacency she had been maintaining.
+“The National Crime Agency stepped in at two o’clock,” Croft confirmed, her voice a deep, gravelly certainty that spoke of countless late nights and cold coffee. “Hollis has politicians in London and magistrates in Birmingham in his pocket. The CPS is refusing to touch the corporate books without unassailable physical paper. Cross’s verbal testimony isn't enough to indict Davies without the secondary shadow ledger.”
 
-Croft shook her head slowly, the heavy black leather of her jacket creaking a low, resonant sound that echoed in the clinically sterile corridor. The air in the surgery, usually scented with antiseptic and mild Earl Grey, felt suddenly charged, thick with the smell of high-stakes desperation.
-
-“The National Crime Agency stepped in at two o’clock,” Croft confirmed, her tone a deep, gravelly certainty that spoke of countless late nights and cold coffee. “Hollis has politicians in London and magistrates in Birmingham in his pocket. The CPS is refusing to touch the corporate books without unassailable physical paper. Cross’s verbal testimony isn't enough to indict Davies without the secondary shadow ledger.”
-
-She watched Gemma, her gaze sharp, searching, an assessment that was less about questioning and more about measuring the exact depth of the pool of intellectual ice Gemma had built around herself.
+She watched Gemma, her gaze sharp, searching—an assessment less about questioning and more about measuring the exact depth of the intellectual ice Gemma had built around herself.
 
 “And Cross says Roger Sterling gave that secondary ledger to Mark Davies on Sunday night. Dropped it right through your front door on The Wickets.”
 
 The name of the street, the name of the suburb, hung heavy in the air—a reminder of the precise, manicured world they were both trying to tear apart.
 
-Gemma did not flinch. She felt the shift internally, the almost imperceptible rise in her core temperature, the familiar rush of adrenaline that wasn't panic, but absolute cognitive engagement. Her face remained a mask of cool, impenetrable marble, yet inside, the systems were running at maximum efficiency, sorting, filtering, and cross-referencing the data points. She thought of the black rexine volume she had handed to Sunita Patel at eleven-fifty-eight yesterday morning—the physical, paper archive that was, she suspected, a carefully curated decoy. She thought also of the three encrypted external SSDs holding the digital copies—one locked away in a safety deposit box near the Jewellery Quarter, one tucked deep inside her handbag, and one held in reserve, secured by Artie.
+Gemma didn't flinch. She felt the shift internally, the almost imperceptible rise in her core temperature, the familiar rush of adrenaline that wasn't panic, but absolute cognitive engagement. Her face remained a mask of cool, impenetrable marble, yet inside, the systems were running at maximum efficiency, sorting, filtering, and cross-referencing the data points. She thought of the black rexine volume she had handed to Sunita Patel at eleven-fifty-eight yesterday morning—the physical, paper archive that was, she suspected, a carefully curated decoy. She thought also of the three encrypted external SSDs holding the digital copies—one locked away in a safety deposit box near the Jewellery Quarter, one tucked deep inside her handbag, and one held in reserve, secured by Artie.
 
 “Mark’s study was searched by me yesterday morning, Karen,” Gemma replied, her voice smooth as cream, deceptively gentle. “The safe was secured, and I logged the contents. It contained twenty-five thousand pounds in cash and corporate filings for nominee vape stores in Aston. There was no secondary ledger in that safe.”
 
@@ -161,7 +153,7 @@ Croft studied Gemma’s face for five long, silent seconds. It was a scrutiny th
 
 “You’re very thorough, Mrs. Lewis,” Croft murmured, the words tasting of metal and old smoke.
 
-“I run an accredited practice, Inspector,” Gemma replied softly, letting the procedural weight of her title settle between them. She was not merely a wife waiting at home; she was the custodian of the village’s medical records, a gatekeeper of information, and, increasingly, a source of unassailable data.
+“I run an accredited practice, Inspector,” Gemma replied softly, letting the procedural weight of her title settle between them. She wasn't merely a wife waiting at home; she was the custodian of the village’s medical records, a gatekeeper of information, and, increasingly, a source of unassailable data.
 
 Croft turned toward the side exit, the heavy black leather jacket making a low, deliberate creaking sound in the silence. She paused at the door, her broad shoulder dominating the frame, her hand resting on the cool brass handle. She looked back at Gemma over her shoulder, the movement slow and deliberate, drawing the light across the hard angles of her face.
 
