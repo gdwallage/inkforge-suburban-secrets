@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:43:30.513392+00:00'
+updated_at: '2026-12-08T16:44:06.633200+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 341
-removed_words: 173
+added_words: 331
+removed_words: 294
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 36 (27 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 35 (28 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -2397,7 +2397,7 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +341 / -173 words (13 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:43 UTC
+*Score:* 100 -> 100/100 · *Markup:* +331 / -294 words (17 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:44 UTC
 
 Processed Editor Action:
 - [x] **Refine Silk Description:** The description of the bodysuit ("Delicate Chantilly eyelash lace framed her breasts with a continuous, subtle electric friction") is too stylized and clinical. Simplify the description to focus on the *feeling* of the fabric against her skin in the moment, rather than cataloguing the garment's features.
@@ -2405,36 +2405,36 @@ Processed Editor Action:
 #### Narrative Effect of Markup
 ### Narrative Effect of the Markup
 
-**[Change 1 (replace)]**
-*   **Where / Beat:** The bedroom, immediately post-action/before confrontation.
-*   **What Changed:** Removal of the final, incomplete sentence fragment ("The sight was the final, definitive proof of a catastr").
-*   **Narrative Effect:** This edit tightens the scene by removing a dangling thought. By ending the passage on the physical action (slipping the drive) rather than the abstract conclusion, the tension remains focused on the *immediacy* of the act, rather than the *meaning* of the act. It leaves the reader hanging on the action, increasing suspense.
+#### Change 1 (replace)
+**Where / Beat:** Dark Master Bedroom / SSD Insertion
+**What Changed:** The description of the bodysuit shifts from being a defensive "shield" to a more intimate "second skin." The description of the data's weight is amplified ("the sheer reality of it was potent"), and the final observation of Mark Davies is sharpened to focus on his diminished state.
+**Narrative Effect:** This edit immediately shifts the subtext from external protection to internal immersion. By changing the bodysuit from a shield to a second skin, the narrator emphasizes her vulnerability and proximity to the danger. The heightened focus on the data's "sheer reality" elevates the stakes, making the physical object (the SSD) feel more psychologically weighty, while the final, sharp observation of Mark Davies establishes the power imbalance in the scene.
 
-**[Change 2 (replace)]**
-*   **Where / Beat:** Initial reveal of Gemma in the apartment.
-*   **What Changed:** Replaced the technical description of the fabric ("The twenty-two-momme satin pooled against her lower back, conforming to her hips, while the black Chantilly eyelash lace plunged down her sternum, holding her breasts with precise, measured tension") with a more sensory, internal description ("The twenty-two-momme satin pooled against her lower back, conforming to her hips, while the delicate lace across her chest felt like a sudden, intimate pressure against her skin").
-*   **Narrative Effect:** This shifts the focus from technical detail (material weight, lace type) to internal sensation. The original description was clinical; the revision makes the clothing feel active—it's not just *on* her, it's *pressing* against her. This heightens the intimacy and subtly introduces a feeling of constraint or vulnerability despite her powerful posture.
+#### Change 2 (replace)
+**Where / Beat:** Bi-fold Doors / Initial Appearance
+**What Changed:** Highly technical descriptions of the fabric (e.g., "twenty-two-momme satin," "precise, measured tension") are replaced with highly sensory, evocative language ("weightless whisper," "subtle, charged pressure," "measured breath").
+**Narrative Effect:** This change dramatically heightens the sensual tension. The original language was clinical, suggesting a controlled, almost detached presentation. The revised language makes the garment feel alive and responsive to her body, transforming the description from a fashion statement into a visceral experience. This grounds the scene in immediate, charged intimacy, increasing the reader's awareness of her physical state as she prepares for the confrontation.
 
-**[Change 3 (replace)]**
-*   **Where / Beat:** Gemma viewing her reflection.
-*   **What Changed:** Swapped the order of the clothing description ("chest framed by Chantilly lace and emerald satin" became "chest framed by emerald satin and delicate lace") and corrected a typo ("domes" became "domest").
-*   **Narrative Effect:** The change in order subtly alters the visual hierarchy. By presenting the satin first, the focus is drawn immediately to the foundational, powerful color and material, grounding her structure. The correction of "domes" to "domest" clarifies the scope of her escape, reinforcing the idea that she has successfully broken free from a domestic prison, which strengthens her character's agency.
+#### Change 3 (replace)
+**Where / Beat:** Dark Master Bedroom / SSD Insertion
+**What Changed:** The descriptor for the bodysuit changes from a defensive "shield" to a more intimate "second skin."
+**Narrative Effect:** Similar to Change 1, this subtle shift moves the focus from external defense to internal sensation. The "second skin" suggests that the danger (the data) is now not just something she is protecting herself *from*, but something that is integrated into her physical being, increasing the sense of inevitable exposure and intimacy.
 
-**[Change 4 (insert)]**
-*   **Where / Beat:** Transition into the bedroom scene.
-*   **What Changed:** Insertion of the line: "And the real game was about to begin."
-*   **Narrative Effect:** This is a crucial piece of meta-narrative signaling. It immediately raises the stakes and shifts the tone from a personal, tense moment to a strategic, high-stakes conflict. It tells the reader that the emotional tension is secondary to the impending power struggle, giving the scene a deliberate, almost cinematic weight.
+#### Change 4 (replace)
+**Where / Beat:** Transition / Pre-Confrontation
+**What Changed:** A lengthy internal monologue detailing the complex logic of the financial deceit and the psychological conflict between fear and inaction is completely removed and replaced with a sudden return to the physical description of the bodysuit and the SSD drive.
+**Narrative Effect:** This is a major pacing shift. By eliminating the intellectual rumination, the narrative accelerates the tension. The editor forces the reader out of the character's analytical mind and back into her body and immediate physical reality. This shift makes the act of inserting the SSD feel less like a calculated, intellectual maneuver and more like a primal, urgent, visceral act of defiance.
 
-**[Change 5 (replace)]**
-*   **Where / Beat:** Entering the bedroom after the door closes.
-*   **What Changed:** Modified the description of the bodysuit's feel ("pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield" became "lay against her ribs, a fine, slick tension that felt like a secret armour. She slipped the heavy aluminium SSD drive... The physical weight of the data, the sheer re").
-*   **Narrative Effect:** This edit moves away from the defensive metaphor ("shield") and replaces it with a more nuanced, dynamic description ("fine, slick tension"). The bodysuit is no longer merely a defensive barrier; it is a source of internal, humming tension. This subtlety suggests that her power is not just protective, but active—it is part of the mechanism of her current state, increasing the psychological complexity of her character.
+#### Change 5 (replace)
+**Where / Beat:** Dark Master Bedroom / SSD Insertion
+**What Changed:** The bodysuit is described as a "luxurious, barely-there weight" and a "second skin," replacing the previous description of a "tight, expensive weight."
+**Narrative Effect:** This edit refines the tone of the power dynamic. While the bodysuit remains a symbol of her concealed power (the "secret armour"), describing it as "barely-there" softens the constraint. This juxtaposition—a luxurious, delicate garment containing devastating, heavy data—enhances the character's ability to wield immense power while maintaining an appearance of effortless, sensual grace.
 
 ***
 
 ### Overall Narrative Shift
 
-The overall narrative shift is a move from internal, psychological tension to external, strategic tension. The editorial passes have systematically refined the language surrounding Gemma's physical presentation, transforming the silk bodysuit from a simple piece of clothing or a defensive "shield" into a complex, active symbol of her internal state and constrained power. By adding the line "And the real game was about to begin," the ghostwriter has successfully elevated the stakes, signaling to the reader that the intimate scene is merely the prelude to a larger, high-stakes conflict. The tone is now sharper, more deliberate, and highly focused on the interplay between physical appearance and lethal intent.
+The collective narrative effect of these edits is a decisive shift from a story of intellectual calculation and guarded defense to one of heightened, visceral intimacy and urgent vulnerability. The ghostwriter has successfully replaced clinical, technical descriptions with highly sensory, evocative language. By emphasizing the bodysuit as a "second skin" and focusing on the physical weight and charged sensation of the silk, the narrative grounds the high-stakes corporate espionage in a raw, sexualized tension. The character's power is no longer derived solely from her intellect, but from the seamless, dangerous fusion of her physical presence and the destructive evidence she carries.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
