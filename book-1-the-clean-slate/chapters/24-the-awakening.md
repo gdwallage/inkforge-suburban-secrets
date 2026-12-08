@@ -101,18 +101,6 @@ he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodys
 
 And the real game was about to begin.
 
-he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield.
-
-She slipped the heavy aluminium SSD drive into the pocket of her robe, her fingers wrapping around the cold metal. The physical weight of the data, the sheer reality of it, was potent.
-
-She looked down at Mark Davies. He was slumped heavily in the centre of the bed, already deep in the predictable rhythm of his sleep—a low, rumbling snore that was as routine as the morning commute. He looked small, pathetic, and utterly defenseless—a frightened, dishonest little clerk whose entire structure of power now rested inside the aluminium drive in her robe pocket.
-
-Gemma turned silently on her bare feet, slipped through the bedroom door into the upstairs hallway, and walked toward the kitchen. The cool tile floor was a stark counterpoint to the sudden, internal heat of her resolve.
-
-Her domestic cage—her engagement, her lie—was over.
-
-And the real game was about to begin.
-
 The silence that followed the call was heavy, weighted by the potential of the information. Gemma sat motionless on the kitchen stool, the phone resting in her lap, feeling the ghost vibration of the conversation humming in her palm. The precise logic that had guided her through the complex, interlocking failures of Mark Davies’s financial deceit now felt less like a complex equation and more like a live wire, humming with danger. She ran a finger over the slick surface of the counter, a small, repetitive gesture that anchored her, forcing her hyperfocused mind to momentarily compartmentalise the roaring urgency of the contact. She had exploited a vulnerability, finding the systemic fault line in the carefully constructed dam of the Wickets, and in doing so, had initiated a major procedural change. There was no going back to the easy rhythm of the GP surgery, no comfortable retreat to the predictable cadence of a weekend in Little Aston.
 
 The physical preparation for the meeting was a ritual of controlled defiance. The LEX-01 drive, containing the digital ledger and the complex interlinking data sets, had to be physically transferred. She couldn’t risk the phone, not with the volatile energy of the call still vibrating in the atmosphere. She glanced at the discreet silver case where the SSD rested. Transporting the proof was an act of calculated vulnerability, but the weight of the evidence was less fearful than the weight of inaction. Gemma didn’t need a courier; she needed discretion. A short, text-based communication to Artie Pendelton was all that was required. A single word: *Tonight*. Artie understood. He understood the delicate geometry of the threat and the gravity of the data. He would procure the necessary security, the absolute quiet, the assurance that the ledger, once in his hands, would be protected from the clumsy intrusion of the outside world.
@@ -135,13 +123,13 @@ In that moment, the intellectual sparring ceased to be merely professional. It d
 
 "You've given me the whole damn structure," Croft muttered, picking up the drive finally, her thumb resting heavily on the cool metal casing. "Not just the surface details, but the fundamental failure. The kind of thing that undermines the whole system." She looked up at Gemma, her eyes holding a deep, dark intensity that felt less like a police interrogation and more like a shared, unspoken vow of war. "I don't care about the suburban politeness, Gemma. I don't care about the Wickets." The bluntness of the declaration, delivered in that distinctive, gravelly drawl, stripped away the final protective layer of Gemma's clinical detachment, leaving her exposed to the brutal, exhilarating reality of the hunt.
 
-The shift in suburban pleasantries was immediate and absolute. It wasn't an emotional outburst; it was the systematic exposure of the underlying problem. The physical weight of the SSD drive, tucked into her robe pocket, was the silent catalyst. Gemma noted the subtle shift in Karen Croft’s dark eyes—a sudden, focused intensity. She recognized that this was the precise moment the professional barrier dissolved, revealing a shared understanding of systemic compromise. This was the language of people who saw the operational rot beneath the perfectly kept lawn.
+The shift in suburban pleasantries was immediate and absolute. It wasn't an emotional outburst; it was the systematic exposure of the underlying rot. The physical weight of the SSD drive, tucked into her robe pocket, was the silent catalyst. Gemma noted the subtle shift in Karen Croft’s dark eyes—a sudden, focused intensity. She recognized that this was the precise moment the professional barrier dissolved, revealing a shared understanding of systemic compromise. This was the language of people who saw the operational decay beneath the perfectly kept lawn.
 
 She drew a breath, allowing her own clear logic to process the shift. This wasn't just a case; it was a deep institutional failure, and Croft, like her, was not accepting the comfortable, self-satisfied narrative of the English commuter belt. The small, functional office, smelling of paperwork and stale coffee, felt suddenly dense. Croft leaned closer, her posture shifting from authoritative officer to conspiratorial equal. The scent of black coffee and menthol—the odour of the industrial city—was a stark contrast to the lavender and scented candle smoke of the Wickets.
 
 "The architects of these things," Croft continued, her voice dropping to a low, gravelly register that was utterly captivating, "they rely on people like you, Gemma. They rely on the people who spot the gaps, the procedural blind spots, the things that don't fit neatly into the story of 'everything being fine.'" Her gaze lingered on Gemma, a deep, assessing look that felt less like an interview and more like a careful, intimate inventory. It wasn't just curiosity; it was recognition—the grudging, professional acknowledgment of a rival intelligence, a proper partner in the dark.
 
-he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield.
+He dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield.
 
 She slipped the heavy aluminium SSD drive into the pocket of her robe, her fingers wrapping around the cold metal. The physical weight of the data, the sheer reality of it, was potent.
 

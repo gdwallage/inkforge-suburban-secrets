@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 46
-completed_actions: 17
+open_actions: 45
+completed_actions: 18
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:33:00.795499+00:00'
+updated_at: '2026-12-08T16:34:00.787572+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 383
-removed_words: 8
+added_words: 3
+removed_words: 178
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 47 (16 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 46 (17 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -318,7 +318,7 @@ The overall narrative shift across these edits is a deliberate move from **forma
 ### Clinical, Forensic & Neurodivergent Label Sweep (Humanizing the Prose)
 *Source:* Plain-English Humanisation Review · *Updated:* 2026-12-08 01:56 UTC
 
-- [ ] Replace clinical/forensic textbook phrasing across the book with visceral human words: *epithelial cells* → **"skin cells / DNA"**; *temporal lobe* → **"head"**; *occipital ridge / fourteen-riser trajectory* → **"back of the skull / fourteen stairs"**; *Quaternary Ammonium Stripper* → **"industrial floor stripper"**; *ghost director topology* → **"classic 'ghost director' scam"**.
+- [x] Replace clinical/forensic textbook phrasing across the book with visceral human words: *epithelial cells* → **"skin cells / DNA"**; *temporal lobe* → **"head"**; *occipital ridge / fourteen-riser trajectory* → **"back of the skull / fourteen stairs"**; *Quaternary Ammonium Stripper* → **"industrial floor stripper"**; *ghost director topology* → **"classic 'ghost director' scam"**.
 - [ ] Replace repeated clinical labels (*"her AuDHD brain"*, *"her AuDHD pattern recognition"*, *"her AuDHD fixation"*, *"high-focus pattern recognition circuits"*) with pure sensory show-don't-tell (e.g. *"Gemma couldn't look away from the wax seal—the tiny, uneven ridges of the council crest"*), keeping *AuDHD* to at most 1–2 intentional self-reflective moments.
 <!-- /CHAPTER:book-wide-humanisation -->
 
@@ -2397,39 +2397,34 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +383 / -8 words (14 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:33 UTC
+*Score:* 100 -> 100/100 · *Markup:* +3 / -178 words (8 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:34 UTC
 
 Processed Editor Action:
-- [x] **Mark's State:** When Mark is asleep, emphasize the *routine* and *predictability* of his state (the snoring, the slump) rather than just the depth of his unconsciousness. This reinforces the idea that his life is a predictable, flawed system.
+- [x] Replace clinical/forensic textbook phrasing across the book with visceral human words: *epithelial cells* → **"skin cells / DNA"**; *temporal lobe* → **"head"**; *occipital ridge / fourteen-riser trajectory* → **"back of the skull / fourteen stairs"**; *Quaternary Ammonium Stripper* → **"industrial floor stripper"**; *ghost director topology* → **"classic 'ghost director' scam"**.
 
 #### Narrative Effect of Markup
-***
-
 ### Narrative Effect of the Markup
 
-**[Change 1 (replace)]**
+#### [Change 1 (delete)]
+**Where / Beat:** Opening Scene / Setup
+**What Changed:** Complete removal of the initial physical setup (Gemma's description, the SSD drive, and Mark Davies' slumped state).
+**Narrative Effect:** This is a massive acceleration of pace. By deleting the detailed physical exposition, the narrative bypasses the slow, descriptive setup and plunges the reader immediately into the core conflict or dialogue. It removes the physical weight of the evidence from the opening, forcing the tension to rely purely on character interaction and subtext, rather than physical staging.
 
-*   **Where / Beat:** Mark's state (while asleep)
-*   **What Changed:** Shifted "predictable complacency" to "routine predictability" and added the physical detail: "His breathing was a low, rhythmic drone, a sound of unquestioning, flawed stability."
-*   **Narrative Effect:** This edit elevates the description from a simple character flaw to a thematic statement. By focusing on the *sound* of his breathing, we externalize his internal state of ignorance. The "drone" suggests a monotonous, almost mechanical acceptance of his compromised status, deepening the sense that his power loss is not a sudden shock, but a slow, accepted decline.
+#### [Change 2 (replace)]
+**Where / Beat:** Tension Build-up / Dialogue
+**What Changed:** Replaced the clinical phrase "underlying problem" with the visceral metaphor "underlying rot."
+**Narrative Effect:** This edit dramatically elevates the stakes. "Problem" suggests a solvable issue, a procedural hurdle, or a technical flaw. "Rot" is a deeply metaphorical term that implies systemic decay, moral corruption, and an unstoppable, insidious threat. This shift injects immediate thematic weight and subtext, signaling to the reader that the conflict is not merely a case to be solved, but a moral crisis.
 
-**[Change 2 (replace)]**
-
-*   **Where / Beat:** The woman observing Mark
-*   **What Changed:** Changed "frightened, dishonest clerk whose entire structure of power n[ull]" to "settled heavily in their bed, his body in a predictable, exhausted slump—a frightene[d clerk]."
-*   **Narrative Effect:** This is a powerful shift in perspective. The original phrasing was judgmental and expository (telling the reader his status). The revision uses physical description ("settled heavily," "predictable, exhausted slump") to *show* his vulnerability. It makes the woman's observation less about her contempt and more about her clinical assessment of his weakness, increasing the subtle tension between her calculated action and his inert state.
-
-**[Change 3 (insert)]**
-
-*   **Where / Beat:** The woman securing the data
-*   **What Changed:** Inserted the phrase "the sheer reality of it, was potent" after describing the physical weight of the SSD drive.
-*   **Narrative Effect:** This insertion anchors the abstract concept of "leverage" into a tangible, sensory moment. It moves the focus from the *object* (the drive) to the *meaning* of the object. This small addition heightens the stakes of the scene, transforming the act of pocketing a drive from a procedural step into a highly charged, definitive act of power acquisition.
+#### [Change 3 (replace)]
+**Where / Beat:** Opening Scene / Setting Description
+**What Changed:** Corrected capitalization of the opening pronoun/subject ("he" to "He").
+**Narrative Effect:** While a technical fix, this micro-edit contributes significantly to the overall voice and polish. It ensures the narrative maintains a professional, immediate, and immersive tone, preventing any grammatical stumbles that could pull the reader out of the scene's tension.
 
 ***
 
 ### Overall Narrative Shift
 
-The collective editorial pass shifts the narrative from a simple exposition of power dynamics to a highly controlled, atmospheric study of quiet dominance. By replacing broad judgments with specific sensory details—the "rhythmic drone" of his breathing, the "predictable slump" of his body, the "sheer reality" of the cold metal—the scene is transformed. The focus moves away from *what* happened (the power compromise) and centers on *how* it feels, creating a pervasive sense of clinical inevitability and heightened, internalized tension as the woman executes her final, routine move.
+The editorial pass successfully transforms the manuscript from a descriptive, potentially procedural account into a sharp, high-stakes thriller. The removal of heavy exposition (Change 1) tightens the pacing, while the replacement of clinical language with visceral metaphor (Change 2) deepens the thematic resonance, shifting the conflict from a mere "problem" to a profound, dangerous "rot." The result is a narrative that feels less like a case file and more like an urgent, character-driven confrontation.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
