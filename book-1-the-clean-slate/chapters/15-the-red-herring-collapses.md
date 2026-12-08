@@ -53,12 +53,6 @@ Her fingers, which had spent fifteen years filing clinical governance records an
 
 Thunk.
 
-The lock gave way. The heavy internal bolt retracted with a thick, mechanical sigh. Gemma paused, not reaching for the safe door, but simply resting her hand on the cool, industrial steel. The safe was open, a black, gaping mouth waiting to reveal not just Mark’s hidden assets, but the subtle, dark threads that tied the suburban perfection of The Wickets to the chaotic, money-laundering infrastructure of the wider West Midlands.
-
-of a millimeter, listening past the roar of the sirens and the hum of the suburban night. The metal groaned softly under the strain, a small, defeated sound.
-
-Thunk.
-
 The lock gave way. The heavy internal bolt retracted with a thick, mechanical sigh. Gemma paused, not reaching for the safe door, but simply resting her hand on the cool, industrial steel. The safe was open, a black, gaping mouth waiting to reveal not just Mark’s hidden assets, but the subtle, dark threads that tied the suburban perfection of The Wickets to the chaotic, money-laundering infrastructure of the wider West Midlands. The scent of old metal and dust, dormant for years, rose out to meet her, sharp and cold, like a sudden draught in the musty study.
 
 Gemma swung the insulated steel door open.
@@ -129,10 +123,6 @@ Vance didn't flinch. He merely stood there, exposed, the careful façade of the 
 
 Gemma watched, the canvas bag heavy against her side, feeling the sudden, terrifying shift from the methodical certainty of the ledger to the brutal reality of the street. The red herring—the quiet, respectable life of the suburban elite—had just been ripped open, and the rotten, systemic truth was spilling out onto the wet pavement.
 
-The carefully constructed façade of the privileged physician shattered by the relentless, quiet sweep of procedural law. He looked less like a criminal and more like a man whose entire, insulated world had been dismantled in a single, brutal, wet afternoon.
-
-Gemma watched, the canvas bag heavy against her side, feeling the sudden, terrifying shift from the methodical certainty of the ledger to the brutal reality of the street. The red herring—the quiet, respectable life of the suburban elite—had just been ripped open, and the rotten, systemic truth was spilling out onto the wet pavement.
-
 Behind Vance, in the damp, limestone hallway of Number 12 Wayside Drive, his wife—Lady Victoria—was screaming. It was a high, aristocratic, hysterical shriek that didn't sound like grief, but like a siege. It echoed off the wet, polished stone walls and the manicured rhododendrons.
 
 “Take your hands off him! Do you know who his grandfather was? I am calling the Chief Constable! I am calling our Member of Parliament!”
@@ -191,7 +181,7 @@ Gemma watched the backs of the police van, a hulking slab of institutional grey 
 
 Her AuDHD brain processed the scene in a cold, terrifying second. The red herring had collapsed.
 
-Croft was arresting the wrong man. She was charging down a blind alley, paved with suburban arrogance and the seductive lie of surface forensics, completely blind to the fact that Arthur Cross had scrubbed the floor with Solv-Strip Forty, that Cross was already rotting in the Minworth canal basin, and that the real architect of the supply chain sat comfortably in a corporate park in Coleshill, managing the flow of dirty money.
+Croft was arresting the wrong man. She was charging down a blind alley, paved with suburban arrogance and the seductive lie of surface forensics, completely blind to the fact that Arthur Cross had scrubbed the floor with Solv-Strip Forty, that Cross had likely disposed of the body in the Minworth canal basin, and that the real architect of the supply chain sat comfortably in a corporate park in Coleshill, managing the flow of dirty money.
 
 The air tasted of damp concrete and the faint, metallic tang of the Birmingham industrial runoff from the Ring Road. The rain had stopped, leaving the cobbled lane slick and black, reflecting the harsh, sodium-yellow glare of the nearest streetlamp.
 
@@ -213,7 +203,7 @@ Croft stared at her, her breath hitched slightly in her throat, a faint sound of
 
 Gemma paused, letting the question hang, perfectly balanced. She didn't fidget. Her gaze, hyper-focused and relentless, was fixed on the subtle twitch in Croft’s left shoulder, a barely perceptible tremor that betrayed the sudden, unwelcome intrusion of doubt.
 
-“Because while your team was bagging DNA on Church Lane—while you were focused on the peripheral evidence, the obvious, the clean narratives—the real killer was put into the boot of his own Mercedes and driven into the Minworth canal basin,” Gemma whispered, the statement a clean, surgical cut.
+“Because while your team was bagging DNA on Church Lane—while you were focused on the peripheral evidence, the obvious, the clean narratives—I strongly suspect the disposal involved the boot of a Mercedes, driven into the Minworth canal basin,” Gemma whispered, the statement a clean, surgical cut.
 
 Croft’s face went rigid, the colour draining from her weathered skin. The weight of the accusation, the sheer audacity of it, crashed against her professional skepticism. “What?”
 

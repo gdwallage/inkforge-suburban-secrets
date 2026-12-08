@@ -7,7 +7,7 @@ title: Continuity, Ground Rules & Secrets Audit — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
 open_actions: 6
-completed_actions: 3
+completed_actions: 4
 chapters_reviewed:
 - 01-the-running-balance
 - 06-the-fall-at-wayside-drive
@@ -16,19 +16,19 @@ chapters_reviewed:
 - 19-the-airport-intercept
 - 23-the-laptop-breakthrough
 has_markup: true
-updated_at: '2026-12-08T07:54:13.230754+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/14-the-partner-s-escrow.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/14-the-partner-s-escrow-continuity-audit.diff.json
+updated_at: '2026-12-08T07:55:02.762635+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/15-the-red-herring-collapses.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/15-the-red-herring-collapses-continuity-audit.diff.json
 applied: true
 quality_score: 94
 quality_score_before: 94
-added_words: 133
-removed_words: 64
+added_words: 14
+removed_words: 208
 ---
 
 # Editor Report: Continuity, Ground Rules & Secrets Audit
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 6 (3 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 6 (4 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -168,3 +168,40 @@ Research vectors confirm that white-collar and domestic killers/embezzlers do no
 - [ ] `21-the-grateful-partner`: Upgrade Gemma's Executive Managing Director package from £3,000/month (£36k/yr) to **£12,000/month (£144k/yr) Isle of Man retainer + 15% clinic equity** (`21-the-grateful-partner` & `24-the-awakening`), giving her genuine financial sovereignty over Mark.
 - [ ] `23-the-laptop-breakthrough`: Calibrate the 72 nominee shell companies on `LEX-01` (18.2 GB SQLite ledger) to **£8.4M+ in annualised West Midlands laundering** and Mark's personal skim from `.lumina_media_escrow` (Chloe Bennett & talent royalties) to **£380,000+**.
 <!-- /CHAPTER:stakes-motivator-calibration -->
+
+<!-- CHAPTER:15-the-red-herring-collapses -->
+### The Red Herring Collapses (`15-the-red-herring-collapses`)
+*Score:* 94 -> 94/100 · *Markup:* +14 / -208 words (7 passages) · *Status:* Applied · *Updated:* 2026-12-08 07:55 UTC
+
+Processed Editor Action:
+- [x] `15-the-red-herring-collapses`: Adjust Gemma's claim to Croft that Cross is *"already rotting in the Minworth canal basin"* so it reads as assumption/hearsay rather than confirmed fact.
+
+#### Narrative Effect of Markup
+## Narrative Effect of the Markup
+
+### [Change 1 (delete)]
+**Where / Beat:** Safe opening / Initial discovery
+**What Changed:** Extensive descriptive passage detailing the safe's contents, the "subtle, dark threads," and the connection between suburban life and money-laundering infrastructure.
+**Narrative Effect:** This deletion significantly increases the pacing. The original passage was highly expository, slowing the moment down to establish thematic scope. By removing it, the narrative moves immediately from the physical action (opening the safe) to the internal conflict, making the discovery feel more sudden and impactful rather than pre-explained.
+
+### [Change 2 (delete)]
+**Where / Beat:** Physician's downfall / Transition to street reality
+**What Changed:** A passage that explicitly states the shift from "methodical certainty of the ledger" to the "brutal reality of the street," and explicitly names the plot device ("The red herring").
+**Narrative Effect:** This removes a moment of authorial telling. Instead of having the narrator explicitly announce that the initial investigation was a red herring, the reader is forced to *feel* the collapse of the initial theory through the subsequent action. This makes the thematic shift feel organic and less like a summary.
+
+### [Change 3 (replace)]
+**Where / Beat:** Croft's realization / The blind alley
+**What Changed:** Changed the definitive statement ("Cross was already rotting in the Minworth canal basin") to a statement of probability ("Cross had likely disposed of the body in the Minworth canal basin").
+**Narrative Effect:** This subtle change introduces necessary ambiguity. By replacing certainty with probability, the narrative maintains the investigative tension. It prevents the story from prematurely confirming a theory, keeping the stakes high and the mystery alive.
+
+### [Change 4 (replace)]
+**Where / Beat:** Gemma's statement / The canal basin
+**What Changed:** Changed Gemma's statement from a definitive accusation ("the real killer was put into the boot...") to a professional hypothesis ("I strongly suspect the disposal involved the boot...").
+**Narrative Effect:** This refines Gemma's voice. It shifts her from making a dramatic, absolute pronouncement to offering a measured, expert hypothesis. This grounds her character firmly in the role of a methodical investigator, adding credibility and professional detachment to her claims.
+
+***
+
+### Overall Narrative Shift
+
+The overall effect of these edits is to transform the narrative from a heavily expository, declarative piece into a tighter, more procedural thriller. By removing heavy thematic setup (Changes 1 and 2) and softening definitive pronouncements into professional hypotheses (Changes 3 and 4), the story gains speed and nuance. The tension shifts from "The truth is X" to "We need to prove that the truth *might* be X," making the collapse of the red herring feel less like a plot reveal and more like a professional, measured deduction.
+<!-- /CHAPTER:15-the-red-herring-collapses -->
