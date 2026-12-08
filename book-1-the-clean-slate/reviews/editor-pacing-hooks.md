@@ -10,7 +10,7 @@ open_actions: 0
 completed_actions: 0
 chapters_reviewed: []
 has_markup: false
-updated_at: '2026-12-08T01:50:24.666160+00:00'
+updated_at: '2026-12-08T01:50:53.977584+00:00'
 ---
 
 # Editor Report: Pacing, Tension & Scene Hooks
@@ -28,3 +28,19 @@ updated_at: '2026-12-08T01:50:24.666160+00:00'
 - **DI Karen Croft:** Preserve Croft's Black Country grit, scuffed Chelsea boots, Lloyd House car park confrontation (Ch 17), and **Gate 54 airport intercept** (Ch 19).
 - **Chapter 23 Cyber-Heist & Book 2 Launchpad:** Preserve sleeping Mark's **Touch ID**, timed **2FA push**, **18.2 GB SQLite clone onto LEX-01**, plus **Chloe Bennett**, **Marcus Trent**, and **`.lumina_media_escrow`** seeding for *Camera Shy*.
 <!-- /CHAPTER:book-wide-strengths -->
+
+<!-- CHAPTER:rewind-character-outcomes -->
+### Character States: BEFORE → AFTER & Emotional Outcomes (Rewind Verified)
+*Source:* Independent Rewind Audit · *Updated:* 2026-12-08 01:50 UTC
+
+| Character | BEFORE (Ch. 1–2 Baseline) | Pathway | AFTER (Ch. 24 State & Outcome) |
+| :--- | :--- | :--- | :--- |
+| **Gemma Lewis** | Trapped in 8-year dorsal-vagal domestic freeze; shapeless grey cotton; policed allowance | Emerald silk bodysuit grounding; FP10 audit; allies w/ Maria & Artie; quartz island step-back (Ch. 22); clones MacBook (Ch. 23) | **Sovereign Strategist:** Executive MD (£3,000/mo retainer), holding 18.2 GB `LEX-01` leverage; emotionally awake |
+| **Mark Davies** | Controlling Little Aston financier running Hollis's shells & burner | Arrogant over Digbeth arson & Cross's arrest; oblivious to Artie picking safe & Gemma cloning MacBook | **Exposed Clerk:** Sleeping upstairs unaware he lost leverage, ledger & domestic power |
+| **DI Karen Croft** | Cynical Black Country detective chasing straight-line DNA & airport manifests | Pivots when Gemma breaks Vance red herring (Ch. 15); arrests Cross at Gate 54 (Ch. 19); crosses boundary (Ch. 20) | **Vindicated & Magnetized:** Secures 20-yr murder indictment; pivots sights onto Mark & Gemma |
+| **Dr. Julian Vance** | Aristocratic GP paralysed by *Sanctuary* shame; skimming temazepam & FP10s | Confesses (Ch. 10); arrested (Ch. 15); saved when Gemma burns negatives (Ch. 18) & clears him (Ch. 19) | **Grateful Subordinate:** Cleared & blackmail-free; signs over Executive MD authority to Gemma |
+| **Maria Campbell** | Invisible *Sparkle & Shine* cleaner | Uses master keys & cleaner invisibility to crack Sterling's locker (Ch. 3–4) & UV-swab *Solv-Strip Forty* (Ch. 13) | **Trusted Intelligence Partner:** Elevated to Gemma's equal strategic confidante |
+| **Artie Pendelton** | Isolated widower in No. 7 keeping nocturnal logs | Shares street log (Ch. 9), machines 3-micron lockpicks (Ch. 12/14), guards encrypted drives | **Dignified Sentinel:** Seen without judgment; sovereign sherry-and-tea salute across the close |
+| **Arthur Cross** | Nervous embezzling surveyor | Murders Sterling with tyre lever; scrubs pantry; survives canal ambush, caught in damp trousers at Gate 54 | **Broken Prisoner:** Confesses on video; 20 years minimum, no bail |
+| **Chloe Bennett** | Exhausted 27-yr-old nurse trapped by Lumina Studios contract | Panic alerts Gemma in dispensary; NMC file extracted (Ch. 18); royalty theft uncovered (Ch. 23) | **Protected Survivor:** File in Gemma's hands, clinic role shielded; launches *Book 2: Camera Shy* |
+<!-- /CHAPTER:rewind-character-outcomes -->

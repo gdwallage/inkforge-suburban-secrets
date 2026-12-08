@@ -6,7 +6,7 @@ style_label: Continuity, Ground Rules & Secrets Audit
 title: Continuity, Ground Rules & Secrets Audit — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 9
+open_actions: 10
 completed_actions: 0
 chapters_reviewed:
 - 01-the-running-balance
@@ -16,12 +16,12 @@ chapters_reviewed:
 - 19-the-airport-intercept
 - 23-the-laptop-breakthrough
 has_markup: false
-updated_at: '2026-12-08T01:50:24.666160+00:00'
+updated_at: '2026-12-08T01:50:53.977584+00:00'
 ---
 
 # Editor Report: Continuity, Ground Rules & Secrets Audit
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 9 (0 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 10 (0 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -59,3 +59,18 @@ Chapter 1 shows signs of two different draft versions being stitched together, c
 
 - [ ] `23-the-laptop-breakthrough`: Resolve marital status inconsistency — Croft repeatedly calls Gemma **"Mrs. Lewis"** while Mark Davies is called **"her fiancé"** throughout, yet Chapter 23 closes with *"Her marriage was over"*. If Gemma kept her surname from an earlier marriage (explaining Leo, Daisy, and "Mrs. Lewis") while engaged to Mark, change *"Her marriage was over"* to *"Her domestic cage—her engagement, her lie—was over"* (or make them consistently married throughout).
 <!-- /CHAPTER:23-the-laptop-breakthrough -->
+
+<!-- CHAPTER:rewind-audit-architecture -->
+### Rewind Audit (Ch. 24 → Ch. 1): Last-Possible-Moment Architecture & Police Boundaries
+*Source:* Independent Rewind Audit · *Updated:* 2026-12-08 01:50 UTC
+
+- **Two Intertwined Solves:**
+  1. **Murder / Escrow Solve (Ch. 19):** Arthur Cross arrested at Gate 54, Birmingham International in canal-damp trousers; confesses on BWV to bludgeoning Sterling with the hexagonal tyre lever.
+  2. **Domestic / Syndicate Solve (Ch. 23–24):** Solvable *only* at the last possible moment in Ch. 23 via sleeping Mark's Touch ID + iPhone 2FA push to clone the 18.2 GB SQLite database onto `LEX-01` and expose `.lumina_media_escrow`.
+- **Why DI Croft Could Not Solve It First (Ground Rules / Knowledge Asymmetry):**
+  - *Surface Forensics Red Herring:* Vance's epithelial DNA on Sterling's knocker + £3,000 + blackmail motive meet PACE/CPS thresholds for arresting Vance (Ch. 15).
+  - *Institutional Blind Spots:* Police look for living bodies and Marbella manifests, missing Maria's UV sweep (*Solv-Strip Forty*) and Artie's nocturnal log.
+  - *Predictive Error Auditing & MacBook Warrant:* Only Gemma refuses to dismiss missing FP10s as clerical noise, and police lack probable cause for Mark's encrypted MacBook.
+
+- [ ] `01-the-running-balance`: Strip the Ch. 1 plating-room orphan passage where Cross lectures Gemma & Maria that *"Mark Davies will get away with everything"* and names Hollis's Digbeth vape shops (spoils the slow-burn mystery of Ch. 2–14).
+<!-- /CHAPTER:rewind-audit-architecture -->
