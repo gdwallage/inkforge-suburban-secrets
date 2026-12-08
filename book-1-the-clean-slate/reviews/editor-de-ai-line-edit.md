@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 47
-completed_actions: 16
+open_actions: 46
+completed_actions: 17
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:32:18.482140+00:00'
+updated_at: '2026-12-08T16:33:00.795499+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 89
-removed_words: 90
+added_words: 383
+removed_words: 8
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 48 (15 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 47 (16 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -94,7 +94,7 @@ The transition from the end of Chapter 22 (Gemma walks upstairs) to the start of
 - [x] **Tone Adjustment:** Reduce the dramatic, poetic language in the opening and closing sections. Shift the internal voice from 'sovereign strategist' to 'hyper-efficient, highly precise analyst.'
 - [x] **Pacing Tightening:** Condense the initial description of the room and Mark's state. The focus must quickly shift from the ambiance to the *device*.
 - [x] **Word Choice Refinement:** Replace high-stakes, general vocabulary (e.g., "torrent," "crystalline," "sovereign") with precise, clinical, and understated language that suits Gemma's professional persona.
-- [ ] **Mark's State:** When Mark is asleep, emphasize the *routine* and *predictability* of his state (the snoring, the slump) rather than just the depth of his unconsciousness. This reinforces the idea that his life is a predictable, flawed system.
+- [x] **Mark's State:** When Mark is asleep, emphasize the *routine* and *predictability* of his state (the snoring, the slump) rather than just the depth of his unconsciousness. This reinforces the idea that his life is a predictable, flawed system.
 
 ***
 
@@ -2397,69 +2397,39 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +89 / -90 words (15 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:32 UTC
+*Score:* 100 -> 100/100 · *Markup:* +383 / -8 words (14 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:33 UTC
 
 Processed Editor Action:
-- [x] **Word Choice Refinement:** Replace high-stakes, general vocabulary (e.g., "torrent," "crystalline," "sovereign") with precise, clinical, and understated language that suits Gemma's professional persona.
+- [x] **Mark's State:** When Mark is asleep, emphasize the *routine* and *predictability* of his state (the snoring, the slump) rather than just the depth of his unconsciousness. This reinforces the idea that his life is a predictable, flawed system.
 
 #### Narrative Effect of Markup
+***
+
 ### Narrative Effect of the Markup
 
-#### [Change 1]
-**Where / Beat:** Initial scene description (Gemma in the apartment)
-**What Changed:** Replaced "moulding" with "conforming" and "weightless tension" with "measured tension."
-**Narrative Effect:** This subtle shift moves the description away from pure sensuality and toward controlled precision. The language becomes less about eroticism and more about the physical manifestation of her internal, highly regulated state. It grounds the intimacy in technical control.
+**[Change 1 (replace)]**
 
-#### [Change 2]
-**Where / Beat:** Internal monologue/Setting the scene (Tea mug)
-**What Changed:** Replaced "snapped into frictionless, highly precise energy" with "shifted into a state of frictionless, high-precision focus," and changed "hot" to "warm."
-**Narrative Effect:** The change from "snapped" to "shifted" is crucial; it emphasizes agency. Her transformation is not a sudden, violent reaction, but a deliberate, controlled transition. Changing "hot" to "warm" also reinforces this control, suggesting steady, grounding energy rather than volatile intensity.
+*   **Where / Beat:** Mark's state (while asleep)
+*   **What Changed:** Shifted "predictable complacency" to "routine predictability" and added the physical detail: "His breathing was a low, rhythmic drone, a sound of unquestioning, flawed stability."
+*   **Narrative Effect:** This edit elevates the description from a simple character flaw to a thematic statement. By focusing on the *sound* of his breathing, we externalize his internal state of ignorance. The "drone" suggests a monotonous, almost mechanical acceptance of his compromised status, deepening the sense that his power loss is not a sudden shock, but a slow, accepted decline.
 
-#### [Change 3]
-**Where / Beat:** Internal reflection (Mark’s status)
-**What Changed:** Replaced "Mark’s surname" with "his validation."
-**Narrative Effect:** This elevates the conflict from a minor social slight (a name) to a deep psychological wound. The narrative is now about Gemma’s required self-sovereignty, making the breakup a definitive act of psychological independence rather than just a bureaucratic separation.
+**[Change 2 (replace)]**
 
-#### [Change 4]
-**Where / Beat:** Internal reflection (The breakup)
-**What Changed:** Replaced "quiet, surgical finality" with "quiet, procedural finality."
-**Narrative Effect:** This reinforces the core theme of the narrative: everything is governed by systems. By using "procedural," the breakup is framed not as a messy, emotional confrontation, but as a cold, inevitable administrative termination, aligning perfectly with her hyper-analytical mindset.
+*   **Where / Beat:** The woman observing Mark
+*   **What Changed:** Changed "frightened, dishonest clerk whose entire structure of power n[ull]" to "settled heavily in their bed, his body in a predictable, exhausted slump—a frightene[d clerk]."
+*   **Narrative Effect:** This is a powerful shift in perspective. The original phrasing was judgmental and expository (telling the reader his status). The revision uses physical description ("settled heavily," "predictable, exhausted slump") to *show* his vulnerability. It makes the woman's observation less about her contempt and more about her clinical assessment of his weakness, increasing the subtle tension between her calculated action and his inert state.
 
-#### [Change 5]
-**Where / Beat:** Internal reflection (The suburban life)
-**What Changed:** Replaced "structural fallacy" with "structural miscalculation."
-**Narrative Effect:** This makes the failure more personal and operational. A "fallacy" is a logical error in belief; a "miscalculation" is an error in judgment or execution. This change grounds the failure in her own analytical capacity, suggesting she miscalculated the variables of her own life, rather than simply being fooled by a flawed concept.
+**[Change 3 (insert)]**
 
-#### [Change 6]
-**Where / Beat:** Transition to action (The mug on the island)
-**What Changed:** Clarified the transition from internal thought to action by explicitly stating, "Now came the execution phase. She ne[xt step]."
-**Narrative Effect:** This tightens the pacing. It moves the scene from a moment of internal contemplation to a concrete, immediate moment of action, increasing the sense of momentum and urgency leading into the next beat.
-
-#### [Change 7]
-**Where / Beat:** Post-call reflection (The phone)
-**What Changed:** Replaced "crystalline logic" with "precise logic," and changed "dense" to "heavy."
-**Narrative Effect:** This de-romanticizes her intellectual process. "Crystalline" suggests perfect, beautiful clarity; "precise" suggests functional, dangerous utility. Furthermore, changing the silence from "dense" to "heavy" adds a palpable, physical weight to the tension, making the potential threat feel more immediate and oppressive.
-
-#### [Change 8]
-**Where / Beat:** Travel sequence (Leaving the suburb)
-**What Changed:** Replaced "significant operational displacement" with "stark change in environment."
-**Narrative Effect:** This grounds the character in a relatable, physical reality. The original phrase was highly jargon-heavy, suggesting an internal mission briefing. The revision makes the transition feel like a visceral, observable journey, connecting her internal state to the external, deteriorating landscape.
-
-#### [Change 9]
-**Where / Beat:** Meeting Croft (Intellectual sparring)
-**What Changed:** (No substantive change provided in the text, but the language itself is highly refined.)
-**Narrative Effect:** The existing phrasing—"architecture of the mind"—is highly effective. It immediately establishes her as an intellectual peer to Croft, ensuring the dynamic is one of mutual, volatile respect rather than a simple superior/subordinate relationship.
-
-#### [Change 10]
-**Where / Beat:** Internal reflection (The nature of the case)
-**What Changed:** Replaced "systemic infection" with "deep institutional failure."
-**Narrative Effect:** This reinforces the theme of cold, systemic precision. "Infection" suggests a chaotic, biological spread; "institutional failure" suggests a controlled, bureaucratic breakdown. This keeps the focus on the structural flaw of the system, aligning with her analytical, rather than emotional, response to the crime.
+*   **Where / Beat:** The woman securing the data
+*   **What Changed:** Inserted the phrase "the sheer reality of it, was potent" after describing the physical weight of the SSD drive.
+*   **Narrative Effect:** This insertion anchors the abstract concept of "leverage" into a tangible, sensory moment. It moves the focus from the *object* (the drive) to the *meaning* of the object. This small addition heightens the stakes of the scene, transforming the act of pocketing a drive from a procedural step into a highly charged, definitive act of power acquisition.
 
 ***
 
 ### Overall Narrative Shift
 
-The cumulative effect of these editorial refinements is a decisive shift in the narrative voice, moving it from one tinged with sensual introspection to one dominated by clinical, systemic precision. The ghostwriter has successfully stripped away emotional excess and romanticized language ("moulding," "crystalline," "infection") in favor of vocabulary that emphasizes control, structure, and cold calculation ("conforming," "measured," "procedural," "institutional"). This change elevates the protagonist from a complex, emotionally charged character to a highly disciplined, analytical force, making her internal life mirror the bureaucratic, procedural nature of the crimes she investigates.
+The collective editorial pass shifts the narrative from a simple exposition of power dynamics to a highly controlled, atmospheric study of quiet dominance. By replacing broad judgments with specific sensory details—the "rhythmic drone" of his breathing, the "predictable slump" of his body, the "sheer reality" of the cold metal—the scene is transformed. The focus moves away from *what* happened (the power compromise) and centers on *how* it feels, creating a pervasive sense of clinical inevitability and heightened, internalized tension as the woman executes her final, routine move.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->

@@ -39,7 +39,7 @@ She looked up at the ceiling.
 
 Directly overhead, in the master bedroom on the first floor, Mark Davies was sleeping.
 
-He was sleeping with the predictable complacency of a man whose structural power had been compromised. He was entirely blind to the reality that the woman who had managed his domestic life for eight years had successfully dismantled his financial leverage, secured the data in her pocket, and neutralized his status within the household.
+He was slumped in the routine predictability of a man whose entire structure of power had been compromised. His breathing was a low, rhythmic drone, a sound of unquestioning, flawed stability. He was entirely blind to the reality that the woman who had managed his domestic life for eight years had successfully dismantled his financial leverage, secured the data in her pocket, and neutralized his status within the household.
 
 Her marriage was functionally terminated.
 
@@ -97,7 +97,19 @@ The data in the LEX-01 drive was not just financial; it was behavioural. It deta
 
 She found the number, a private, almost forgotten contact saved under a cryptic alias that matched the intensity of her memory: ‘Croft, K.’ She held the phone away from her ear, breathing shallowly, letting the scent of pine and smoke ground her before she made the call. The phone rang exactly three times—a deliberate, calculated gauntlet—before a deep, gravelly sound answered. It was the sound of a heavy-duty engine idling, of someone who had spent too many hours standing on hard concrete, of Black Country authority distilled into a single sound. "Croft. What is it?" she said, her own voice sounding sharper, drier than usual, honed by months of silent, domestic appeasement. There was a pregnant pause on the other end, long enough to allow the sheer scale of the risk to settle in the dead morning air.
 
-he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield. She slipped the heavy aluminium SSD drive into the pocket of her robe, her fingers wrapping around the cold metal. The physical weight of the data was potent. She looked down at Mark Davies sleeping in their bed—a frightened, dishonest clerk whose entire structure of power now rested inside the drive in her robe pocket. Gemma turned silently on her bare feet, slipped through the bedroom door into the upstairs hallway, and walked toward the kitchen. The cool tile floor was a stark counterpoint to the sudden, internal heat of her resolve. Her domestic cage—her engagement, her lie—was over.
+he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield. She slipped the heavy aluminium SSD drive into the pocket of her robe, her fingers wrapping around the cold metal. The physical weight of the data was potent. She looked down at Mark Davies, settled heavily in their bed, his body in a predictable, exhausted slump—a frightened, dishonest clerk whose entire structure of power now rested inside the drive in her robe pocket. Gemma turned silently on her bare feet, slipped through the bedroom door into the upstairs hallway, and walked toward the kitchen. The cool tile floor was a stark counterpoint to the sudden, internal heat of her resolve. Her domestic cage—her engagement, her lie—was over.
+
+And the real game was about to begin.
+
+he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield.
+
+She slipped the heavy aluminium SSD drive into the pocket of her robe, her fingers wrapping around the cold metal. The physical weight of the data, the sheer reality of it, was potent.
+
+She looked down at Mark Davies. He was slumped heavily in the centre of the bed, already deep in the predictable rhythm of his sleep—a low, rumbling snore that was as routine as the morning commute. He looked small, pathetic, and utterly defenseless—a frightened, dishonest little clerk whose entire structure of power now rested inside the aluminium drive in her robe pocket.
+
+Gemma turned silently on her bare feet, slipped through the bedroom door into the upstairs hallway, and walked toward the kitchen. The cool tile floor was a stark counterpoint to the sudden, internal heat of her resolve.
+
+Her domestic cage—her engagement, her lie—was over.
 
 And the real game was about to begin.
 
@@ -128,6 +140,18 @@ The shift in suburban pleasantries was immediate and absolute. It wasn't an emot
 She drew a breath, allowing her own clear logic to process the shift. This wasn't just a case; it was a deep institutional failure, and Croft, like her, was not accepting the comfortable, self-satisfied narrative of the English commuter belt. The small, functional office, smelling of paperwork and stale coffee, felt suddenly dense. Croft leaned closer, her posture shifting from authoritative officer to conspiratorial equal. The scent of black coffee and menthol—the odour of the industrial city—was a stark contrast to the lavender and scented candle smoke of the Wickets.
 
 "The architects of these things," Croft continued, her voice dropping to a low, gravelly register that was utterly captivating, "they rely on people like you, Gemma. They rely on the people who spot the gaps, the procedural blind spots, the things that don't fit neatly into the story of 'everything being fine.'" Her gaze lingered on Gemma, a deep, assessing look that felt less like an interview and more like a careful, intimate inventory. It wasn't just curiosity; it was recognition—the grudging, professional acknowledgment of a rival intelligence, a proper partner in the dark.
+
+he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs, a secret armour. The tight, expensive fabric felt like a shield.
+
+She slipped the heavy aluminium SSD drive into the pocket of her robe, her fingers wrapping around the cold metal. The physical weight of the data, the sheer reality of it, was potent.
+
+She looked down at Mark Davies, whose breathing was a predictable, rhythmic sigh, his body slumped into the mattress in a familiar, exhausted posture. He looked small, pathetic, and utterly defenseless—a frightened, dishonest little clerk whose entire structure of power now rested inside the aluminium drive in her robe pocket. He wasn't a kingpin; he was just a highly leveraged accessory, terrified into subservience.
+
+Gemma turned silently on her bare feet, slipped through the bedroom door into the upstairs hallway, and walked toward the kitchen. The cool tile floor was a stark counterpoint to the sudden, internal heat of her resolve.
+
+Her domestic cage—her engagement, her lie—was over.
+
+And the real game was about to begin.
 
 Gemma felt the familiar spike of focus, the analytical response triggered by an environment that matched her own internal framework. Her need to identify the pattern, to correct the systemic failure, had found a highly defined operational vector. The alignment of her mind with Croft’s was precise and deliberate.
 
