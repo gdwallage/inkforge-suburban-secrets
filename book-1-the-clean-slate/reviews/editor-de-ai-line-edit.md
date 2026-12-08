@@ -6,7 +6,7 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 45
+open_actions: 49
 completed_actions: 10
 chapters_reviewed:
 - 23-the-laptop-breakthrough
@@ -24,20 +24,21 @@ chapters_reviewed:
 - 18-the-office-search
 - 19-the-airport-intercept
 - 21-the-grateful-partner
+- 22-the-mask-slips-at-home
 has_markup: true
-updated_at: '2026-12-08T09:21:54.241163+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/21-the-grateful-partner.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/21-the-grateful-partner-de-ai-line-edit.diff.json
+updated_at: '2026-12-08T09:23:11.500295+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/22-the-mask-slips-at-home.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/22-the-mask-slips-at-home-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
-quality_score_before: 100
-added_words: 50
-removed_words: 184
+quality_score_before: 94
+added_words: 42
+removed_words: 230
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 45 (10 done) · **Chapters Reviewed:** 15
+**Status:** Open Actions · **Open Actions:** 49 (10 done) · **Chapters Reviewed:** 16
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -1931,3 +1932,208 @@ The statement settled over the quiet room like a sudden, dense fog. It was a dec
 
 The collective edits move the narrative away from overly ornate, dramatic, or clinical prose toward a voice that is more grounded, deliberate, and psychologically focused. The changes consistently refine the language to emphasize *control* and *intentionality*. Gemma's actions are consistently framed not as dramatic outbursts, but as calculated, intellectual maneuvers. This shift increases the tension by making the power struggle feel less like a grand confrontation and more like a highly sophisticated, chillingly controlled negotiation between two deeply strategic minds.
 <!-- /CHAPTER:21-the-grateful-partner -->
+
+<!-- CHAPTER:22-the-mask-slips-at-home -->
+### The Mask Slips at Home (`22-the-mask-slips-at-home`)
+*Score:* 94 -> 100/100 · *Markup:* +42 / -230 words (26 passages) · *Status:* Applied · *Updated:* 2026-12-08 09:23 UTC
+
+- [ ] **Developmental Note (Pacing/Tone):** The scene is structurally strong, moving from quiet observation to a decisive confrontation. However, the descriptive language is frequently inflated, leaning into dramatic literary clichés ("suffocating, artificial perfection," "polished obsidian," "metallic tang of desperation"). The goal should be to replace this grandiosity with precise, clinical observation, which better suits Gemma's character and the domestic noir tone.
+- [ ] **Humanizer/Sloptrim Note (Language):** Several sentences use excessive staging and abstract metaphors (e.g., "the silence that followed felt heavier than the roasting meat"). These should be tightened to be more direct and grounded in the physical reality of the expensive kitchen.
+- [ ] **Continuity Note (Integration):** The large, bracketed internal monologue section near the end is crucial for continuity (linking the current scene to the larger conspiracy). It is currently jarringly placed. It needs to be integrated or reframed as a sudden, internal flash of knowledge, rather than a dramatic aside.
+- [ ] **UK Realism Note (Sensory Detail):** Ground the descriptions of wealth more in the *feeling* of the space (the cold, the sterile perfection) rather than just the appearance of the objects.
+
+***
+
+# Chapter 22: The Mask Slips at Home
+
+Saturday evening had settled over Number 4 The Wickets with the sterile perfection of a developer’s showhome. Outside, the late November frost had glazed the cul-de-sac asphalt, making the black ice look deceptively like polished glass. Through the six-foot double-glazed bi-fold doors, the rear garden lay in a monochrome, frozen silence, the Scots pines dripping mist onto the meticulously manicured turf.
+
+Inside, the underfloor heating purred beneath the ivory porcelain tiles, keeping the ground floor at an unvarying twenty-one degrees—a temperature of absolute, calculated comfort. The scent of roasting rib of beef, caramelized shallots, and fresh rosemary drifted from the Neff double oven, mingling with the sharp, expensive citrus fragrance of high-end reed diffusers.
+
+At the Calacatta gold quartz island, Mark Davies stood, holding a chilled green bottle of Veuve Clicquot Ponsardin. He was in his weekend uniform: an unbuttoned Ralph Lauren Oxford shirt in pale pink, tailored navy stretch-cotton chinos, and clean Tod’s Gommino suede driving loafers. His dark hair was parted sharply on the left, held in place by fresh pomade; the polished steel of his Omega Seamaster glinted under the recessed LED spotlights, a perfect flash of wealth.
+
+*Pop.*
+
+The cork released with a crisp, almost polite sigh. A plume of fine white vapor curled into the warm kitchen air, accompanied by the soft, insistent hiss of golden champagne bubbling into two crystal flutes.
+
+"To the resolution of unfortunate local complications," Mark announced, his voice booming with a level of expansive, unearned triumph that felt entirely rehearsed. He slid one of the flutes across the quartz counter toward Gemma, a broad, self-satisfied grin stretching across his handsome, smooth face.
+
+Gemma stood on the opposite side of the island, holding an olive-wood spoon—a gesture of domesticity that felt out of place in the performance. She wore an ink-navy fine merino wool rollneck jumper and dark tailored trousers. Beneath the wool, the emerald plunge bodysuit was warm, holding her spine in that unyielding, sovereign alignment of deliberate posture. Her AuDHD brain, usually a chaotic tangle of administrative minutiae, was currently functioning with a crystalline, diagnostic detachment, watching Mark with the slow, careful focus of a pattern recogniser.
+
+"You seem very relieved, Mark," Gemma said softly, her voice smooth, conversational, and utterly devoid of warmth. "Considering you told me yesterday that Roger Sterling’s death had nothing to do with you."
+
+Mark chuckled—a loud, hollow sound that echoed off the polished porcelain tiles, tasting faintly of pretension and stale alcohol. He picked up his champagne, took a deep, greedy swallow, and let out a theatrical sigh of satisfaction.
+
+"Relieved for the parish, darling," he said, gesturing grandly with his glass. "Relieved for the market. When an affluent man has an accident on a private estate, people start whispering about street crime, property values dip, and the banks get jittery over commercial mortgages. That’s the risk of having assets in a high-density area like this. Now that the police have Arthur Cross under lock and key, the air is clean. It’s a proper reset."
+
+He leaned forward onto the quartz counter, resting his elbows on the stone, his eyes gleaming with a patronising confidence that suggested he was above the petty mechanisms of life, viewing them only as transactional risks.
+
+"Cross was always an unstable element, Gem. I saw it two years ago at the golf club. A surveyor who thought he could play with institutional commercial equity. He got over-leveraged, panicked over his personal tax liabilities, and did something barbaric. Tragic, of course. But economically? It clears the deadwood. HMRC hates deadwood."
+
+Gemma picked up her glass by the stem. She did not drink. She watched the tiny, frantic chains of bubbles rising through the pale gold wine, mirroring the nervous calculations running behind Mark’s pupils. She observed the way his right hand, the one not holding the glass, subtly shifted, a brief, almost imperceptible tremor in his wrist.
+
+"And his company?" Gemma asked, tilting her head, forcing him to maintain the performance. "Sterling & Cross Commercial Property?"
+
+"Liquidated by Monday noon," Mark declared proudly, puffing his chest out again. "The corporate administration papers are being filed with the High Court in Birmingham as we speak. In fact, I spent three hours on the phone this afternoon with our regional investment partners. With Sterling gone and Cross in custody, the nominee equity in the Digbeth regeneration corridor has been reorganised. It’s a brilliant opportunity for the wider pool. Good commercial acumen, that’s what it is."
+
+He took another heavy gulp of champagne, a flush of alcohol and ingrained arrogance rising into his cheeks. He seemed pleased with himself, the way a man is pleased after a successful, complicated transaction.
+
+"The thing is, the whole operation is designed for absolute compliance, Gem. Everything is logged. We have the proper FCA-regulated paperwork. My sister, Tanya, she’s been invaluable with the Companies House registration—she manages the straw director aspect, you know. We just have to keep the paperwork tidy, keep the SARs from being triggered, and keep the National Crime Agency off our back."
+
+He paused, watching her face for the slightest flicker of doubt. His confidence was momentarily absolute, but the tremor in his wrist returned, sharper this time. He subtly steered the conversation, wanting to pull her focus away from the structural weakness he had just admitted to.
+
+"Speaking of tidiness," he continued, leaning closer, his voice dropping into a conspiratorial, intimate register, the kind of tone he used when subtly manipulating a client. "Did you get a chance to check the Skoda mileage log? I left the study folder on the desk this morning—the one with the quarterly projections and the driver’s schedule."
+
+Gemma met his gaze, allowing the silence to stretch until it became taut and brittle. She did not acknowledge the vehicle, the folder, or the subtle attempt at investigative misdirection. Her mind had already classified the move: a defensive probe, a test of her attentiveness.
+
+"The folder," she replied, her tone perfectly level, "is still in the study, Mark. And I was focused on the Controlled Drugs audit tonight. The discrepancy in the temazepam batch manifest was… quite significant. Much more pressing than a mileage log, I assure you."
+
+Gemma met his gaze again.
+
+"A syndicate needs steady hands, Gemma. Men who understand compliance. Men who know how to keep their heads down when the storm hits and structure the legal debt so the FCA doesn't ask awkward questions."
+
+He tapped his own temple with his index finger, a gesture of obscene, self-satisfied vanity. "While Vance was having an emotional breakdown on Church Lane and Cross was running through the mud like a sewer rat, who do you think held the corporate line? Who do you think ensured the escrow paper was protected? The whole operation, the legal structure—it needs someone with commercial acumen, Gem. Someone who understands how the system breathes."
+
+Gemma felt the familiar, cold pressure behind her eyes—the physiological response to absorbing too much unnecessary noise. She did not react to the grand scale of his pronouncements. Her focus was narrower, sharper, pinned to the subtle shift in his posture, the faint dryness around his mouth, the way he avoided her eyes for a fraction of a second too long.
+
+"And what about the Skoda?" she asked, the question falling out with the clinical precision of a surgeon’s scalpel.
+
+Mark paused, the self-congratulatory smile faltering for the barest, most fleeting second. It was a micro-expression, a tiny tremor in the carefully constructed edifice of his composure. He recovered immediately, but the seed of doubt had been planted.
+
+"The Skoda?" he repeated, sounding genuinely puzzled, as if she were referencing a piece of obsolete inventory. "What about it? Why are you asking about the Skoda?"
+
+"The car," Gemma clarified, her voice still perfectly measured, impervious to the bait. "It was parked at the estate agent’s office on Tuesday. I noticed it was parked further up the cul-de-sac than usual. And I noted the mileage log entry was slightly blurred."
+
+He laughed then, a short, explosive sound that seemed entirely too loud for the vast, hushed kitchen. He waved a dismissive hand, the expensive cuff of his shirt flashing. "Gemma, darling, these are suburban roads, not the M6. People park wherever they’re told. It’s hardly a procedural incident. It’s probably just a local tradesman. Don’t read too much into the parking of a rental vehicle."
+
+He leaned in slightly, his tone dropping to a more conspiratorial, 'we are in this together' register. "Frankly, you’re spending too much time in the shadows, Gem. You’re trying to find a villain when we’re all just balancing the books. A syndicate needs discretion, sure, but it needs *stability*. It needs confidence. And you—you have the sharpest eye in the whole of Oakridge."
+
+He tapped his temple again, his finger now lingering on the faint indentation of a vein just beneath his skin.
+
+"The sheer, staggering delusion of the man took her breath away. He genuinely believed he was a master of the universe. He stood in their five-hundred-thousand-pound suburban kitchen, drinking thirty-pound champagne, entirely oblivious to the reality of his own existence."
+
+Gemma let the weight of the facts settle, a silent, crushing pressure behind her sternum. She met his gaze, her expression utterly serene, the mask of the dutiful wife perfectly in place.
+
+"So you saved the day, Mark?" she whispered, the words gentle, melodic, and lethally understated, like the quiet hiss of a steam kettle.
+
+"I managed the exposure, Gem," Mark replied grandly, waving his hand as if dismissing an army of minor clerks. "It’s what I do. It’s why we have the five-series in the drive. It’s why Leo is on the waiting list for the preparatory school in Four Oaks. A woman in your line of work—running flu clinics and sorting out district nurse rotas—you don't see the pressure at the commercial summit. You don't know what it takes to keep a family like ours insulated from the dirt. It requires a certain level of—of compartmentalisation."
+
+He set his glass down with a sharp clack against the white quartz island, the sound echoing unnervingly in the expensive, climate-controlled silence. He stepped around the island, the movement fluid and practiced, and reached out to put his hands on her hips.
+
+His palms were dry, slightly clammy from the champagne, the skin radiating a faint, warm slickness that felt foreign against her tailored silk blouse.
+
+"You look nice tonight," Mark murmured, his eyes dropping to the curve of her waist, a patronising, proprietary appraisal. His voice dropped into that familiar, transactional register—the tone he used when he was rewarding an obedient junior clerk with a company voucher. "Quiet. Composed. You've been very good this week, Gem. Not nagging about the overtime. Not making a fuss about the late calls."
+
+Gemma didn't move. Her body remained perfectly still under his touch—the domestic freeze she had inhabited for eight years. But tonight, the stillness was different. It wasn't paralysis. It was the still, coiled tension of a huntress watching an animal step into a steel trap, waiting for the precise moment to move.
+
+"I’ve been very observant, Mark," Gemma murmured, the confession feeling less like an admission and more like the stating of a verified fact.
+
+Mark chuckled, a dismissive, throaty sound, completely missing the razor in her voice. He leaned down, pressing his lips against the sensitive skin just below her ear.
+
+His mouth smelled of effervescent yeast, the expensive roasted beef fat from the dinner, and the cloying sweetness of the menthol mouthwash he used to mask the stale scent of office air. The touch was perfunctory, possessive, devoid of heat or passion; it was the touch of an owner checking the paintwork on an appliance, ensuring it was still gleaming and compliant.
+
+"Kids are in the den watching Paddington," Mark murmured against her throat, his hand slipping down to squeeze her hip with clumsy, utterly familiar possessiveness. "Beef has twenty minutes left on the timer. Come into the sitting room for ten minutes. Let Daddy celebrate properly."
+
+A week ago, the request would have filled Gemma with that dull, hollow ache of compliance—the silent march to the sofa or the bed, the counting of cornice cracks, the erasure of her own skin. Tonight, the touch made her skin blaze with sudden, icy disgust.
+
+Gemma did not flinch. She did not slap his hand away. The heat radiating off his wrist against her silk-thin shirt felt like a brand, hot and utterly irrelevant.
+
+She simply stepped backward.
+
+One smooth, fluid, deliberate step.
+
+Mark’s hands dropped into the empty air between them. The silence that followed felt heavy, thick with the expensive perfume of his cologne and the metallic tang of desperation.
+
+He blinked, startled. His brow furrowed in sudden, wounded irritation—the executive whose administrative assistant had just failed to bring his morning coffee.
+
+"What's the matter?" Mark asked, his voice hardening, the velvety smoothness cracking around the edges. "I thought we were celebrating. It’s a big week for the firm, Gemma. I told you I deserved a proper night out."
+
+Gemma reached up with both hands, slowly, deliberately smoothing the collar of her ink-navy merino rollneck. She didn't look at his face, but down at the perfectly knotted tie he wore beneath the casual linen shirt—a meticulous gesture of control. Her slate-hazel eyes were fixed on a point just past his shoulder, unblinking, cold, and entirely devoid of the accommodating warmth he had commanded for eight years.
+
+"I don't feel like celebrating, Mark," Gemma said softly. The words were not a plea, nor an excuse, but a statement of fact, delivered with the precision of a surgical report.
+
+Mark’s jaw clenched, the muscle twitching visibly beneath the pale skin. The pompous, expansive corporate champion vanished in half a heartbeat, replaced by the petulant, bullying husband who felt entitled to her compliance.
+
+"You don't feel like it?" Mark scoffed, folding his arms over his chest, a posture of manufactured importance. "I bust my back sixty hours a week so you can play at running a surgery that barely covers your petrol money. I navigate a corporate crisis that could have ruined us, and you can't even give me ten minutes on a Saturday night? You know, I was just looking at the old Skoda in the driveway—the mileage on it’s getting ridiculous for a car that’s barely used. Is everything alright with the finances? Are you stretching the budget, or is it just... that?"
+
+He pressed the point, a casual toss of a hypothetical expense designed to trip her up, to force her to justify her existence within his metrics of ‘proper’ family spending.
+
+Gemma allowed a breath to drift through her lungs, a controlled, almost imperceptible intake, the kind of pause she used when processing an anomalous reading on a critical lab assay. She knew the question was a distraction, a low-grade attempt to pull her back into the gravitational pull of his anxiety.
+
+"The Skoda is fine," she replied, her tone utterly flat, refusing to engage with the implied scrutiny. "It’s part of the running costs. I had a look at the budget for the month, and we are well within the allocated maintenance allowance."
+
+She paused, letting the professional cadence settle over the argument, the high-masking mechanism deploying a shield of hyper-competence.
+
+"And I’m not stretching the budget, Mark. I’m operating within the constraints of the reality we have. Which, by the way, does not involve me sitting on the sofa watching you inflate your ego."
+
+He took a step toward her, the air suddenly tightening. His face darkened, his voice pitching low, adopting that familiar, calculated intimidation that had always been the foundation of their domestic contract.
+
+"What is wrong with you lately, Gemma? You're distant. You're evasive. You walk around this house like you're doing me a favour by living here. You’re shutting down. If you’ve got postpartum depression or early menopause, you need to go see one of your doctor friends and get some hormone patches, because I’m sick of living with a ghost."
+
+The insult hung in the warm, rosemary-scented kitchen. It was the oldest weapon in his arsenal, the one that targeted her perceived fragility, her ability to perform the role of the perfect, supportive wife.
+
+A year ago, the words would have crushed her. She would have apologized, wept in the pantry, questioned her own sanity, and tried harder to be pleasant. She would have let the emotional tide wash her over.
+
+Now, Gemma looked at him, and the sheer weight of his predictable emotional collapse registered in her mind not as tragedy, but as a profound, clinical inefficiency. She felt nothing. Not sorrow. Not anger. Only a profound, cold pity for a man who did not realize his entire, painstakingly constructed empire—the comfortable, predictable suburban life—had already been dismantled while he was pouring champagne.
+
+"The timer is beeping, Mark," Gemma said, her voice dropping into a flat, icy monotone that was pure, unadulterated systemic authority. It was the same tone she had used to navigate the complex, unforgiving protocols of the NHS. It made the
+
+#### Narrative Effect of Markup
+### Editorial Pass: Narrative Effect of the Markup
+
+#### [Change 1 (replace)]
+**Where / Beat:** Establishing shot of the house/exterior setting.
+**What Changed:** Minor tightening of phrasing (e.g., "developer's showhome" instead of "property developer's showhome"; removing "six-foot" from the door description).
+**Narrative Effect:** This is a subtle refinement that streamlines the prose, removing unnecessary modifiers. It makes the opening description feel less like an informational inventory and more like a focused, immediate sensory snapshot, improving the pace without losing the atmosphere.
+
+#### [Change 2 (replace)]
+**Where / Beat:** The toast/Mark and Gemma interaction at the island.
+**What Changed:** Swapping "performa" for "performance" and changing "felt utterly out of place" to "felt jarring."
+**Narrative Effect:** This shift elevates the language from a descriptive observation to a judgment of the scene's artificiality. "Jarring" is a stronger, more active word than "out of place," immediately heightening the subtext that the domesticity they are performing is fundamentally wrong or uncomfortable.
+
+#### [Change 3 (replace)]
+**Where / Beat:** Mark's reaction/The champagne moment.
+**What Changed:** Removing the redundant phrase "a sound that tasted faintly of pretension and stale alcohol" and integrating the taste description directly into the chuckle.
+**Narrative Effect:** This tightens the sentence structure, making the description of Mark's hollow chuckle more immediate and visceral. The integrated phrasing makes the pretension feel less like an abstract quality and more like a physical, sensory component of the sound itself, increasing the density of the moment.
+
+#### [Change 4 (replace)]
+**Where / Beat:** Gemma observing Mark while drinking.
+**What Changed:** Replacing "frantic, nervous calculations" with "nervous calculations."
+**Narrative Effect:** This is a deliberate reduction of intensity. While the original emphasized panic, the edit dials back the hysteria, suggesting that Mark's underlying anxiety is a controlled, habitual trait rather than a sudden, overwhelming breakdown. This allows Gemma's observation to feel colder and more calculated, reinforcing her detached, analytical state.
+
+#### [Change 5 (delete)]
+**Where / Beat:** Dialogue/Plot exposition.
+**What Changed:** Deleting a line of exposition ("The quarterly projections and the driver’s schedule.").
+**Narrative Effect:** This is a crucial tightening of pacing. By removing this specific detail, the scene avoids becoming a business meeting and stays focused on the psychological tension between Mark and Gemma. It keeps the dialogue high-stakes and personal, rather than bureaucratic.
+
+#### [Change 6 (replace)]
+**Where / Beat:** Mark's momentary lapse in composure.
+**What Changed:** Simplifying the description of the tremor from "a micro-expression, a tiny, almost invisible tremor" to "a tiny tremor."
+**Narrative Effect:** The original description was overly clinical and self-conscious. The edit makes the moment feel more organic and less like a self-aware literary flourish. By simplifying the phrasing, the tremor lands with more sudden impact, making the seed of doubt feel more real and less like a dramatic setup.
+
+#### [Change 7 (replace)]
+**Where / Beat:** Mark's attempt at intimacy/Conspiratorial talk.
+**What Changed:** Changing "faint ind" to "faint indentation."
+**Narrative Effect:** This is a continuity fix that grounds the physical description. By specifying "indentation," the edit clarifies that the mark is a physical feature of his temple, making the gesture feel more deliberate and less like an abstract, poorly described action, which improves the realism of the scene.
+
+#### [Change 8 (replace)]
+**Where / Beat:** Gemma's response/Mark's justification.
+**What Changed:** Strengthening the emotional weight ("silent, heavy pressure" instead of "silent, crushing pressure") and refining the dismissive gesture ("waving a dismissive hand" instead of "waving his hand as if dismissing an army of minor clerks").
+**Narrative Effect:** This edit focuses the tension. "Heavy pressure" feels more internalized and sustainable than "crushing," allowing the weight of the facts to settle slowly. The simplification of Mark's gesture makes his arrogance feel less theatrical and more casually ingrained—it's not a grand dismissal, but a routine, condescending habit.
+
+#### [Change 9 (replace)]
+**Where / Beat:** Gemma's internal state under Mark's touch.
+**What Changed:** Changing the metaphor from "the still, coiled tension of a huntress watching an animal step into a steel trap" to "the coiled tension of a predator waiting for the precise moment to strike."
+**Narrative Effect:** This is a significant voice shift. The "huntress" implies a specific, perhaps romantic, pursuit. The "predator" is colder, more primal, and more dangerous. This change elevates Gemma's internal state from merely being poised to actively being a threat, significantly increasing the subtext and the inherent danger of the relationship.
+
+#### [Change 10 (delete)]
+**Where / Beat:** The end of the scene/Mark's intimate gesture.
+**What Changed:** Deleting the final paragraph describing the dinner details (roasted beef, menthol mouthwash, etc.).
+**Narrative Effect:** This is a powerful removal of sensory clutter. The original paragraph was a list of domestic details that, while evocative, slowed the emotional momentum. By cutting it, the scene ends on the high note of the tension established in the previous beats, allowing the reader to exit the scene with the weight of the relationship's toxicity, rather than a detailed inventory of dinner remnants.
+
+***
+
+### Overall Narrative Shift
+
+The overall editorial pass shifts the narrative from a highly descriptive, slightly overwritten piece of atmospheric writing toward a tighter, more psychologically focused character study. The changes consistently strip away unnecessary modifiers and overly dramatic metaphors (e.g., "crushing pressure," "huntress") in favor of language that is more visceral, immediate, and cold (e.g., "heavy pressure," "predator"). This results in a significant increase in the subtextual tension; the domestic setting remains suffocating, but the focus is now squarely on the internal, calculating nature of Gemma and the casually arrogant, controlled toxicity of Mark. The pace is accelerated by removing exposition, allowing the emotional conflict to drive the scene forward.
+<!-- /CHAPTER:22-the-mask-slips-at-home -->
