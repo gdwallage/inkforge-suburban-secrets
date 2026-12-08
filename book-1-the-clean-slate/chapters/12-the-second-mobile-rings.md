@@ -12,17 +12,17 @@ active_secrets:
 
 # Chapter 12: The Second Mobile Rings
 
-The deadbolt of consulting room three retracted with a dry, mechanical snap, a sound as brittle and final as a dropped piece of glass.
+The deadbolt of consulting room three retracted with a dry, mechanical snap, a sound as brittle as breaking glass.
 
-Detective Inspector Karen Croft did not wait for the door to swing fully open. She stepped over the threshold with the heavy, unhurried momentum of a woman who owned the floorboards she walked on. The damp, stale air of Roman Road, perpetually trapped between the clinic’s HVAC units and the industrial hum of the nearby Birmingham thoroughfare, clung to her black leather jacket. It carried the sharp, metallic scent of cold asphalt, the mustiness of wet wool, and the lingering, bitter aroma of cheap, stale Birmingham coffee.
+Detective Inspector Karen Croft didn’t wait for the door to swing open. She stepped over the threshold with the heavy, unhurried momentum of a woman who owned the floorboards she walked on. The damp, stale air of Roman Road, trapped between the clinic’s HVAC units and the industrial hum of the nearby Birmingham thoroughfare, clung to her black leather jacket. It carried the sharp, metallic scent of cold asphalt, the mustiness of wet wool, and the bitter, stale smell of cheap Birmingham coffee.
 
-Beside her, Detective Constable Henderson hovered in the doorway, clutching his black leather warrant folder against his ribcage like a nervous shield. He looked like a man whose trousers were perpetually too tight, a visual manifestation of the high-stakes pressure he was under.
+Beside her, Detective Constable Henderson hovered in the doorway, clutching his black leather warrant folder against his ribs like a nervous shield. He looked like a man whose trousers were perpetually too tight, a physical sign of the pressure he was under.
 
-Croft’s dark amber eyes swept the narrow space. The annex, usually a hive of low-level data processing and the quiet clatter of keyboards, felt suddenly starved of life. They lingered for a fraction of a second on Maria Campbell, who was positioned near the back utility bench, calmly wrapping the yellow power cord around the motor housing of her commercial vacuum cleaner. The industrial whir of the machine was the only sound competing with the low, rhythmic thrumming of the server racks.
+Croft’s dark amber eyes swept the narrow space. The annex, usually a hive of low-level data processing and the quiet clatter of keyboards, felt starved of life. They lingered for a fraction of a second on Maria Campbell, who was positioned near the back utility bench, calmly wrapping the yellow power cord around the motor housing of her commercial vacuum cleaner. The industrial whir of the machine was the only sound competing with the low, rhythmic thrumming of the server racks.
 
 "Mrs. Campbell," Croft said, her gravelly Black Country rasp filling the narrow, low-ceilinged space. The words were not a question; they were a factual assessment delivered by a functionary of the state. "Sparkle and Shine is working late."
 
-Maria did not flinch. She did not pause in her work. She finished knotting the heavy rubber cable with an effortless, economical flick of her wrist, her thick gold hoop earrings catching the harsh, unrelenting glare of the fluorescent tube above. The movement was fluid, practiced, and utterly unhurried.
+Maria didn't flinch. She didn't pause in her work. She finished knotting the heavy rubber cable with an effortless, economical flick of her wrist, her thick gold hoop earrings catching the harsh, unrelenting glare of the fluorescent tube above. The movement was fluid, practiced, and utterly unhurried.
 
 "Dust doesn't keep office hours, Inspector," Maria replied smoothly, her tone edged with the warm, unapologetic defiance of someone who knows their worth and their access. "Neither do the police, apparently. You must be in a hurry, then."
 
@@ -34,7 +34,7 @@ Gemma remained seated before the dual-monitor terminal, her hands resting flat o
 
 Beneath her tailored charcoal cigarette trousers and ivory silk blouse, the emerald plunge bodysuit was warm against Gemma’s skin. The cool Chantilly lace and twenty-two-momme satin acted as a continuous, sensory grounding line, a fixed, predictable texture that anchored her. Her AuDHD brain was calm, stripped of all domestic flutter, operating with a sharp, almost crystalline diagnostic clarity. The subtle friction of the silk against her hip was a boundary marker, a physical surety that allowed her mind to engage with the sheer illogicality of the situation.
 
-"Inspector," Gemma said, her tone professional, polite, and completely devoid of defensive tension. She maintained the perfect, regulated cadence that she used when logging a complex medication error. "I understood you had concluded your preliminary inquiries with Dr. Vance and confirmed that the controlled drug audit was satisfactory."
+"Inspector," Gemma said, her tone professional, polite, and completely devoid of defensive tension. She maintained the perfect, regulated cadence she used when logging a complex medication error. "I understood you had concluded your preliminary inquiries with Dr. Vance and confirmed that the controlled drug audit was satisfactory."
 
 Croft pushed off the desk, the action sharp and decisive. She stepped past Henderson, reducing the distance between them until she was standing less than two feet from Gemma’s swivel chair. Her broad shoulders, clad in the scuffed steerhide of her biker jacket, blocked the harsh corridor light, casting Gemma in a sudden, deep shadow. The proximity was immediate, overwhelming the quiet logic of the room.
 
@@ -44,7 +44,7 @@ Croft looked down over the top of her spectacles, her amber eyes drilling into G
 
 "Except Roger Sterling had a floor safe hidden beneath the pantry flags at 'The Laurels,' Gemma."
 
-The air in the annex went dead silent. The whirring vacuum seemed to lose momentum, the low hum of the servers became a sudden, vast silence. Behind Croft, Henderson shifted his feet, the floorboards groaning a low, stressed complaint under his heavy brogues.
+The air in the annex went dead silent. The whirring vacuum seemed to lose momentum; the low hum of the servers became a sudden, vast silence. Behind Croft, Henderson shifted his feet, the floorboards groaning a low, stressed complaint under his heavy brogues.
 
 Gemma’s internal logic processors engaged instantly, categorising the statement: *Anomalous Data Point. High Volatility.*
 
@@ -60,11 +60,11 @@ She paused, letting the weight of the implication settle over the room.
 
 "It suggests a level of organisational depth in this area of the commuter belt that the NCA—and frankly, the local police force—have been completely blind to. All those small-time transactions, the quiet extortion, the missing drugs... it's all connected to something much bigger. Something with institutional reach."
 
-Croft leaned down, resting her gloved left hand on the armrest of Gemma’s chair. The expensive, faux-leather upholstery of the administrative chair let out a low, protesting creak under her weight, a sound that felt disproportionately loud in the quiet, clinically sterile office. The air around the Detective Inspector—a blend of menthol tobacco, the damp scent of the West Midlands rain that had been hammering the roof all morning, and a raw, physical authority—swept over Gemma like a sudden, hot pressure wave.
+Croft leaned down, resting her gloved left hand on the armrest of Gemma’s chair. The expensive, faux-leather upholstery of the administrative chair let out a low, protesting creak under her weight, a sound disproportionately loud in the quiet, clinically sterile office. The air around the Detective Inspector—a blend of menthol tobacco, the damp scent of the West Midlands rain that had been hammering the roof all morning, and a raw, physical authority—swept over Gemma like a sudden, hot pressure wave.
 
 "And a spiral-bound A5 appointment diary," Croft whispered, her breath brushing Gemma’s temple. It was a dry, gravelly rasp that spoke of nights spent on the pavement or in the back rooms of the Jewellery Quarter. "Written in Sterling’s own handwriting. Names, dates, and cash figures running back eighteen months."
 
-Gemma’s pulse did not jump; it slowed, settling into the cold, rhythmic cadence of deep, analytical concentration. Her mind, honed by years of managing the complex, fractured systems of the NHS, was already running a parallel process: *Entry. Correlation. Risk.* The diary was not a clue; it was a systemic breakdown.
+Gemma’s pulse didn't jump; it slowed, settling into the cold, rhythmic cadence of deep, analytical concentration. Her mind, honed by years of managing the complex, fractured systems of the NHS, was already running a parallel process: *Entry. Correlation. Risk.* The diary was not a clue; it was a systemic breakdown.
 
 She found the diary, a battered black book tucked beneath the keyboard, and opened it. The pages were stained with coffee and marginalia, a chaotic cross-section of suburban vice.
 
@@ -72,17 +72,17 @@ She found the diary, a battered black book tucked beneath the keyboard, and open
 
 "It mentioned your senior partner," Croft rasped, her eyes narrowing as she watched Gemma’s throat for the telltale swallow of panic. "It mentioned a club in the Jewellery Quarter called The Sanctuary. And it had an entry dated October twenty-eighth: Sourced blanks. FP10 pads one and two."
 
-Croft paused, letting the words hang between them like a noose, heavy and suffocating in the scent of antiseptic and old paper. The implication was devastating. It was not just a dodgy affair; this was the engine room of a serious financial operation operating under the guise of suburban gentrification. And it was sitting right in the pantry.
+Croft paused, letting the words hang between them like a noose, heavy and suffocating in the scent of antiseptic and old paper. The implication was devastating. It wasn't just a dodgy affair; this was the engine room of a serious financial operation operating under the guise of suburban gentrification. And it was sitting right in the pantry.
 
 "Someone in this building was feeding Roger Sterling Crown stationery, Gemma," Croft finished, her cadence dropping to a low, dangerous register. "And twelve hours ago, fourteen of those serialised green slips were presented at late-night pharmacies across Sparkbrook and Digbeth to draw sixty-five thousand pounds of high-grade diamorphine and oxycodone."
 
 Maria Campbell stood by the door, a silhouette against the hallway light, her knuckles white against the handle of her mop bucket. She had heard the escalating pitch of the exchange, and the low, guttural sound of Croft's voice was a known threat. It was the sound of the machine grinding down to its most primitive, lethal function.
 
-Gemma looked directly into Croft’s amber eyes. The light from the streetlamp outside cast sharp shadows under Croft’s cheekbones, giving her face a predatory cast.
+Gemma looked directly into Croft’s amber eyes. The streetlamp outside cast sharp shadows under Croft’s cheekbones, giving her face a hard, predatory look.
 
 "If someone used stolen stationery from this surgery to requisition Class A controlled substances, Inspector, that is a catastrophic criminal breach of the Misuse of Drugs Act. I can outline the exact protocols for a Controlled Drugs audit breach, and I can show you the Destruction Register, as I did earlier. The four hundred blanks in that serial range were officially accounted for as water-damaged in the basement storage."
 
-Croft leaned in another inch, her face so close that Gemma could see the tiny, faint burst blood vessels in her cheekbones, the residue of too much caffeine and too little sleep.
+Croft leaned in another inch, her face so close that Gemma could see the tiny, faint burst blood vessels in her cheekbones—the residue of too much caffeine and too little sleep.
 
 "Don't play the bureaucratic game with me, Gemma," Croft murmured. "I know Julian Vance didn't forge those fourteen slips. Vance writes with an arrogant, illegible scrawl that looks like a drunken spider trying to sign a mortgage application. The signatures on the Sparkbrook and Digbeth slips were clean. Methodical. Traced by someone with small, neat hands."
 
@@ -90,11 +90,11 @@ Her gaze dropped, sweeping over the polished oak desk, and settled on Gemma’s 
 
 "You have very neat handwriting, Mrs. Lewis," Croft whispered, the observation slipping out like a sudden, damning admission.
 
-Gemma met the gaze, her internal system firing, recognizing the challenge, the pattern, and the sudden, charged proximity. It wasn't fear she felt; it was the electric hum of a complex circuit completing.
+Gemma met the gaze, recognizing the challenge, the pattern, and the sudden, charged proximity. It wasn't fear she felt; it was the sharp, electric hum of a circuit completing.
 
 "I have an undergraduate degree in English Literature and fifteen years in NHS administration, Inspector," Gemma replied softly, her lips parting into an imperceptible, challenging smile that held no humour, only pure, crystalline logic. "If I were going to forge a senior partner’s signature on forty thousand pounds of diamorphine, I wouldn't leave a paper trail that led straight to my own dispensary, or, frankly, to my own station."
 
-For four heavy seconds, neither woman blinked. The silence was thick, not with the comfortable quiet of a professional interview, but with the palpable weight of unspent violence.
+For four heavy seconds, neither woman blinked. The silence was thick, not the comfortable quiet of a professional interview, but the heavy weight of unspent violence.
 
 Croft studied Gemma’s face with a mixture of intense frustration and raw, electric fascination. She had spent thirty years breaking suspects in interrogation rooms—men who wept, men who screamed, men who hid behind high-priced solicitors.
 
@@ -150,37 +150,33 @@ Gemma smiled, a genuine curve of her lips that felt foreign after the grim serio
 
 "In the den. Making a tunnel for the coal train."
 
-Gemma walked into the kitchen, the transition from the fragrant, warm living area to the sterile, polished workspace of the island feeling like crossing a subtle boundary line.
+Gemma walked into the kitchen. The shift from the warm, fragrant living area to the sterile, polished workspace of the island felt like crossing a subtle boundary.
 
-Mark was standing there, poised over the Calacatta gold island. An uncorked bottle of Marlborough Sauvignon Blanc rested beside him, a half-filled wine glass held loosely in his right hand. He wore his tailored grey trousers and a crisp, light-blue Oxford shirt, the top two buttons deliberately undone. His laptop was open on the quartz counter, displaying an elaborate, dense multi-tab spreadsheet of corporate balance sheets—the visual evidence of his professional, and possibly illicit, life.
+Mark was standing there, poised over the Calacatta gold island. An uncorked bottle of Marlborough Sauvignon Blanc rested beside him, a half-filled glass held loosely in his right hand. He wore tailored grey trousers and a crisp, light-blue Oxford shirt, the top two buttons deliberately undone. His laptop was open on the quartz counter, displaying a dense, multi-tab spreadsheet of corporate balance sheets—the visual evidence of his professional, and possibly illicit, life.
 
-The atmosphere in the kitchen was thick, not with the comfort of the curry, but with the heavy, unspoken pressure of his focus, the smell of expensive, slightly sour wine, and the low, defensive hum of his machine.
+The air in the kitchen was thick, not with the comfort of the curry, but with the heavy, unspoken pressure of his focus, the smell of expensive, slightly sour wine, and the low hum of his machine.
 
-"You're late," Mark said, his voice carrying that familiar, low-grade executive irritation—the tone of a man whose perfectly calibrated domestic timetable had been disrupted, who was irritated not by her absence, but by the *reason* for it. He didn't look up from the screen, his gaze fixed on the columns of figures, yet the intensity of his concentration felt like a spotlight directed at her.
+"You're late," Mark said, his voice carrying that familiar, low-grade executive irritation—the tone of a man whose perfectly calibrated domestic timetable had been disrupted, irritated not by her absence, but by the *reason* for it. He didn't look up from the screen, his gaze fixed on the columns of figures, yet the intensity of his concentration felt like a spotlight directed at her.
 
-Gemma felt the subtle, almost imperceptible tightening in the space between them. She knew, with the sharp, sudden clarity of her specific mind, that she was standing inches away from a carefully constructed edifice of wealth, and that edifice was precariously balanced on a structure of white lies and financial shadows.
+Gemma felt the subtle tightening in the space between them. She knew, with sharp clarity, that she was standing inches away from a carefully constructed edifice of wealth, and that edifice was precariously balanced on a structure of white lies and financial shadows.
 
-"CQC audit preparation," Gemma answered smoothly, hanging her coat on the back of a barstool. She maintained a neutral posture, unwilling to let her internal alarm state leak into the domestic atmosphere. "Julian was called out to an emergency meeting with the Integrated Care Board. They needed him to analyse the new patient cohort data."
+"CQC audit preparation," Gemma answered smoothly, hanging her coat on the back of a barstool. She maintained a neutral posture, unwilling to let her internal alarm leak into the domestic atmosphere. "Julian was called out to an emergency meeting with the Integrated Care Board. They needed him to analyse the new patient cohort data."
 
-He finally lifted his head, the motion slow, deliberate, and weighted. His eyes, usually polished and assessing, were currently narrowed, scrutinising her—not her face, but the narrative she was presenting.
+He finally lifted his head, the motion slow, deliberate, and weighted. His eyes, usually polished and assessing, were narrowed, scrutinising her—not her face, but the narrative she was presenting.
 
 "Another audit," he murmured, a slight, patronising curl to his lip. "Always something. You know, sometimes I wonder if the paperwork is more interesting than the patients."
 
 It was not a genuine question. It was a challenge, a thinly veiled jab at the administrative cage she lived in, a cage that was currently providing her with a terrifying, unsolicited view into a national crime network.
 
-"Another audit," he murmured, a slight, patronising curl to his lip, the sound of his voice a low, deliberate vibration in the quiet room. "Always something. You know, sometimes I wonder if the paperwork is more interesting than the patients."
-
-It was not a genuine question. It was a thinly veiled jab at the administrative cage she lived in, a cage that was currently providing her with a terrifying, unsolicited view into a national crime network.
-
 Mark took a measured sip of his wine, the ruby liquid catching the light from the muted lamp. His eyes, still fixed on the screen, seemed to be scanning something far beyond the glow of the laptop—a distant, abstract spreadsheet of risk.
 
-Gemma did not flutter. Her pulse, usually a steady, predictable metronome, merely shifted its tempo, accelerating slightly in the deep, resonant chambers of her chest. She walked towards the kitchen sink, the cool granite under her fingertips a grounding sensation. She turned on the tap, letting the water run with the precise, steady rush of a reliable mechanism. She washed her hands, the sensation of the cool stream against her skin a necessary, sharp cleansing ritual.
+Gemma did not fluster. Her pulse merely shifted its tempo, accelerating slightly in her chest. She walked towards the kitchen sink, the cool granite under her fingertips a grounding sensation. She turned on the tap, letting the water run with the precise, steady rush of a reliable mechanism. She washed her hands, the sensation of the cool stream against her skin a necessary, sharp cleansing ritual.
 
-"The police were at the surgery this morning," she stated, her voice flat, devoid of the soft, practiced mitigation that she used when dealing with anxious patients. "DI Croft from Regional Economic Crime."
+"The police were at the surgery this morning," she stated, her voice flat, devoid of the soft, practiced mitigation she used when dealing with anxious patients. "DI Croft from Regional Economic Crime."
 
 Mark’s fingers, which had been resting lightly on the trackpad, froze. The silence that followed was thick, viscous, broken only by the steady hiss of the running water and the low, almost imperceptible hum of the server rack in the adjacent office.
 
-The pause lasted less than half a second—a flicker of time that would be dismissed by anyone else as a minor hesitation. But to Gemma's AuDHD pattern recognition, honed by years of tracking down discrepancies in NHS patient records and pharmacy logs, it was as loud and startling as a sudden, violent clap of thunder. The muscle along Mark’s left jawline bunched, tightening like a knotted rope, and his shoulders locked into a sudden, rigid tension that seemed to pull the fabric of his cashmere jumper taut across his upper back.
+The pause lasted less than half a second—a flicker of time that would be dismissed by anyone else as a minor hesitation. But to Gemma, honed by years of tracking down discrepancies in NHS patient records and pharmacy logs, it was as loud and startling as a sudden, violent clap of thunder. The muscle along Mark’s left jawline bunched, tightening like a knotted rope, and his shoulders locked into a sudden, rigid tension that pulled the fabric of his cashmere jumper taut across his upper back.
 
 "Croft?" Mark asked, his voice carefully calibrated to be casual, smooth, the practiced corporate cadence. "What does Economic Crime want with a local surgery? They usually deal with—well, with things that are a bit rougher, aren't they? Like... dodgy construction or late-night venues."
 
@@ -222,7 +218,7 @@ Downstairs, the house was dark, save for the thin, yellow sliver of light emanat
 
 Gemma moved silently down the carpeted stairs, her bare feet making no sound against the thick, plush risers. The carpeting muffled the world, creating a pocket of insulated, suffocating dread.
 
-The light beneath the door was still burning—a frantic, anxious beacon cutting across the ivory porcelain tiles of the entrance hall. Inside, the low, urgent murmur of Mark’s voice was audible through the solid oak paneling. It was not the smooth, corporate tenor; it was a rapid, hushed exchange, the frantic, desperate cadence of a man pleading for his life while simultaneously trying to manage a catastrophic failure.
+The light beneath the door was still on—a frantic, anxious beacon cutting across the ivory porcelain tiles of the entrance hall. Inside, Mark’s low, urgent murmur was audible through the solid oak paneling. It wasn't a corporate tenor; it was a rapid, hushed exchange, the desperate cadence of a man pleading for his life while trying to manage a catastrophic mess.
 
 "...told you, Darren, the accounts are clean on my end! The FCA audit isn't touching the nominee companies... Yes, I know Cross ran! I don't know where he went! I'm still tracing him! No, Gemma doesn't know anything. She's a practice manager, for God's sake, she looks at flu jabs and bandages, not financial crimes..." The voice was tight, bordering on panic.
 
@@ -230,27 +226,25 @@ There was a brief, sharp sound of a pen tapping against a desk, followed by a wh
 
 "...No, I can't just dump the liability. It’s too big. It’s tied up. I told you, if this thing blows up, I’m finished. Everything is tied to that property deal. It needs to be scrubbed clean before the next quarter. Before the board looks. Before *they* look."
 
-Gemma stopped in the hall. The sophisticated, quiet world of Number 4 The Wickets—the perfect, polished, highly-insured suburb—had just cracked open, and she was standing right at the fissure. The quiet, meticulous life of the GP practice manager was dissolving into the visceral, dangerous chaos of the syndicate ledger, the disappearing surveyor, and the desperate sound of a man cornered by the machinery of high finance and low-level violence.
+Gemma stopped in the hall. The quiet, polished world of Number 4 The Wickets—the perfect, highly-insured suburb—had just cracked open, and she was standing right at the edge. The meticulous routine of the GP practice manager was dissolving into the visceral, dangerous chaos of the syndicate ledger, the disappearing surveyor, and the desperate sound of a man cornered by high finance and low-level violence.
 
-Gemma stopped in the hall. The sophisticated, quiet world of Number 4 The Wickets—the perfect, polished, highly-insured suburb—had just cracked open, and she was standing right at the fissure. The meticulous, low-grade anxiety of the GP practice manager was dissolving into the visceral, dangerous chaos of the syndicate ledger, the disappearing surveyor, and the desperate, controlled sound of a man cornered by the machinery of high finance and low-level violence.
+The weight of his words—the casual contempt in his voice, the utter certainty that she was a stupid, domestic fixture who couldn't grasp his world of leveraged buyouts and structured finance—struck her not with the expected sting of pain, but with an icy, liberating clarity. She wasn't his partner; she was his perfectly calibrated cover story, a beige backdrop to his high-stakes performance.
 
-The weight of his words—the casual contempt in his voice, the utter, dismissing certainty that she was a stupid, domestic fixture who couldn't comprehend his world of leveraged buyouts and structured finance—struck her not with the expected sharp sting of pain, but with an icy, liberating clarity. She wasn't his partner; she was his perfectly calibrated cover story, a beige backdrop to his high-stakes performance.
-
-She turned silently on her heel, the small, nearly imperceptible shift of her body a gesture of profound internal restructuring. She walked past the curving oak staircase and into the narrow, deep downstairs cloakroom, a forgotten utility space hidden beneath the rising treads.
+She turned silently on her heel, the small, almost imperceptible shift of her body a gesture of profound internal restructuring. She walked past the curving oak staircase and into the narrow, deep downstairs cloakroom, a forgotten utility space hidden beneath the rising treads.
 
 She pulled the heavy, dark oak door shut, the latch clicking with a soft, decisive finality. She did not turn on the light, preferring the absolute, enveloping blackness.
 
-The space was pitch dark, a pocket of quiet entropy smelling faintly of damp wool, expensive, institutional cleaning soap, and the cold, mineral draft that always seeped up from the ancient floorboards. This was the hidden seam of the suburban façade.
+The space was pitch dark, a pocket of quiet chill smelling faintly of damp wool, expensive institutional cleaning soap, and the cold, mineral draft that always seeped up from the ancient floorboards. This was the hidden seam of the suburban façade.
 
-Her hands moved with the trained precision of someone who had spent years navigating the cluttered, chaotic admin of an NHS practice—a system built on rigid, predictable processes. She reached out in the dark, her fingertips guided by muscle memory and the hyper-structured filing system of her mind.
+Her hands moved with the trained precision of someone who had spent years navigating the cluttered admin of an NHS practice—a system built on rigid, predictable processes. She reached out in the dark, her fingertips guided by muscle memory and the hyper-structured filing system of her mind.
 
 Her fingers found the heavy black cashmere-wool overcoat, draped from the central brass hook—a piece of clothing so expensive it felt like a declaration of war. She slid her right hand inside the luxurious, heavy wool, slipping past the silk-twill viscose lining into the deep interior breast pocket. The pocket was a curated void, a place for essential, discrete objects.
 
 Her fingertips brushed against cold, hard plastic.
 
-The unregistered Nokia 105. The device that felt less like a piece of technology and more like a carefully weighted anchor in the storm.
+The unregistered Nokia 105. The device that felt less like technology and more like a carefully weighted anchor in the storm.
 
-Gemma drew it out. The rubberized alphanumeric keys were cool against the thin skin of her palm. She felt the weight of the phone, the predictable geometry of it, which was, in itself, a strange comfort—a small piece of dependable system in a world that had become aggressively random.
+Gemma drew it out. The rubberized alphanumeric keys were cool against the thin skin of her palm. She felt the weight of the phone, its predictable geometry, which was, in itself, a strange comfort—a small piece of dependable system in a world that had become aggressively random.
 
 She didn't need to press a button to wake the screen.
 
@@ -262,9 +256,9 @@ The vibration motor rattled against her fingers—a harsh, violent tremor that s
 
 On the three-line monochrome display, an incoming call notification was flashing: *CALLING: UNKNOWN NUMBER*.
 
-Gemma stared at the screen. Her internal rhythm, usually a steady, metronomic beat, was suddenly fragmented, accelerating. Her heart was beating with a slow, powerful, rhythmic force against her ribs, a physical counterpoint to the cold, electronic vibration.
+Gemma stared at the screen. Her internal rhythm, usually steady, was suddenly fragmented, accelerating. Her heart was beating with a slow, powerful, rhythmic force against her ribs, a physical counterpoint to the cold, electronic vibration.
 
-Outside the cloakroom door, the muffled murmur of Mark’s voice in the study had abruptly ceased. The heavy, expensive floorboards in the adjacent study creaked—the sound of a chair being pushed back, the sound of sudden, cold realization. He had noticed that the burner phone wasn't in his pocket. He was looking.
+Outside the cloakroom door, the muffled murmur of Mark’s voice in the study had abruptly ceased. The heavy, expensive floorboards in the adjacent study creaked—the sound of a chair being pushed back, the sound of sudden, cold realization. He had noticed the burner phone wasn't in his pocket. He was looking.
 
 The phone vibrated again in her hand, a persistent, insistent summons.
 
@@ -272,7 +266,7 @@ The phone vibrated again in her hand, a persistent, insistent summons.
 
 Gemma didn't hesitate. The decision was not emotional; it was purely logical, a cold calculation of risk versus information. She pressed the green call button with a thumb that felt steady and utterly resolved, and lifted the plastic receiver to her ear.
 
-She did not speak. She held her breath, her senses straining to absolute, almost painful focus—the characteristic hyperfocus snapping into place. She filtered out the mundane, discarding the scent of polished mahogany and the distant hum of the house’s expensive air filtration system.
+She did not speak. She held her breath, her senses straining to absolute focus. She filtered out the mundane, discarding the scent of polished mahogany and the distant hum of the house’s expensive air filtration system.
 
 For two seconds, there was only the hollow, mechanical hiss of an open cellular line, punctuated by the heavy, low-frequency rumble of diesel engines idling in a vast, echoing space. The sound was utterly industrial, laced with the damp chill of late autumn, the sharp, metallic tang of stagnant water dripping against corrugated iron. It was the sound of a canal wharf, of a place where the boundaries of legality were perpetually blurred.
 

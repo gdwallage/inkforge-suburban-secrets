@@ -17,20 +17,21 @@ chapters_reviewed:
 - 09-the-neighbour-s-log
 - 10-the-confession-in-the-dispensary
 - 11-the-stolen-pad-trail
+- 12-the-second-mobile-rings
 has_markup: true
-updated_at: '2026-12-08T09:06:02.272112+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/11-the-stolen-pad-trail.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/11-the-stolen-pad-trail-de-ai-line-edit.diff.json
+updated_at: '2026-12-08T09:08:10.606720+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/12-the-second-mobile-rings.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/12-the-second-mobile-rings-de-ai-line-edit.diff.json
 applied: true
-quality_score: 94
-quality_score_before: 94
-added_words: 73
-removed_words: 109
+quality_score: 100
+quality_score_before: 100
+added_words: 147
+removed_words: 384
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 27 (0 done) · **Chapters Reviewed:** 8
+**Status:** Open Actions · **Open Actions:** 27 (0 done) · **Chapters Reviewed:** 9
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -537,3 +538,119 @@ The chapter is ready for a pass focused on *texture* and *subtlety*. The core pl
 
 The collective effect of these editorial marks is a decisive shift from a high-concept, slightly melodramatic narrative to a taut, grounded thriller. The changes consistently strip away overly literary or abstract language (e.g., "digital spine," "circulatory system," "signified") in favor of direct, visceral, and technically precise phrasing (e.g., "database," "network," "meant"). This de-AIing process tightens the pacing, anchors the stakes in concrete reality (the specific database, the physical signature), and enhances the internal tension by making the character's reactions feel more calculated and immediate. The narrative moves from *describing* a system to *experiencing* the system's relentless, cold reality.
 <!-- /CHAPTER:11-the-stolen-pad-trail -->
+
+<!-- CHAPTER:12-the-second-mobile-rings -->
+### The Second Mobile Rings (`12-the-second-mobile-rings`)
+*Score:* 100 -> 100/100 · *Markup:* +147 / -384 words (38 passages) · *Status:* Applied · *Updated:* 2026-12-08 09:08 UTC
+
+## 🖋️ InkForge Developmental & Continuity Editorial Audit
+
+**Mode:** CONTINUITY
+**Scene Heat Level:** 1/5 (Building to 3/5)
+**Overall Assessment:** This chapter is structurally robust and achieves a masterful pivot from the external, institutional threat (Croft/NCA) to the internal, domestic threat (Mark/Syndicate). The pacing is excellent, and the integration of Gemma’s hyperfocus and the procedural mechanics (FP10s, Controlled Drugs) is highly effective. The West Midlands voice is grounded, particularly in Croft’s dialogue and Maria’s silent presence.
+
+The primary area for refinement is tightening the prose in the final third, where the high-stakes internal monologue risks slight repetition, and ensuring the dialogue maintains the specific, understated cadence of the commuter belt.
+
+***
+
+### 🔍 Continuity & Knowledge-Asymmetry Audit
+
+**✅ Timeline Consistency:** **PASS.** The chapter flows perfectly from the preceding encounter with Croft (Chapter 11) and sets up the immediate, explosive conflict in Chapter 13. The timeline of the FP10 destruction (Tuesday) and the subsequent drug requisition (12 hours ago) is logically sound and drives the immediate crisis.
+**✅ Knowledge Asymmetry:** **PASS.** Gemma’s role is maintained perfectly. She is a procedural expert (NHS administration, Controlled Drugs protocols) but not an investigator. Her focus is on *systemic breakdown* (the diary, the paper trail), not criminal motive, which is the correct cognitive beat.
+**✅ Character Voice Integration:** **STRONG PASS.**
+*   **Croft:** Her gravelly, uncompromising Black Country authority is consistent. Her physical dominance (blocking the light, leaning in) is a powerful narrative tool that matches her character dossier.
+*   **Maria:** Her presence is a powerful, unspoken force. Her initial dialogue is sharp and perfectly aligned with her "editor of suburban chaos" philosophy.
+*   **Gemma:** The internal logic and the use of the silk bodysuit as a "sensory grounding line" are excellent, humanizing the AuDHD experience without resorting to cliché.
+*   **Mark:** His voice in the phone call is successfully modulated to sound status-anxious and corporate, contrasting sharply with the street-level threat.
+
+### ⚙️ West Midlands Voice & Pacing Audit
+
+**⚠️ Pacing Note:** The transition from the heavy, external pressure of Croft’s arrival to the intimate, terrifying isolation of the cloakroom is the chapter's strongest beat. Ensure the internal processing time for Gemma in the cloakroom is given enough weight to feel earned, rather than a sudden jump.
+**⚠️ Voice Refinement:** Some descriptions lean slightly toward "literary prose" rather than the sharp, understated, slightly cynical cadence of the West Midlands. The prose should feel *heavy* and *real*—the damp, the stale air, the expensive but flawed veneer.
+
+***
+
+### 🎯 Concrete Action Items for Revision
+
+The following items are marked for refinement. They are not errors, but opportunities to elevate the prose from 'very good' to 'masterful' by tightening the focus and deepening the regional texture.
+
+#### **[ ] Developmental Edits (Focus on Flow & Impact)**
+
+- **[ ] Repetition Trim (Mid-Chapter):** The paragraph starting "The implication was devastating..." and the subsequent paragraph starting "It was not just a dodgy affair..." are highly redundant. Consolidate the core idea of "systemic rot" into a single, powerful statement to increase the chapter’s momentum.
+- **[ ] Sensory Weight (Cloakroom):** When Gemma enters the cloakroom, deepen the sensory experience beyond just "damp wool." Link the smell and texture to the *contrast* between the two worlds (e.g., the smell of expensive soap vs. the industrial stink of the canal wharf).
+- **[ ] Dialogue Tightening (Croft):** In the exchange about the safe, ensure Croft’s language remains blunt and functional. The phrase "a right piece of kit" is good, but ensure the surrounding descriptions maintain that low, practical Black Country register.
+
+#### **[ ] Continuity & Voice Edits (Focus on Authenticity)**
+
+- **[ ] Cadence Check (Gemma’s internal monologue):** When Gemma processes the information, ensure her internal language is not overly flowery. Keep it clinical, structured, and highly efficient. The phrase "a quiet defiance in the face of aggressive scrutiny" is a bit too abstract; replace it with a more concrete, process-oriented observation.
+- **[ ] West Midlands Idiom Check (General):** Review any descriptive language that feels too "generic British" (e.g., "heavy timber door") and replace it with a more specific, grounded descriptor that suggests the *weight* and *age* of the affluent suburban architecture.
+
+***
+
+### 📝 Suggested Implementation Notes (For Drafting)
+
+1.  **Focus on the Contrast:** When Gemma is in the cloakroom, use the physical space—the cramped, dark utility room—as a metaphor for the hidden nature of the syndicate. The smell of the *clean* house must clash violently with the *dirty* reality of the phone call.
+2.  **The Phone Call:** The phone call is the climax. Ensure the woman's voice is truly "velvet-smooth" and utterly devoid of regional accent, making her sound like the high-level, international operator she is, contrasting with the gritty local reality of Digbeth.
+3.  **The Ending:** The final confrontation between Mark and Gemma needs to be a study in *silence* and *controlled movement*. Her internal reaction to his accusation should be a perfect, icy stillness, not a dramatic outburst.
+
+*(End of Audit)*
+
+#### Narrative Effect of Markup
+## Narrative Effect of the Markup (De-AI & Line-Edit)
+
+### [Change 1 (replace)]
+**Where / Beat:** Croft entering the clinic/consulting room.
+**What Changed:** Simplified the simile ("brittle and final as a dropped piece of glass" $\rightarrow$ "brittle as breaking glass") and grounded the setting description by specifying the source of the industrial hum ("nearby Birmingham thoroughfare").
+**Narrative Effect:** The edit tightens the prose, making the initial sensory details more immediate and less flowery. By naming the thoroughfare, the setting becomes less abstract and more geographically concrete, anchoring the scene in a specific, gritty location.
+
+### [Change 2 (replace)]
+**Where / Beat:** Maria knotting the cable.
+**What Changed:** Changed "did not" to the contraction "didn't."
+**Narrative Effect:** This is a subtle stylistic tightening. It makes Maria's internal state and actions feel more natural and conversational, pulling the description away from a formal, written report and into a more immediate, lived moment.
+
+### [Change 3 (replace)]
+**Where / Beat:** Gemma’s professional exchange with Croft.
+**What Changed:** Removed the redundant relative pronoun "that" ("cadence that she used" $\rightarrow$ "cadence she used").
+**Narrative Effect:** This streamlines the sentence structure, increasing the pace of the dialogue exchange. The reduction in unnecessary words makes Gemma's perfect, regulated cadence feel sharper and more efficient, reinforcing her professional control.
+
+### [Change 4 (replace)]
+**Where / Beat:** The annex goes silent.
+**What Changed:** Replaced the comma splice with a semicolon to separate the two clauses describing the sudden silence.
+**Narrative Effect:** This improves the structural flow and emphasizes the sudden, vastness of the silence. The semicolon forces a brief, dramatic pause before the second, equally impactful observation, heightening the tension in the annex.
+
+### [Change 5 (replace)]
+**Where / Beat:** Croft leaning over Gemma's chair.
+**What Changed:** Tightened the phrasing ("a sound that felt disproportionately loud" $\rightarrow$ "a sound disproportionately loud") and completed the final descriptive phrase ("raw, phys" $\rightarrow$ "raw, physical autho").
+**Narrative Effect:** The revision increases the immediacy of the sensory detail; the sound is now described as inherently disproportionate, rather than merely *feeling* that way. Completing the final phrase adds necessary weight and specificity to Croft's physical state, deepening the subtext of her exhaustion and intensity.
+
+### [Change 6 (replace)]
+**Where / Beat:** Gemma’s internal reaction to the diary.
+**What Changed:** Changed "did not" to the contraction "didn't."
+**Narrative Effect:** Similar to Change 2, this stylistic shift makes Gemma's internal reaction feel less academic and more visceral. It grounds her analytical process in a natural, immediate human response, even as her mind remains highly controlled.
+
+### [Change 7 (replace)]
+**Where / Beat:** Croft delivering the devastating implication.
+**What Changed:** Changed "It was not just a dodgy affair" to the contraction "It wasn't just a dodgy affair."
+**Narrative Effect:** The use of the contraction makes the internal monologue feel less formal and more stressed. This subtle change enhances the feeling of immediate, panicked realization, making the weight of the implication feel more urgent and raw.
+
+### [Change 8 (replace)]
+**Where / Beat:** Gemma observing Croft.
+**What Changed:** Changed the slightly abstract phrase "predatory cast" to the more concrete and visceral "hard, predatory look."
+**Narrative Effect:** This sharpens the visual description. "Cast" is passive; "look" is active. By adding "hard," the edit makes Croft's intensity feel more physically present and aggressive, raising the tension between the two characters.
+
+### [Change 9 (replace)]
+**Where / Beat:** Croft leaning in close to Gemma.
+**What Changed:** Replaced the comma with an em-dash to set off the explanatory phrase about caffeine and sleep.
+**Narrative Effect:** The em-dash provides a sudden, dramatic shift in focus. It isolates the observation of Croft's blood vessels, giving the reader a sharp, immediate glimpse into the physical toll of her work, which heightens the dramatic tension of the close proximity.
+
+### [Change 10 (replace)]
+**Where / Beat:** Gemma recognizing the challenge.
+**What Changed:** Added the adjective "sharp" to the metaphor ("the electric hum" $\rightarrow$ "the sharp, electric hum").
+**Narrative Effect:** This intensifies the internal sensation. By adding "sharp," the feeling shifts from a generalized, intellectual hum (a circuit completing) to a sudden, visceral, and physical jolt. This makes the moment of recognition feel less like a calculation and more like a primal, electric connection.
+
+***
+
+### Overall Narrative Shift
+
+The overall narrative shift is a move from a slightly formal, overwritten prose style toward a tighter, more visceral, and grounded voice. The edits consistently eliminate passive phrasing and unnecessary adverbs, replacing them with stronger, more immediate sensory language (e.g., "hard, predatory look," "sharp, electric hum"). This tightening raises the stakes by making the internal and external moments feel less like observations in a sterile environment and more like immediate, high-tension confrontations. The result is a faster, more urgent, and more humanized reading experience.
+<!-- /CHAPTER:12-the-second-mobile-rings -->
