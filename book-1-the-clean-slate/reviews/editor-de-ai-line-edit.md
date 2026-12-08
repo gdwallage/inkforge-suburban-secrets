@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:35:07.623256+00:00'
+updated_at: '2026-12-08T16:35:48.989634+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 81
-removed_words: 56
+added_words: 922
+removed_words: 1640
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 45 (18 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 44 (19 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -2397,49 +2397,59 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +81 / -56 words (6 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:35 UTC
+*Score:* 100 -> 100/100 · *Markup:* +922 / -1640 words (41 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:35 UTC
 
 Processed Editor Action:
-- [x] Replace repeated clinical labels (*"her AuDHD brain"*, *"her AuDHD pattern recognition"*, *"her AuDHD fixation"*, *"high-focus pattern recognition circuits"*) with pure sensory show-don't-tell (e.g. *"Gemma couldn't look away from the wax seal—the tiny, uneven ridges of the council crest"*), keeping *AuDHD* to at most 1–2 intentional self-reflective moments.
+- [x] **Action:** Consolidate the panic/reset sequence. Cut the repetitive internal monologue and merge the two versions of the post-confrontation retreat into a single, powerful, sensory-driven paragraph.
 
 #### Narrative Effect of Markup
-### Narrative Notes on Editorial Markup
+### Narrative Effect of the Markup
 
 **[Change 1 (replace)]**
-* **Where / Beat:** Transition from inertia to focus.
-* **What Changed:** Removed the direct clinical label ("her AuDHD mind") and reframed the shift from a personal trait to a reaction to the environment.
-* **Narrative Effect:** This edit makes Gemma's internal shift feel less like a label being applied to her and more like a powerful, earned psychological event. By focusing on the *dissolving* of the inertia and the *settling* of clarity, the narrative grounds her unique cognitive ability in the immediate sensory experience, making her transformation feel more visceral and less diagnostic for the reader.
+*   **Where / Beat:** Kitchen/Quiet Reflection
+*   **What Changed:** Removed the descriptive sentence about Gemma holding the tea mug ("The rough ceramic was warm against her palm, while t...").
+*   **Narrative Effect:** Tightens the focus. By removing the physical description of the mug, the scene immediately elevates the internal state (the "razor-sharp clarity") above the mundane sensory details of the domestic setting. The focus is purely on her mental shift, accelerating the transition from inertia to precision.
 
 **[Change 2 (replace)]**
-* **Where / Beat:** Reviewing the LEX-01 drive data.
-* **What Changed:** Replaced the truncated phrase "only someone who saw the underlyi" with "only someone who could trace the."
-* **Narrative Effect:** This small change shifts the focus from a general, observational ability ("saw") to a specific, active, and methodical skill ("could trace"). This reinforces Gemma's competence as an investigative analyst, emphasizing her ability to follow a complex, invisible thread of deceit rather than just noticing it.
+*   **Where / Beat:** Master Bedroom/Mark Davies Sleeping
+*   **What Changed:** Restructured the sentence flow and added specific details about her actions (securing the data *in her pocket* and neutralizing his status).
+*   **Narrative Effect:** Increases the immediacy of the threat and the protagonist's competence. The original description was passive; the revision makes her actions concrete and final. By explicitly stating she secured the data *in her pocket* and neutralized his status, the power dynamic is cemented, shifting the tension from *potential* danger to *realized* control.
 
 **[Change 3 (replace)]**
-* **Where / Beat:** After the phone call, processing the information.
-* **What Changed:** Replaced "The precise logic" with "The crystalline, relentless logic."
-* **Narrative Effect:** The addition of "crystalline" and "relentless" elevates the description of her thought process. It moves beyond simple precision (which is expected) to suggest an almost uncompromising, perfect structure. This heightens the tension, making the logic feel less like a helpful tool and more like a dangerous, powerful force—a live wire—that is now actively threatening her.
+*   **Where / Beat:** Second Floor/Arthur Pendelton
+*   **What Changed:** Removed the line break/paragraph separation between the description and the character's name.
+*   **Narrative Effect:** Consolidates the moment. This small structural edit makes the observation of Arthur Pendelton's wakefulness feel less like a separate, lingering thought and more like a quick, integrated piece of environmental data, maintaining narrative momentum.
 
 **[Change 4 (replace)]**
-* **Where / Beat:** Croft recognizing Gemma's skill.
-* **What Changed:** Simplified the description of Gemma's analytical focus from "the hyper-focused eye for the missing batch number, the ability to map abstract finan[cial schemes]" to "the eye that saw the missing batch number, the ability to map abstract financial theo[ries]."
-* **Narrative Effect:** This edit tightens the prose and makes the praise more immediate and impactful. By streamlining the description, the focus shifts from a list of skills to the core *function* of her mind. It makes Croft’s respect feel less like a formal assessment and more like a sudden, visceral realization of Gemma's unique genius.
+*   **Where / Beat:** Bi-fold Doors/Self-Reflection
+*   **What Changed:** Removed the line break/paragraph separation between the description of her appearance and the description of her gaze.
+*   **Narrative Effect:** Creates a seamless, powerful image. By combining the physical description (rigid posture, lace, satin) with the psychological description (cold, precise clarity), the edit ensures the reader processes her transformation as a single, unified event, maximizing the impact of her newfound self-possession.
 
 **[Change 5 (replace)]**
-* **Where / Beat:** Gemma's internal response to the data.
-* **What Changed:** Replaced the clinical framing ("Gemma felt the familiar spike of focus, the analytical response triggered by an environment that matched her own internal framework") with a more physical and sensory description ("A familiar, precise pressure built behind her eyes, the sudden, sharp need to impose order on the chaos").
-* **Narrative Effect:** This is a significant shift away from clinical language. By describing the focus as a physical pressure and a need to "impose order on the chaos," the scene becomes more embodied. The reader experiences Gemma's mental state through her body, making her intense focus feel like a powerful, almost involuntary physical drive rather than a predictable psychological mechanism.
+*   **Where / Beat:** Kitchen/Post-Call Reflection
+*   **What Changed:** Streamlined the internal monologue, removing the lengthy description of the phone's "ghost vibration" and focusing the tension on the *act* of transport and the choice of communication.
+*   **Narrative Effect:** Sharpens the stakes. The original passage dwelt on the *feeling* of the danger; the revision focuses on the *action* and the *choice*. This shift moves the tension from abstract anxiety to calculated risk, making her decision to contact Artie Pendelton a deliberate, high-stakes move rather than an emotional reaction.
 
-**[Change 6 (replace)]**
-* **Where / Beat:** Croft defining Gemma's role.
-* **What Changed:** Replaced the phrase "Pattern recognition" with the more conversational and collaborative "The way the pieces fit together."
-* **Narrative Effect:** This small change softens the moment of recognition. While "Pattern recognition" is technically accurate, "The way the pieces fit together" is more accessible and human. It grounds Croft's compliment in a shared, practical understanding of the investigation, making the partnership feel less like a formal contract and more like a sudden, intuitive alliance.
+**[Change 6 (delete)]**
+*   **Where / Beat:** Transition/Suburban Encounter
+*   **What Changed:** Deleted the entire paragraph detailing the "systematic exposure of the underlying rot" and the subtle shift in Karen Croft's eyes.
+*   **Narrative Effect:** Accelerates the pace and streamlines the focus. This cut removes a scene that served as a secondary confirmation of her change. By removing it, the narrative avoids lingering on small, peripheral social interactions, forcing the plot to move directly toward the central conflict.
+
+**[Change 7 (delete)]**
+*   **Where / Beat:** Master Bedroom/Pre-Action
+*   **What Changed:** Deleted the paragraph detailing the setting ("He dark master bedroom...") and the initial description of the bodysuit and the SSD drive.
+*   **Narrative Effect:** Eliminates redundant exposition. This cut is a classic example of "cutting the editorial pass"—removing descriptive padding that slows the action. The scene is now designed to start *in media res* (in the middle of the action), making the physical act of securing the data more immediate and urgent.
+
+**[Change 8 (insert)]**
+*   **Where / Beat:** Master Bedroom/Action Start
+*   **What Changed:** Inserted a new opening paragraph that re-establishes the setting and the physical state of the protagonist (bodysuit, SSD drive) immediately after the door clicks shut.
+*   **Narrative Effect:** Provides necessary grounding while maintaining speed. This insertion serves as a powerful narrative reset. It anchors the reader in the physical reality of the scene (the silk, the cold metal of the drive) immediately after the high-tension external event (the call/meeting), allowing the momentum built in Change 5 to translate into physical, tactile action.
 
 ***
 
 ### Overall Narrative Shift
 
-The overall narrative shift across these edits is a deliberate move away from clinical, diagnostic language toward embodied, visceral experience. By replacing terms like "AuDHD mind" and "analytical response" with descriptions of physical pressure, crystalline logic, and the active *tracing* of data, the writing successfully integrates Gemma's unique cognitive abilities into the action. This makes her intelligence feel less like a character trait that needs explaining and more like a powerful, natural force that drives the plot, significantly increasing the stakes and the reader's emotional investment in her success.
+The overall narrative shift is a decisive move from **Internal Reflection to External Action.** The edits consistently function to eliminate descriptive padding, emotional meandering, and secondary scene confirmations. By consolidating the panic/reset sequences (Changes 1, 5, 8) and ruthlessly cutting the editorial passes (Changes 6, 7), the narrative gains significant velocity. The protagonist's transformation is no longer a slow, psychological process; it is a rapid, physical, and calculated event. The reader is now positioned not as an observer of her change, but as a witness to her execution of a plan.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
