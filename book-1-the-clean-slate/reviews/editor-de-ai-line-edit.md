@@ -6,7 +6,7 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 34
+open_actions: 33
 completed_actions: 5
 chapters_reviewed:
 - 23-the-laptop-breakthrough
@@ -22,19 +22,19 @@ chapters_reviewed:
 - 15-the-red-herring-collapses
 - 16-the-library-stakeout
 has_markup: true
-updated_at: '2026-12-08T09:14:51.566286+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/16-the-library-stakeout.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/16-the-library-stakeout-de-ai-line-edit.diff.json
+updated_at: '2026-12-08T09:16:27.164883+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/17-croft-in-the-shadows.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/17-croft-in-the-shadows-de-ai-line-edit.diff.json
 applied: true
-quality_score: 100
-quality_score_before: 100
-added_words: 24
-removed_words: 129
+quality_score: 88
+quality_score_before: 88
+added_words: 66
+removed_words: 345
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 34 (5 done) · **Chapters Reviewed:** 12
+**Status:** Open Actions · **Open Actions:** 33 (5 done) · **Chapters Reviewed:** 12
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -349,10 +349,118 @@ The overall narrative shift in this pass is a transition from **overwritten desc
 <!-- /CHAPTER:14-the-partner-s-escrow -->
 
 <!-- CHAPTER:17-croft-in-the-shadows -->
-### Chapter 17: Stitched Duplicate Beat (`17-croft-in-the-shadows`)
-*Source:* Structural & Emotional Review · *Updated:* 2026-12-08 02:01 UTC
+### Croft in the Shadows (`17-croft-in-the-shadows`)
+*Score:* 88 -> 88/100 · *Markup:* +66 / -345 words (24 passages) · *Status:* Applied · *Updated:* 2026-12-08 09:16 UTC
 
-- [ ] `17-croft-in-the-shadows`: Cut the doubled paste of Croft's thumb brushing below Gemma's ear and the *"Vance's Section 47 release"* speech (keep one clean version and trim lecture bloat).
+## InkForge Editorial Audit: Chapter 17: Croft in the Shadows
+
+**Mode:** CONTINUITY / DEVELOPMENTAL EDITORIAL
+**Heat Level:** 2/5 (Intellectual Tension)
+**Overall Assessment:** The chapter is highly effective. The tension between Gemma's hyper-logical, contained sovereignty and Croft's raw, grounded, procedural authority is the core strength of the piece. The West Midlands setting is well-grounded, and the stakes (NCA, Hollis Syndicate, systemic corruption) are appropriately high. The pacing is excellent, moving from atmospheric dread to explosive confrontation and actionable mission briefing.
+
+The primary areas for refinement involve trimming minor instances of stylistic inflation and eliminating narrative redundancy to maintain the razor-sharp, understated quality of the prose.
+
+---
+
+### 🛠️ Continuity & Structural Audit
+
+**Timeline Consistency:**
+*   **Status:** Green. The chapter successfully bridges the high-stakes discovery (Ch 16: Library Stakeout) with the operational deployment (Ch 18: Office Search). The information exchange (the escrow audit) provides the necessary catalyst for the subsequent action.
+*   **Knowledge Asymmetry:** Maintained. Gemma holds the systemic map (the ledger, the shell companies, the NHS internal data); Croft holds the procedural power (the warrant, the raid, the arrest). This dynamic is crucial and well-executed.
+
+**West Midlands Voice Authenticity (UK Realism Guardrail):**
+*   **Status:** Green. The use of `Mondeo`, `Perry Barr`, `Section 47`, `NCA`, `solicitor`, and the specific character voices (Croft's Black Country gravel, Gemma's clinical precision) are authentic and consistent with the established dossiers.
+*   **Refinement Note:** Ensure Croft's language remains grounded in the *physicality* of her experience—the smell of diesel, the scuffed boots, the relentless exhaustion—as this is more authentic than relying solely on dialect.
+
+**Pacing & Tension:**
+*   **Status:** Green. The scene builds perfectly: Atmosphere $ightarrow$ Standoff $ightarrow$ Physical Proximity $ightarrow$ Intellectual Duel $ightarrow$ Tactical Resolution. The climax (the raid/the deadline) is well-earned.
+
+### 🔪 Sloptrim & Humanizer Audit (AI Clichés & Redundancy)
+
+**Pattern Detection:**
+*   **§1 Staging/Inflation:** Occurs when Gemma's internal state is described using overly perfect or dramatic metaphors (e.g., "a perfect, terrifyingly beautiful geometric shape of proof"). This slightly drains the realism.
+*   **§2 Redundancy:** The entire sequence involving Croft's hand, the whisper, and the *What are you prepared to sacrifice?* question is repeated almost verbatim in the final third of the chapter. This is a significant narrative drag and must be consolidated.
+*   **§3 Over-Description:** Some sensory details (e.g., the concrete being "porous aggregate" and "metallic grit") are slightly over-engineered. A simpler, more immediate description often lands harder in noir.
+
+---
+
+### ✅ Concrete Action Items
+
+Please implement the following edits to tighten the prose and enhance the realism:
+
+**[ ] Eliminate Redundancy:** Delete the second, near-identical sequence where Croft's hand touches Gemma's neck and the question "What are you prepared to sacrifice?" is posed. Use the first instance to establish the tension, and let the subsequent dialogue carry the weight of the challenge.
+
+**[ ] Ground Gemma's Internal Monologue:** Soften the description of Gemma's focus. Instead of describing her logic as a "perfect, terrifyingly beautiful geometric shape of proof," describe the *feeling* of the pattern resolving—the quiet, absolute certainty of the calculation.
+
+**[ ] Sharpen Sensory Detail (Croft):** When describing Croft's appearance, focus less on the list of traits and more on the *effect* they have. For example, instead of "her sleeves were pushed up over thick, pale forearms corded with muscle," try framing it as the sleeves being pulled back, revealing the scars and the work of the years.
+
+**[ ] Trim Atmospheric Inflation:** In the opening paragraphs, simplify the description of the subterranean car park. Replace complex terms like "porous aggregate" with simpler, more immediate, grime-focused language ("cracked concrete," "oil-stained floor").
+
+**[ ] Dialogue Polish (Croft):** Review Croft's final instructions to Henderson. Ensure the jargon (e.g., "Section forty-seven") is delivered with the clipped, impatient authority of someone who has heard it a thousand times, making the jargon sound like a reflex, not a dramatic pronouncement.
+
+---
+*End of Audit.*
+
+#### Narrative Effect of Markup
+***
+
+### Editorial Narrative Notes (De-AI & Line-Edit Pass)
+
+**[Change 1 (replace)]**
+*   **Where / Beat:** Subterranean Car Park Arrival
+*   **What Changed:** Tightened descriptive language and made the weather more active. The prose was streamlined from a lengthy description of a "permeating" stench to a more immediate, clinging "thick, industrial stench." The weather was also upgraded from a generic "dri" to a "soot-grey drizzle that swallowed the streetlamp."
+*   **Narrative Effect:** This edit immediately increases the atmospheric pressure. By making the drizzle an active force that *swallows* the light, the setting becomes less of a passive backdrop and more of an oppressive character, enhancing the sense of isolation and grimness.
+
+**[Change 2 (replace)]**
+*   **Where / Beat:** Character Description (Gemma)
+*   **What Changed:** Minor copy-editing and spelling corrections (e.g., "dishevelled," ensuring the description of the scar is completed).
+*   **Narrative Effect:** This is a polish that ensures the character description is sharp, professional, and consistent, allowing the reader to focus on the physical tension rather than being distracted by minor grammatical flaws.
+
+**[Change 3 (delete)]**
+*   **Where / Beat:** Interrogation/Boundary Test
+*   **What Changed:** Removed a lengthy internal analysis of Croft’s question, specifically the commentary on the question being a "profound, charged test of boundaries."
+*   **Narrative Effect:** This is a crucial cut against exposition. By removing the narrator’s analysis of the moment, the scene becomes more immediate and less self-conscious. The tension is allowed to live purely in the interaction, making the challenge feel more visceral and less academic.
+
+**[Change 4 (replace)]**
+*   **Where / Beat:** Character Contrast/Confrontation
+*   **What Changed:** Minor tightening of the prose to ensure the metaphor lands with maximum impact.
+*   **Narrative Effect:** The edit ensures the contrast between the characters—Gemma's "emerald silk" and Croft's "utilitarian armour"—is delivered with maximum punch. The focus remains on the physical, almost biological tension between them.
+
+**[Change 5 (delete)]**
+*   **Where / Beat:** Confrontation/Warning
+*   **What Changed:** Removed a long, aggressive speech by Gemma detailing the legal consequences of not pursuing the case.
+*   **Narrative Effect:** This cut accelerates the pacing. The original speech was expository, delivering information about the legal system. Removing it forces the tension to be conveyed through non-verbal cues and the immediate, dangerous atmosphere, rather than through a lengthy lecture.
+
+**[Change 6 (replace)]**
+*   **Where / Beat:** Financial Crime Discussion
+*   **What Changed:** Changed the casual phrasing from "not just a domestic beef" to "not just some domestic beef."
+*   **Narrative Effect:** This subtle change grounds the dialogue in more natural, weary, conversational police jargon. It makes Croft sound less like a narrator and more like a seasoned, cynical professional, improving character realism.
+
+**[Change 7 (replace)]**
+*   **Where / Beat:** Evidence Review/Information Exchange
+*   **What Changed:** Streamlined the description of the crime scene ("meticulously scrubbed clean"). Crucially, the edit shifted Gemma’s body language from "shared expertise, not just informant" to "shifting from informant to shared expert," and added the immediate reaction of panic to the Hollis name.
+*   **Narrative Effect:** This is a major shift in relationship dynamics. The edit elevates Gemma’s status from a source of information to a genuine strategic partner, increasing the stakes of their collaboration. The added dialogue heightens the immediate, personal danger.
+
+**[Change 8 (replace)]**
+*   **Where / Beat:** Intimate/High-Tension Moment
+*   **What Changed:** Minor tightening of the phrasing, removing the redundant adverbial phrase "once more."
+*   **Narrative Effect:** The edit increases the immediacy of the physical moment. By stripping away unnecessary words, the reader feels the sudden compression of air and the weight of the secret more acutely.
+
+**[Change 9 (delete)]**
+*   **Where / Beat:** Strategic Planning/Tactics
+*   **What Changed:** Removed a lengthy monologue detailing the strategic, systemic use of audits and legal disclosures.
+*   **Narrative Effect:** This cut focuses the narrative on the immediate, physical threat (the warehouse/Hollis) rather than the abstract legal strategy. It keeps the pace moving toward the action.
+
+**[Change 10 (replace)]**
+*   **Where / Beat:** Final Warning/Climax Setup
+*   **What Changed:** Changed the description of Gemma from the "suburban architect" of chaos to the "quiet centre" of chaos. Also, added Gemma’s immediate, frantic reaction to the Hollis name.
+*   **Narrative Effect:** This subtly redefines Gemma’s role. "Architect" implies control and design; "quiet centre" implies gravity, focus, and essential danger. The added reaction to the Hollis name grounds the high-stakes warning in immediate, personal fear, making the threat feel more personal and less abstract.
+
+***
+
+### Overall Narrative Shift
+
+The cumulative effect of these editorial changes is a decisive shift from **Expository Tension to Immediate, Grounded Stakes.** The original manuscript relied heavily on internal analysis and lengthy strategic monologues (Changes 3, 5, 9) to convey danger. The edited version strips away this academic distance, tightening the prose, accelerating the pacing, and replacing abstract legal discussion with visceral, immediate character dynamics. The narrative moves from *telling* the reader how dangerous the situation is, to *showing* the danger through heightened atmosphere, streamlined dialogue, and the palpable, shared expertise between the characters. The tone is sharper, more cynical, and more focused on the imminent, physical threat.
 <!-- /CHAPTER:17-croft-in-the-shadows -->
 
 <!-- CHAPTER:20-the-unspoken-spark -->
