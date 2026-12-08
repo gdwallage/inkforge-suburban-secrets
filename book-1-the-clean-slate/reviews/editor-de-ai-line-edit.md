@@ -6,17 +6,17 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 2
+open_actions: 5
 completed_actions: 0
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 has_markup: false
-updated_at: '2026-12-08T01:50:24.666160+00:00'
+updated_at: '2026-12-08T01:56:46.367216+00:00'
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 2 (0 done) · **Chapters Reviewed:** 1
+**Status:** Open Actions · **Open Actions:** 5 (0 done) · **Chapters Reviewed:** 1
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -28,8 +28,17 @@ updated_at: '2026-12-08T01:50:24.666160+00:00'
 <!-- /CHAPTER:book-wide-formatting -->
 
 <!-- CHAPTER:23-the-laptop-breakthrough -->
-### Chapter 23: The Laptop Breakthrough (`23-the-laptop-breakthrough`)
-*Source:* Independent Full-Manuscript EPUB Review · *Updated:* 2026-12-08 01:50 UTC
+### Chapter 23: The Laptop Breakthrough — Duplicate Paragraph & Tech Jargon (`23-the-laptop-breakthrough`)
+*Source:* Independent EPUB Review + Plain-English Humanisation Review · *Updated:* 2026-12-08 01:56 UTC
 
 - [ ] `23-the-laptop-breakthrough`: Cut the verbatim duplicate paragraph immediately after Gemma opens the hidden folders (*"Mark wasn't just managing the books for a blackmailer... whilst Chloe sat in the surgery waiting room with her wrists wrapped in crepe bandages... The clean slate was nothing but a meticulously designed façade"*), which currently appears twice in a row with only *while* vs. *whilst* differing.
+- [ ] `23-the-laptop-breakthrough`: Replace tech jargon (*"Thunderbolt interface"*, *"18GB master SQLite database"*) with **"a massive 18-gigabyte ledger"** / **"the syndicate's master database"**, keeping the focus on the glowing progress bar and Mark's breathing.
 <!-- /CHAPTER:23-the-laptop-breakthrough -->
+
+<!-- CHAPTER:book-wide-humanisation -->
+### Clinical, Forensic & Neurodivergent Label Sweep (Humanizing the Prose)
+*Source:* Plain-English Humanisation Review · *Updated:* 2026-12-08 01:56 UTC
+
+- [ ] Replace clinical/forensic textbook phrasing across the book with visceral human words: *epithelial cells* → **"skin cells / DNA"**; *temporal lobe* → **"head"**; *occipital ridge / fourteen-riser trajectory* → **"back of the skull / fourteen stairs"**; *Quaternary Ammonium Stripper* → **"industrial floor stripper"**; *ghost director topology* → **"classic 'ghost director' scam"**.
+- [ ] Replace repeated clinical labels (*"her AuDHD brain"*, *"her AuDHD pattern recognition"*, *"her AuDHD fixation"*, *"high-focus pattern recognition circuits"*) with pure sensory show-don't-tell (e.g. *"Gemma couldn't look away from the wax seal—the tiny, uneven ridges of the council crest"*), keeping *AuDHD* to at most 1–2 intentional self-reflective moments.
+<!-- /CHAPTER:book-wide-humanisation -->
