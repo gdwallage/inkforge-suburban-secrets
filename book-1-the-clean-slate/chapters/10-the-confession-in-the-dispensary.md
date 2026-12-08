@@ -12,29 +12,29 @@ active_secrets:
 
 # Chapter 10: The Confession in the Dispensary
 
-At six-fifteen on Wednesday evening, Oakridge Health Centre was less a place of community care and more a hermetically sealed mausoleum. The evening surgery had ground to a sudden, exhausted halt thirty minutes prior. The reception lights were extinguished, the automated telephone exchange was toggled to the clinical, droning voice of the out-of-hours triage recording, and the smell of floor disinfectant, wet mackintosh, and the dry, metallic ozone of the night air conditioning had congealed into a cold, oppressive weight. Outside, the rain had returned, drumming a steady, insistent rhythm against the polycarbonate skylights of the central corridor, a relentless percussive counterpoint to the silence.
+At six-fifteen on Wednesday evening, Oakridge Health Centre felt less like a place of community care and more like a sealed-off crypt. The evening surgery had ground to a sudden, exhausted halt thirty minutes earlier. The reception lights were out, the automated telephone exchange was stuck on the clinical, droning voice of the out-of-hours triage recording, and the smell of floor disinfectant, wet mackintosh, and the dry, metallic ozone from the night air conditioning had settled into a cold, heavy weight. Outside, the rain had started again, drumming a steady, insistent rhythm against the polycarbonate skylights of the central corridor—a relentless counterpoint to the silence.
 
-Gemma Lewis stood in the dispensary safe room, the heavy British Standard steel door pushed shut behind her with a dull, final thud. It was a vault designed to contain pharmacological peril; tonight, it contained only shattered authority.
+Gemma Lewis stood in the dispensary safe room, the heavy British Standard steel door pushed shut behind her with a dull, final thud. It was a vault built to hold pharmacological peril; tonight, it held only shattered authority.
 
-She did not bother to turn on the buzzing fluorescent strip tubes overhead. Instead, the small, windowless space was illuminated solely by the warm, focused amber beam of an architect’s desk lamp she had carried in from her office. The light sliced through the room, casting long, sharp shadows across the three tiers of the steel drug cabinets, rendering the rows of schedule two ampoules into monuments of fragile, regulated power.
+She didn't bother turning on the buzzing fluorescent strip tubes overhead. Instead, the small, windowless space was lit only by the warm, focused amber beam of an architect’s desk lamp she’d brought in from her office. The light sliced across the room, casting long, sharp shadows over the three tiers of the steel drug cabinets, turning the rows of Schedule Two ampoules into monuments of fragile, regulated power.
 
-Beside the main medicine safe, Dr. Julian Vance sat, or rather, leaned, on a low chrome swivel stool. He had peeled off his suit jacket, tossing the bespoke charcoal wool onto the pharmaceutical destruction drum, a gesture of casual disregard that was utterly at odds with the gravity of the room. His tailored Thomas Pink shirt was unbuttoned at the throat, the crisp collar crumpled and damp with nervous sweat, his dark silk tie trailing over his knee like an abandoned, expensive ribbon. In the dim, focused light, the silver temples of his hair caught no distinguished sheen; his face was a landscape of grey, sallow pallor, the skin beneath his eyes swollen and bruised with a terror that ran deeper than exhaustion.
+Beside the main medicine safe, Dr. Julian Vance sat—or rather, leaned—on a low chrome swivel stool. He had peeled off his suit jacket, tossing the bespoke charcoal wool onto the pharmaceutical destruction drum, a gesture of casual disregard that was utterly out of place in the room. His tailored Thomas Pink shirt was unbuttoned at the throat, the crisp collar crumpled and damp with nervous sweat, his dark silk tie trailing over his knee like an abandoned, expensive ribbon. In the dim, focused light, the silver temples of his hair showed no distinguished sheen; his face was a landscape of grey, sallow pallor, the skin beneath his eyes swollen and bruised with a terror that ran deeper than just being tired.
 
-Between his polished calfskin shoes rested an empty glass tumbler, the faint, lingering scent of peaty single malt clinging to it—the scent of a habit, a coping mechanism, a subtle form of self-sabotage.
+Resting between his polished calfskin shoes was an empty glass tumbler, the faint, lingering scent of peaty single malt clinging to it—the smell of a habit, a coping mechanism, a subtle form of self-sabotage.
 
-"It is a ridiculous notion, this hysteria," Vance began, his voice attempting to re-assume its customary clipped, patrician resonance. He tried to sit upright, straightening the spine that had clearly buckled beneath the weight of the truth. "This entire administrative charade. You—you are overreacting to a logistical oversight, Gemma. I assure you, the supply chain for Schedule Two is robust. The paperwork is meticulous. This... this paranoia about a missing bottle is simply endemic to the NHS, a failure of governance, not, not a criminal enterprise."
+"It’s a ridiculous notion, this hysteria," Vance began, his voice trying to regain its usual clipped, patrician resonance. He tried to sit up straight, straightening the spine that had clearly buckled under the weight of the truth. "This whole administrative charade. You—you are overreacting to a logistical oversight, Gemma. I assure you, the supply chain for Schedule Two is solid. The paperwork is meticulous. This... this paranoia about a missing bottle is just endemic to the NHS, a failure of governance, not, not a criminal enterprise."
 
-He tried to project calm, a cultivated, ruling-class diction that spoke of committees and compliance reviews, but the sound was thin, brittle, and cracked. It sounded like a veneer of expensive porcelain about to fracture.
+He tried to sound calm, using that cultivated, ruling-class diction that spoke of committees and compliance reviews, but the sound was thin, brittle, and cracked. It sounded like expensive porcelain about to shatter.
 
-Gemma remained motionless, her arms folded across her chest. Beneath the tailored wool trousers and cream silk shirt, the emerald plunge bodysuit was warm, a persistent, electric friction against her ribs. The sheer, structured silk felt both defiant and incredibly vulnerable, a deliberate, physical manifestation of her internal state. Her AuDHD brain, which had often felt like an engine idling in winter slush, was humming with a crystalline, cold energy—a hyperfocus so intense it bordered on sensory overload, yet was perfectly controlled.
+Gemma remained motionless, arms folded across her chest. Beneath the tailored wool trousers and cream silk shirt, the emerald plunge bodysuit was warm, a persistent, electric friction against her ribs. The sheer, structured silk felt both defiant and incredibly vulnerable, a deliberate, physical manifestation of her internal state. Her AuDHD brain, which had often felt like an engine idling in winter slush, was humming with a crystalline, cold energy—a hyperfocus so intense it bordered on sensory overload, yet was perfectly controlled.
 
-"It is not a logistical oversight, Julian," she corrected him, her tone level, conversational, utterly devoid of pity or emotional inflection. "The audit trails are not designed to tolerate 'paranoia.' They are designed to tolerate sequential time and physical accountability. The four hundred missing prescription blanks, the temazepam batch numbers, and the midnight exchange on my own gravel drive recorded in Artie Pendelton’s field notebook—those pieces of the puzzle are shifting into alignment. They are not adjacent anecdotes; they are components of a system failure."
+"It is not a logistical oversight, Julian," she corrected him, her tone level, conversational, utterly devoid of pity or emotional inflection. "The audit trails aren't designed to tolerate 'paranoia.' They are designed to tolerate sequential time and physical accountability. The four hundred missing prescription blanks, the temazepam batch numbers, and the midnight exchange on my own gravel drive recorded in Artie Pendelton’s field notebook—those pieces of the puzzle are shifting into alignment. They aren't just adjacent anecdotes; they are components of a system failure."
 
-She allowed the silence to stretch, letting the low, steady hum of the chilled server units from the neighbouring office filter into the safe room.
+She let the silence stretch, letting the low, steady hum of the chilled server units from the neighbouring office filter into the safe room.
 
 "DI Croft knows you were on Roman Road at nine-fifteen on Monday night. She knows your car was idling fifty yards from the gates of 'The Laurels.' And she knows the temazepam bottle found three feet from Roger Sterling’s broken neck came out of this safe."
 
-Vance did not argue. The façade of the professional, the Senior Partner, crumbled. He buried his face in his hands, his broad shoulders shaking with a silent, dry convulsion, the sophisticated tailored shirt suddenly looking too small for the terror it contained.
+Vance didn't argue. The façade of the professional, the Senior Partner, crumbled. He buried his face in his hands, his broad shoulders shaking with a silent, dry convulsion, the sophisticated tailored shirt suddenly looking too small for the terror it contained.
 
 "I didn't kill him," he choked out into his palms, the words a wet, ragged whisper. "I swear to you, Gemma. On my children's lives. On my mother's soul. I did not lay a finger on Roger Sterling."
 
@@ -68,23 +68,23 @@ Gemma felt a slow, deep settling in her chest. She watched him, not with the det
 
 "Sterling called you here?" Gemma asked, stepping forward. The movement was deliberate, not aggressive, but utterly invasive. She closed the distance until the polished leather of her loafer rested against the toe of his expensive, highly polished dress shoe. She was leaning in, reducing the necessary professional space between them until the air itself felt charged, thin, and dangerous.
 
-"On my direct clinical line," Vance confirmed, his voice cracking, a sound like thin glass shattering. "He said the ten thousand pounds cash at Minworth Basin wasn't enough. He said the price of silence had doubled. He said the... the materials he had were too valuable to settle for a single lump sum."
+"On my direct clinical line," Vance confirmed, his voice breaking, sounding like thin glass. "He said the ten thousand pounds cash at Minworth Basin wasn't enough. He said the price of silence had doubled. He said the... the materials he had were too valuable to settle for a single lump sum."
 
-"What materials, Julian?" Gemma pressed. Her voice, usually so measured, possessed a new, dangerous undertone—the sound of a finely calibrated machine operating at peak tension. "Not just photographs of you in a harness at *The Sanctuary*. What else did he have?"
+"What materials, Julian?" Gemma pressed. Her voice, usually so measured, held a new, dangerous edge—the sound of something finely tuned running too hot. "Not just photographs of you in a harness at *The Sanctuary*. What else did he have?"
 
-Vance swallowed hard, his Adam's apple bobbing violently, a frantic, visible motion. He looked down at the industrial vinyl floor, his gaze fixed on the minute scuffs and stains, unable to hold her eye.
+Vance swallowed hard, his Adam's apple bobbing violently. He looked down at the industrial vinyl floor, fixed on the scuffs and stains, unable to hold her eye.
 
-"Digital video," he rasped, the word sounding foreign, shocking, pulled from a vault of suppressed humiliation. "Three weeks ago. A private session in the vaulted cellar beneath the old Aston building. Mistress Vivienne had me... she had me bound to the St. Andrew's cross. Blindfolded. Wrists secured in sheepskin cuffs. I was on my knees, Gemma. Weeping. Begging her to take the burden away. Begging her to command me."
+"Digital video," he rasped, the word sounding foreign, pulled from a vault of suppressed humiliation. "Three weeks ago. A private session in the vaulted cellar beneath the old Aston building. Mistress Vivienne had me... she had me bound to the St. Andrew's cross. Blindfolded. Wrists secured in sheepskin cuffs. I was on my knees, Gemma. Weeping. Begging her to take the burden away. Begging her to command me."
 
-A profound, shuddering tremor ran through Vance’s frame—a violent oscillation that was not of disgust, but of raw, remembered ecstasy mixed with lethal terror. It was the visceral truth of a secret so massive it threatened to unbalance his entire existence.
+A profound tremor ran through Vance’s frame—a violent oscillation of raw, remembered ecstasy mixed with lethal terror. It was the visceral truth of a secret so massive it threatened to unbalance his entire existence.
 
 "For twenty-five years," he whispered, the admission tearing out of him, "forty patients a day have placed their lives in my hands. My wife looks at me and sees a family crest and a trust dividend. My partners look at me and see an NHS contract holder. Every hour of my life is spent making decisions that cannot fail. Do you have any idea what it feels like to have that weight crushed into your skull every day until you want to smash your head against the steering wheel?"
 
 Gemma let the monologue wash over her. She did not recoil. She registered the narrative, the extreme articulation of professional stress, and filed it away under the header: *Unbearable Burden*.
 
-In that moment, beneath the clinically sterile, refrigerated hum of the dispensary, she felt a startling kinship. She recognized the core truth of his statement. She had spent eight years carrying the domestic control of Number 4 The Wickets—managing Mark’s moods, cooking the meals, soothing the children, hiding her own desires—until her soul had turned to a brittle, polished ice. The illusion of domestic order was just as much a crushing weight as his professional one. The need to control the system, to ensure the ledger balanced, whether it was corporate finances or a child’s lunchbox, was the fundamental engine of her life.
+In that moment, beneath the clinically sterile, refrigerated hum of the dispensary, she felt a startling kinship. She recognized the core truth of his statement. She had spent eight years carrying the domestic control of Number 4 The Wickets—managing Mark’s moods, cooking the meals, soothing the children, hiding her own desires—until her soul had turned to a brittle, polished ice. The illusion of domestic order was a crushing weight, just like his professional one. The need to control the system, to ensure the ledger balanced, whether it was corporate finances or a child’s lunchbox, was the fundamental engine of her life.
 
-"So you paid him," Gemma said softly, the words perfectly level, devoid of moral judgement, purely transactional.
+"So you paid him," Gemma said softly, the words perfectly level, purely transactional.
 
 "I gave him five thousand pounds in cash behind the pavilion at the golf club," Vance nodded frantically, the motion jerky and unstable. "And then he demanded the blank prescription pads. Two pads. Four hundred green FP10 forms. He said he had an off-the-books buyer who would pay ten pounds a leaf. I took them from Carton Three using my master key while you were at lunch on Thursday."
 
@@ -94,11 +94,11 @@ In that moment, beneath the clinically sterile, refrigerated hum of the dispensa
 
 Gemma didn’t flinch at the sheer scale of the demand. It was just another variable in the equation. "Did you take the cash?"
 
-"I couldn't raise it!" Vance cried out, the control finally snapping, his voice echoing off the unforgiving steel drug cabinets. "I went to the Shell garage on Chester Road to pull three thousand from my private savings cards. That was all the cash machines would dispense before the daily fraud limit tripped. I drove to Wayside Drive. I turned into the avenue at nine-fifteen."
+"I couldn't raise it!" Vance cried out, the control finally snapping, his voice echoing off the steel drug cabinets. "I went to the Shell garage on Chester Road to pull three thousand from my private savings cards. That was all the cash machines would dispense before the daily fraud limit tripped. I drove to Wayside Drive. I turned into the avenue at nine-fifteen."
 
-Vance paused, the carefully cultivated air of upper-crust entitlement momentarily faltering as he stared at the dark corner where the Schedule 2 ampoules were stored. He didn't look at Gemma, but at the rattling steel cabinet, as if its metallic groan was somehow echoing the precariousness of his entire life.
+Vance paused, the cultivated air of upper-crust entitlement momentarily faltering as he stared at the dark corner where the Schedule 2 ampoules were stored. He didn't look at Gemma, but at the rattling steel cabinet, as if its metallic groan was echoing the precariousness of his life.
 
-“You find this... tedious, don’t you, Gemma?” he began, the patrician arrogance returning, polished and defensive, a veneer of sophisticated malaise. He ran a manicured hand over the slight stubble on his jaw, the movement slow and deliberate. “The tediousness of it all. The paper trail, the audits, the relentless scrutiny of the NHS. It is exhausting. We are people, you know. We have lives, obligations, commitments. Not just ledger entries and running balances.”
+“You find this... tedious, don’t you, Gemma?” he began, the patrician arrogance returning, polished and defensive. He ran a manicured hand over the slight stubble on his jaw, the movement slow and deliberate. “The tediousness of it all. The paper trail, the audits, the relentless scrutiny of the NHS. It is exhausting. We are people, you know. We have lives, obligations, commitments. Not just ledger entries and running balances.”
 
 He leaned forward, dropping the voice to a conspiratorial, low rumble—a privileged complaint. “Do you know the effort it takes to maintain the appearance of perfect solvency in this climate? The FCA is becoming frightfully intrusive. It’s not the prescribed medication that causes distress, you see. It is the sheer *volume* of the lifestyle required to maintain one’s station.”
 
@@ -106,15 +106,15 @@ Gemma watched him, her expression utterly neutral, a perfect mirror reflecting t
 
 "The Sanctuary," she prompted softly, letting the single word hang in the ozone-tinged air.
 
-Vance flinched, the word hitting him like a physical blow. The facade cracked, revealing the raw, panicked man beneath the bespoke Savile Row tailoring. His face drained of colour, the pallor suddenly sickly, and he slumped back against the worn vinyl upholstery of the swivel stool.
+Vance flinched, the word hitting him like a physical blow. The facade cracked, revealing the raw, panicked man beneath the bespoke Savile Row tailoring. His face drained of colour, suddenly sickly, and he slumped back against the worn vinyl upholstery of the swivel stool.
 
-“That… that is a separate matter,” he muttered, but the resistance was gone. The control, which he had maintained with such painstaking, exhausting effort, finally snapped. He gripped his temples with both hands, the polished fingernails pressing into the skin, and the cultivated diction dissolved into a breathless, terrified rush.
+“That… that is a separate matter,” he muttered, but the resistance was gone. The control, which he had maintained with such painstaking effort, finally snapped. He gripped his temples with both hands, the polished fingernails pressing into the skin, and the cultivated diction dissolved into a breathless, terrified rush.
 
 “The Sanctuary. Yes. Extortion. £5,000 a month, Gemma. They take it from the partners. From the private wealth funds. Not from the clinic, mind you. It is pure, unadulterated, private leverage. They trade in secrets and discreet favours. People think we’re just discussing chronic pain, but we’re discussing how to keep the wheels of this rotten city turning.”
 
 He inhaled sharply, the sound rattling against the heavy, insulated steel of the nearby storage cabinet. “I was entangled, you see. Not just in the financial rot, but in the sheer, awful pressure of the maintenance. And when the cash demand came—when the requirement for the final, brutal payment was issued—I couldn’t raise it!”
 
-He stopped, his eyes dilating, fixed on the dark corner of the safe room, seeing the wet, treacherous gravel of a Monday night. The shift in his physical posture—from the upright, arrogant partner to the broken supplicant—was absolute.
+He stopped, his eyes dilating, fixed on the dark corner of the safe room, seeing the wet, treacherous gravel of a Monday night. The shift in his posture—from the upright, arrogant partner to the broken supplicant—was absolute.
 
 “I went to the Shell garage on Chester Road to pull three thousand from my private savings cards. That was all the cash machines would dispense before the daily fraud limit tripped. I drove to Wayside Drive. I turned into the avenue at nine-fifteen.”
 
@@ -136,17 +136,17 @@ Vance broke. The confession, which had been a slow, agonizing bleed, erupted int
 
 Gemma’s mind snapped into diagnostic precision, isolating the variable: *The skin was still warm*. That detail did not fit the expected narrative of a sudden, violent altercation that had occurred much earlier. It implied proximity, timing, and an immediate, fatal failure.
 
-"Did you hear anything?" she pressed, leaning down, her face inches from his, her voice dropping to a low, intensely focused register. The smell of antiseptic and old paper, usually benign, suddenly seemed sharp and metallic, like blood. "Did you hear anyone in the house?"
+"Did you hear anything?" she pressed, leaning down, her face inches from his, her voice dropping to a low, focused tone. The smell of antiseptic and old paper, usually benign, suddenly seemed sharp and metallic, like blood. "Did you hear anyone in the house?"
 
-Vance gripped his temples with both hands, his terror absolute. He was a man of immense wealth and breeding, yet here he was, reduced to a whimpering animal in a room designed for medicinal precision.
+Vance gripped his temples with both hands, his terror absolute. He was a man of immense wealth and breeding, yet here he was, reduced to a shaking animal in a room designed for medicinal precision.
 
 “Upstairs,” he whispered, his eyes wide with a desperate, feverish light. “On the first floor. As I knelt over Roger’s body, I heard a floorboard creak in the master bedroom suite. Soft, deliberate footsteps. Someone was searching the study. And then… the sound of the rear conservatory door clicking shut against the patio.”
 
 "You didn't see them?"
 
-"I panicked," Vance sobbed, the remnants of his aristocratic composure now shattered into dust. "I was terrified. A dead man at my feet, my medicine bottle on the floor, someone in the house… If the police found me there, my life was over. I grabbed my envelope of cash from the floor, I ran back to the car, and I drove. I drove down Roman Road like a madman.”
+"I panicked," Vance sobbed, the remnants of his aristocratic composure now shattered. "I was terrified. A dead man at my feet, my medicine bottle on the floor, someone in the house… If the police found me there, my life was over. I grabbed my envelope of cash from the floor, I ran back to the car, and I drove. I drove down Roman Road like a madman.”
 
-He looked up at her, his hands trembling uncontrollably as he reached toward her knees, his posture one of complete, unvarnished submission. The desperation in his eyes was a primal, magnetic force.
+He looked up at her, his hands trembling uncontrollably as he reached toward her knees, his posture one of complete, unvarnished submission. The desperation in his eyes was raw.
 
 “I didn't kill him, Gemma. I swear it. But Croft will never believe me. She’s going to arrest me. She’s going to put my name in the newspapers. Victoria will take the children. The GMC will strike me off.”
 
@@ -156,9 +156,9 @@ He slid off the chrome stool, sinking to his knees on the cold, unforgiving poly
 
 Gemma looked down at him.
 
-The sight of this wealthy, arrogant, fifty-two-year-old man kneeling at her feet in the dim amber light of a drug safe room did not disgust her. Instead, it sent a deep, electric shockwave of profound certainty through her core. It was the feeling of a complex, faulty circuit finally being traced to its singular, catastrophic point of failure. She saw the rot, not just in the house or the street, but in the delicate, fragile architecture of the suburban life he represented. And in that perfect, terrible moment of utter submission, her dormant, structured desire for control flared into an incandescent heat.
+The sight of this wealthy, arrogant, fifty-two-year-old man kneeling at her feet in the dim amber light of a drug safe room did not disgust her. Instead, it sent a deep, cold certainty through her core. It was the feeling of a complex, faulty circuit finally being traced to its singular, catastrophic point of failure. She saw the rot, not just in the house or the street, but in the delicate, fragile architecture of the suburban life he represented. And in that perfect, terrible moment of utter submission, her dormant, structured desire for control flared.
 
-The cold, metallic scent of the high-security safe room was a perfect counterpoint to the warm, alien hum of the emerald silk bodysuit against Gemma’s skin. The fabric felt like a secret, a meticulously folded piece of evidence resting beneath her tailored trousers. She felt the emerald silk bodysuit hum against her skin. She recognized the fundamental truth that Maria Campbell had understood for decades: power was an illusion, maintained only by the compliance of those who served. Julian Vance was not her master; he was her subject.
+The cold, metallic scent of the high-security safe room was a perfect counterpoint to the warm, alien hum of the emerald silk bodysuit against Gemma’s skin. The fabric felt like a secret, a meticulously folded piece of evidence resting beneath her tailored trousers. She recognized the fundamental truth that Maria Campbell had understood for decades: power was an illusion, maintained only by the compliance of those who served. Julian Vance was not her master; he was her subject.
 
 He was a man who existed in the highly polished stratosphere of the West Midlands establishment, a man whose life was built on the comforting, unassailable edifice of status. He was arrogant, entitled, and utterly convinced of his own immunity.
 
@@ -166,7 +166,7 @@ He was a man who existed in the highly polished stratosphere of the West Midland
 
 Gemma did not flinch. She moved slowly, deliberately, allowing the silence to stretch until it felt taut, like the high tension wire running across the roof of the surgery. “The disposal of controlled substances is a matter of statutory compliance, Dr. Vance. And the Misuse of Drugs Regulations 2001 requires absolute, verifiable accuracy. My role, as Practice Manager, is to ensure the integrity of the entire system. And the system, Doctor, has a discrepancy.”
 
-She walked closer, her heels clicking a steady, hypnotic rhythm against the linoleum floor, each sound a perfect, measured punctuation mark. The low, rattling sound of the steel safe door, which she had just closed, seemed to amplify the clinical coldness of the space.
+She walked closer, her heels clicking a steady, hypnotic rhythm against the linoleum floor. The low, rattling sound of the steel safe door, which she had just closed, seemed to amplify the clinical coldness of the space.
 
 “You did not go to Wayside Drive on Monday night,” Gemma said, her voice cool and measured, stripped of any inflection that might suggest emotion. “You were at the Shell garage on Chester Road, as your debit card receipt proves. The transaction logged under your personal account at 23:47 hours. You did not enter that house, and you did not see Roger Sterling’s body.”
 
@@ -174,7 +174,7 @@ Julian Vance’s polished composure finally fractured. He blinked, his carefully
 
 “The debit card receipts are filed under your personal financial records, Doctor. My team manages the clinical records, but we also oversee the administrative audit trails,” Gemma replied. She stepped forward, forcing him to meet her gaze. “And the temazepam bottle was destroyed under Waste Exemption T28 on Tuesday afternoon. The manifest is signed by you, and witnessed by me. If DI Croft wants to challenge an NHS destruction certificate, she has to fight the Crown on the validity of the waste disposal process. And frankly, Doctor, she doesn’t have the ammunition for that.”
 
-The cold logic of the statement hit him like a physical blow. The safety he had relied upon—the bureaucracy, the anonymity of his executive position, the inertia of the state—was suddenly rendered irrelevant by a meticulous spreadsheet and a piece of plastic card.
+The cold logic of the statement hit him. The safety he had relied upon—the bureaucracy, the anonymity of his executive position, the inertia of the state—was suddenly rendered irrelevant by a meticulous spreadsheet and a piece of plastic card.
 
 Julian slumped slightly, leaning against the steel counter, his breath becoming ragged. The weight of the deception, the sheer effort of maintaining the lie, seemed to press down on him.
 
