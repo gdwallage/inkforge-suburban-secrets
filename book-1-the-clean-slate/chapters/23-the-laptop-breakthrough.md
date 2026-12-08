@@ -111,6 +111,8 @@ Power of Attorney: Granted unconditionally to Davies Wealth Management (Authoris
 
 Gemma’s jaw tightened until the bone ached, the sudden, visceral certainty of the pattern triggering a protective, hyperfocused spike of adrenaline. It was the classic ‘ghost director’ topology documented by the UK Financial Intelligence Unit and the National Risk Assessment of Money Laundering.
 
+Her domestic cage—her engagement, her lie—was over.
+
 Mark had systematically used his younger sister—a vulnerable, twenty-eight-year-old girl with a history of debt, precisely the kind of financial weak spot his family’s history had taught him to exploit—as a straw director for a network of eighteen cash-intensive retail fronts across Birmingham. Vape shops, late-night car washes on the industrial periphery of Digbeth, unbranded tanning salons, and American candy stores near the Ring Road. Each shop took in twenty to thirty thousand pounds in illicit street cash each week, mingled it expertly with legitimate card payments, and routed the cleansed revenue through nominee corporate accounts held at secondary regional lenders.
 
 The financial architecture was genius, terrifyingly so. Every piece of paperwork, every KYC form, had been executed not by a crook, but by a highly competent, ruthlessly pragmatic financier who viewed people as variables in a ledger. Mark hadn't just enabled crime; he had built a corporate camouflage worthy of a Bond villain.
@@ -157,15 +159,11 @@ Mark wasn't just managing the books for a blackmailer. He wasn't just enabling c
 
 Mark was pocketing the extortion proceeds—the human extortion proceeds—from his own fiancée’s primary care nurse. He was drinking thirty-pound champagne in their kitchen while Chloe sat in the surgery waiting room with her wrists wrapped in crepe bandages, terrified that her professional license was going to be incinerated by a regulatory body he had built the legal shield for.
 
-The pattern, crystalline and inescapable, finally snapped into focus. The clean slate was nothing but a meticulously designed façade.
+The pattern, crystalline and inescapable, finally snapped into focus. Her domestic cage—her engagement, her lie—was over. The clean slate was nothing but a meticulously designed façade.
 
-A cold, lethal fury settled into Gemma’s chest—not the hot, hysterical anger that shatters plates, but the calm, surgical detachment of a commanding officer selecting the artillery coordinates. It was a focus so absolute it felt less like an emotion and more like a highly efficient, perfectly tuned machine engaging its primary function.
+She copied the entire .lumina_media_escrow directory onto LEX-01, the transfer completing with clinical perfection. Then, Gemma opened the third, most heavily obfuscated folder: .sec_shadow_vault.
 
-The pattern, crystalline and inescapable, finally snapped into focus. Mark wasn't just managing the books for a blackmailer; he was pocketing the extortion proceeds—the human extortion proceeds—from his own fiancée’s primary care nurse. He was drinking thirty-pound champagne in their kitchen whilst Chloe sat in the surgery waiting room with her wrists wrapped in crepe bandages, terrified that her professional license was going to be incinerated by a regulatory body he had built the legal shield for. The clean slate was nothing but a meticulously designed façade.
-
-She copied the entire `.lumina_media_escrow` directory onto LEX-01, the transfer completing with clinical perfection. Then, Gemma opened the third, most heavily obfuscated folder: `.sec_shadow_vault`.
-
-This folder did not hold scanned PDFs of property deeds or hastily written handwritten notes detailing threats. It held a single, massive 18GB database file: `HOLLIS_DIGBETH_CENTRAL_LEDGER_2024-2026.sqlite`.
+This folder did not hold scanned PDFs of property deeds or hastily written handwritten notes detailing threats. It held a single, massive 18GB database file: HOLLIS_DIGBETH_CENTRAL_LEDGER_2024-2026.sqlite.
 
 It was the digital master archive.
 
@@ -173,7 +171,7 @@ When Darren Hollis torched the Typhoo Wharf warehouse in Digbeth at midnight on 
 
 Mark Davies had kept a private, mirrored digital clone of the entire syndicate database on his personal MacBook, password-protected and hidden behind a dot-directory, just in case he ever needed to negotiate immunity with the Serious Fraud Office.
 
-Gemma dragged the `.sqlite` database onto LEX-01.
+Gemma dragged the .sqlite database onto LEX-01.
 
 The high-speed Thunderbolt interface hummed its imperceptible, focused rhythm in the dark: *Copying 18.2 GB... 12 seconds remaining.*
 
@@ -235,8 +233,6 @@ He looked small, pathetic, and utterly defenseless—a frightened, dishonest lit
 
 Gemma turned silently on her bare feet, slipped through the bedroom door into the upstairs hallway, and walked down toward the kitchen. The cool tile floor was a perfect counterpoint to the sudden, internal furnace of her resolve.
 
-Her marriage was over.
-
-Her domestic cage was demolished.
+Her domestic cage—her engagement, her lie—was over.
 
 And the real game was about to begin.

@@ -6,8 +6,8 @@ style_label: Continuity, Ground Rules & Secrets Audit
 title: Continuity, Ground Rules & Secrets Audit — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 6
-completed_actions: 5
+open_actions: 5
+completed_actions: 6
 chapters_reviewed:
 - 01-the-running-balance
 - 06-the-fall-at-wayside-drive
@@ -16,19 +16,19 @@ chapters_reviewed:
 - 19-the-airport-intercept
 - 23-the-laptop-breakthrough
 has_markup: true
-updated_at: '2026-12-08T07:55:34.453577+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/19-the-airport-intercept.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/19-the-airport-intercept-continuity-audit.diff.json
+updated_at: '2026-12-08T07:56:27.129767+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/23-the-laptop-breakthrough.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/23-the-laptop-breakthrough-continuity-audit.diff.json
 applied: true
-quality_score: 94
-quality_score_before: 94
-added_words: 24
-removed_words: 0
+quality_score: 100
+quality_score_before: 100
+added_words: 66
+removed_words: 194
 ---
 
 # Editor Report: Continuity, Ground Rules & Secrets Audit
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 6 (5 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 5 (6 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -136,10 +136,40 @@ The overall narrative shift is a subtle but crucial move from *definitive catast
 <!-- /CHAPTER:14-the-partner-s-escrow -->
 
 <!-- CHAPTER:23-the-laptop-breakthrough -->
-### Chapter 23 & Book-Wide: "Mrs. Lewis" vs. "Fiancé" vs. "Her Marriage Was Over" (`23-the-laptop-breakthrough`)
-*Source:* Independent Full-Manuscript EPUB Review · *Updated:* 2026-12-08 01:50 UTC
+### The Laptop Breakthrough (`23-the-laptop-breakthrough`)
+*Score:* 100 -> 100/100 · *Markup:* +66 / -194 words (9 passages) · *Status:* Applied · *Updated:* 2026-12-08 07:56 UTC
 
-- [ ] `23-the-laptop-breakthrough`: Resolve marital status inconsistency — Croft repeatedly calls Gemma **"Mrs. Lewis"** while Mark Davies is called **"her fiancé"** throughout, yet Chapter 23 closes with *"Her marriage was over"*. If Gemma kept her surname from an earlier marriage (explaining Leo, Daisy, and "Mrs. Lewis") while engaged to Mark, change *"Her marriage was over"* to *"Her domestic cage—her engagement, her lie—was over"* (or make them consistently married throughout).
+Processed Editor Action:
+- [x] `23-the-laptop-breakthrough`: Resolve marital status inconsistency — Croft repeatedly calls Gemma **"Mrs. Lewis"** while Mark Davies is called **"her fiancé"** throughout, yet Chapter 23 closes with *"Her marriage was over"*. If Gemma kept her surname from an earlier marriage (explaining Leo, Daisy, and "Mrs. Lewis") while engaged to Mark, change *"Her marriage was over"* to *"Her domestic cage—her engagement, her lie—was over"* (or make them consistently married throughout).
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup (Ghostwriter Action: `23-the-laptop-breakthrough`)
+
+#### [Change 1 (insert)]
+**Where / Beat:** Immediate aftermath of realization (The break/The decision).
+**What Changed:** Insertion of the line: "Her domestic cage—her engagement, her lie—was over."
+**Narrative Effect:** This line immediately grounds the abstract realization of "the pattern" into concrete, high-stakes personal stakes. It shifts the emotional register from intellectual discovery to personal liberation, giving the reader a clear, dramatic anchor for Gemma’s motivation. It establishes the emotional weight of the action that is about to follow.
+
+#### [Change 2 (replace)]
+**Where / Beat:** The moment of transition from realization to action (The shift to operational mode).
+**What Changed:** The previous internal monologue about "cold, lethal fury" and "surgical detachment" is replaced by a physical, technical action sequence: copying the `.lumina_media_escrow` directory and opening the `.sec_shadow_vault` folder.
+**Narrative Effect:** This is a crucial shift in pacing and voice. By removing the detailed internal description of her anger, the edit accelerates the scene. The focus moves from *how* Gemma feels to *what* Gemma does. The clinical, precise language used to describe the file transfer ("clinical perfection," "obfuscated folder") reinforces the idea that she is now operating as a highly efficient, detached operative, prioritizing the mission over the emotional fallout.
+
+#### [Change 3 (replace)]
+**Where / Beat:** Technical execution (Data transfer).
+**What Changed:** Minor stylistic change: the capitalization of the file type (`.sqlite` vs. `.sqlite`).
+**Narrative Effect:** While seemingly minor, this change aligns the technical language with the established, precise, and professional tone of the scene. It contributes to the overall sense of meticulousness and high competence, reinforcing the character's technical proficiency during the high-stakes extraction.
+
+#### [Change 4 (replace)]
+**Where / Beat:** Defining the conflict (The resolution of the personal life).
+**What Changed:** Replacement of the simple, declarative statements ("Her marriage was over. Her domestic cage was demolished.") with the more complex, emotionally resonant statement: "Her domestic cage—her engagement, her lie—was over."
+**Narrative Effect:** This elevates the stakes from a simple relationship failure to a systemic failure involving deceit and entrapment. By including "engagement" and "lie," the edit deepens the subtext of her past life, making her current, high-risk actions feel more justified and desperate. The use of the em-dash allows the concept of the "cage" to be defined by the specific betrayals, giving the statement more narrative punch.
+
+***
+
+### Overall Narrative Shift
+
+The overall narrative shift is a deliberate and effective move from **Internal Conflict to External Action.** The edits successfully streamline the emotional preamble, replacing lengthy descriptions of internal rage with immediate, concrete technical actions. This transition accelerates the pacing, solidifies Gemma's transformation from a conflicted individual into a highly focused, professional operative, and elevates the personal stakes (the "cage") from a simple marital issue to a complex web of deceit and systemic entrapment.
 <!-- /CHAPTER:23-the-laptop-breakthrough -->
 
 <!-- CHAPTER:rewind-audit-architecture -->
