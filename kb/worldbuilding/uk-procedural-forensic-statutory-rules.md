@@ -1,26 +1,14 @@
-# Procedural, Forensic & Statutory Rules of the World (England & Wales)
+# Series-Specific Forensic, Financial & Statutory Anchors (Suburban Secrets)
 
-To maintain documentary-level verisimilitude, all investigative, financial, and clinical scenes must adhere to authentic UK statutory frameworks.
+> General English & Welsh law, NHS GP surgery, and UK policing frameworks are provided by InkForge's UK Realism & Crime Research skills. This file locks the **exact story-specific anchors** used across Books 1–5.
 
-## 1. NHS Clinical Governance & Controlled Drugs Regulations
-1. **Controlled Drugs Storage & Access:** Under the *Misuse of Drugs (Safe Custody) Regulations 1973*, Schedule 2 drugs (morphine, diamorphine) must be kept in a locked steel cabinet bolted to a solid wall or floor. Access is restricted to authorised clinicians and the designated Practice Manager.
-2. **Dispensary Running Balances:** Regulated by the *Misuse of Drugs Regulations 2001* and *CQC GP Mythbuster 28*. Every single dose administered, received, or discarded must be recorded in the physical, bound Controlled Drugs Register in permanent ink. Liquid balances must be verified visually; tablet counts must match running balances to the unit.
-3. **Prescription Form Stationery (FP10s):** Blank NHS prescription forms are serialised security stationery (e.g., batch `OAK-8840` through `OAK-8879`). Surgeries must maintain a physical delivery and distribution log. Pads must never be left unattended in consulting rooms and must be locked in a secure stationery safe overnight.
-4. **Waste Destruction & Witnessing:** Disposal of patient-returned or expired Schedule 2 Controlled Drugs requires denaturing using an approved chemical kit (coagulating gel) and must be witnessed and countersigned by an authorised external witness (CDLO or CQC Inspector) under an Environment Agency **T28 Waste Exemption** manifest.
-
-## 2. Economic Crime, Nominee Topologies & Fraud Statutes
-1. **Nominee & Ghost Directors:** Under the *National Risk Assessment of Money Laundering 2025* and Sayari typologies, syndicates register vulnerable individuals (straw directors — e.g., Mark's younger sister Tanya Davies at `14 High Street Vape Ltd`) at Companies House as Persons with Significant Control (PSCs) to shield true beneficial owners, using standard nominee indemnity agreements.
-2. **Cash-Intensive Fronts:** Illicit cash from narcotics and unlicensed gaming is commingled with legitimate point-of-sale card revenue through high-turnover retail fronts (vape shops, unbranded car washes, tanning salons, convenience stores), exploiting banking thresholds under the *Money Laundering Regulations 2017*.
-3. **Client Escrow Accounts:** Regulated by the Solicitors Regulation Authority (SRA) and Council for Licensed Conveyancers (CLC). Client money in escrow (e.g., Barclays Escrow Account `9941-B`) cannot be disbursed without dual-factor client authorisations and verified Land Registry title numbers. Embezzlement uses forged powers of attorney routing capital to offshore hubs (Nicosia, Limassol, Cyprus).
-
-## 3. Police Procedure, Warrants & Evidence Admissibility
-1. **Police and Criminal Evidence Act 1984 (PACE):**
-   - **Section 19 (General Power of Seizure):** Officers lawfully on premises may seize evidence if they have reasonable grounds to believe it was obtained through an offence or is evidence of an offence.
-   - **Section 47 (Pre-Charge Bail):** Custody sergeants may release suspects on administrative pre-charge bail subject to statutory time limits and travel restrictions.
-2. **Forensic Rapid DNA & Chemical Trace:** Rapid DNA turnaround requires urgent Superintendent authorisation and links biological fluid to the National DNA Database (NDNAD). Trace chemical analysis of quaternary ammonium compounds (*Solv-Strip Forty*) uses spectrophotometry and **365nm ultraviolet excitation swabbing**, revealing persistent conductive salt rings and shoe-sole impressions (such as Tod's Gommino five-stud rubber heels) on porous terracotta tiles.
-
-## 4. Automated AML Interdiction, Coercive Contracts & Technical Sabotage
-1. **Proceeds of Crime Act 2002 (POCA) & UKFIU Suspicious Activity Reports (SARs):** Under POCA 2002 and the *Money Laundering Regulations 2017*, UK banks and regulated institutions must submit SARs to the **UK Financial Intelligence Unit (UKFIU)** upon detecting automated transaction-velocity anomalies across linked nominee accounts, triggering rapid DAML/restraint freezes without tipping off account holders.
-2. **Modern Slavery Act 2015 (Coercive Creator Contracts):** Contractual arrangements combining debt bondage, perpetual digital likeness indemnities, unconscionable termination penalties (£20,000+), and threats of regulatory destruction (NMC/SRA/GDC fitness-to-practise blackmail) constitute statutory coercive exploitation—rendering the contract unenforceable and exposing corporate enablers to criminal liability.
-3. **HSE Submerged Electrical Equipment & BS 7671 Sabotage:** Ornamental water features require **RCD (Residual Current Device)** protection and intact earthed **steel-wire-armoured (SWA)** cabling. Deliberately bypassing the RCD and cleanly severing the copper earth core with wire strippers turns mineral-rich pond water into a lethal shock hazard causing rapid ventricular fibrillation—leaving unmistakable forensic toolmarks proving premeditation over accident.
-4. **Birmingham Canal Navigation (BCN) Hydrology:** 19th-century Digbeth industrial basins (including *Typhoo Wharf* and Lock 4) incorporate manually operated lock paddles, overflow weirs, and underground Victorian storm/flood-control sluices capable of releasing hundreds of thousands of gallons from upper canal pounds into sub-basements within minutes.
+1. **Book 1 — Oakridge Health Centre Dispensary & Prescriptions:**
+   - Controlled Drugs Register running balances (morphine/diamorphine), locked steel cabinet, blank `FP10` security batch `OAK-8840`–`OAK-8879`, and T28 chemical waste-destruction manifest (witnessed by CDLO / CQC).
+   - **Forensic Trace (*Solv-Strip Forty* & 365nm UV):** Quaternary ammonium floor stripper from the Aston trade depot leaves conductive salt rings and five-stud *Tod's Gommino* (size 43) sole impressions under 365nm UV swabbing.
+2. **Books 1–2 — Nominee Directors & Cash Fronts:**
+   - Straw/nominee PSC registration (Mark's sister Tanya Davies at `14 High Street Vape Ltd`) masking beneficial ownership and commingling cash with card POS revenue.
+   - Coercive creator contracts (Book 2) combining debt bondage, perpetual likeness indemnities, £20,000+ termination penalties, and regulatory blackmail (Modern Slavery Act 2015).
+3. **Books 3–4 — Escrow Fraud & Automated SAR Freezes:**
+   - Barclays Escrow Account `9941-B` (forged powers of attorney routing capital to Nicosia/Limassol, Cyprus) and automated bank velocity alerts triggering UKFIU Suspicious Activity Reports / restraint freezes under POCA 2002 without tipping off account holders.
+4. **Book 5 — Sabotage & Birmingham Canal Hydrology:**
+   - Bypassed RCD and severed earth core on submerged SWA pond cabling (BS 7671 / HSE); 19th-century Digbeth canal infrastructure (*Typhoo Wharf* and Lock 4 lock paddles, overflow weirs, and Victorian flood sluices).

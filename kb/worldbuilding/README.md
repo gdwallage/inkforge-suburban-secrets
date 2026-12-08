@@ -1,6 +1,5 @@
 # kb/worldbuilding
 
 ## Documents
-- [ontology-architecture](ontology-architecture.md)
-- [spatial-architectural-atlas](spatial-architectural-atlas.md)
-- [uk-procedural-forensic-statutory-rules](uk-procedural-forensic-statutory-rules.md)
+- [Spatial Architectural Atlas](spatial-architectural-atlas.md)
+- [Series-Specific Forensic, Financial & Statutory Anchors](uk-procedural-forensic-statutory-rules.md)
