@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 43
-completed_actions: 20
+open_actions: 42
+completed_actions: 21
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:35:48.989634+00:00'
+updated_at: '2026-12-08T16:36:13.926586+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 922
-removed_words: 1640
+added_words: 24
+removed_words: 15
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 44 (19 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 43 (20 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -343,7 +343,7 @@ The overall narrative shift across these edits is a deliberate move from **forma
 The sequence where Gemma experiences the system overload and retreats to the cupboard is repeated and overly drawn out. The two versions of the "buzzing" paragraph are redundant, slowing the critical moment of realization. The crash needs to be sharp, immediate, and visceral—a system failure, not a slow fade.
 
 - [x] **Action:** Consolidate the panic/reset sequence. Cut the repetitive internal monologue and merge the two versions of the post-confrontation retreat into a single, powerful, sensory-driven paragraph.
-- [ ] **Action:** Tighten the description of the sensory overload. Instead of listing feelings, focus on how the *data* becomes corrupted (e.g., the numbers blur, the scent becomes overwhelming, the logic fails).
+- [x] **Action:** Tighten the description of the sensory overload. Instead of listing feelings, focus on how the *data* becomes corrupted (e.g., the numbers blur, the scent becomes overwhelming, the logic fails).
 
 ### 2. Knowledge Asymmetry & Climax Impact
 The reveal of Mark Davies is the narrative pivot. It is currently described with a strong emotional impact ("concussive blow to the sternum"), but the physical description of the system failure needs to be tied more directly to her *processing* mechanism. The shift from *procedural* threat (drugs) to *personal/financial* threat (Davies) must feel like a catastrophic data breach.
@@ -2397,59 +2397,23 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +922 / -1640 words (41 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:35 UTC
+*Score:* 100 -> 100/100 · *Markup:* +24 / -15 words (1 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:36 UTC
 
 Processed Editor Action:
-- [x] **Action:** Consolidate the panic/reset sequence. Cut the repetitive internal monologue and merge the two versions of the post-confrontation retreat into a single, powerful, sensory-driven paragraph.
+- [x] **Action:** Tighten the description of the sensory overload. Instead of listing feelings, focus on how the *data* becomes corrupted (e.g., the numbers blur, the scent becomes overwhelming, the logic fails).
 
 #### Narrative Effect of Markup
-### Narrative Effect of the Markup
+### Narrative Note: Change 1 (Replace)
 
-**[Change 1 (replace)]**
-*   **Where / Beat:** Kitchen/Quiet Reflection
-*   **What Changed:** Removed the descriptive sentence about Gemma holding the tea mug ("The rough ceramic was warm against her palm, while t...").
-*   **Narrative Effect:** Tightens the focus. By removing the physical description of the mug, the scene immediately elevates the internal state (the "razor-sharp clarity") above the mundane sensory details of the domestic setting. The focus is purely on her mental shift, accelerating the transition from inertia to precision.
-
-**[Change 2 (replace)]**
-*   **Where / Beat:** Master Bedroom/Mark Davies Sleeping
-*   **What Changed:** Restructured the sentence flow and added specific details about her actions (securing the data *in her pocket* and neutralizing his status).
-*   **Narrative Effect:** Increases the immediacy of the threat and the protagonist's competence. The original description was passive; the revision makes her actions concrete and final. By explicitly stating she secured the data *in her pocket* and neutralized his status, the power dynamic is cemented, shifting the tension from *potential* danger to *realized* control.
-
-**[Change 3 (replace)]**
-*   **Where / Beat:** Second Floor/Arthur Pendelton
-*   **What Changed:** Removed the line break/paragraph separation between the description and the character's name.
-*   **Narrative Effect:** Consolidates the moment. This small structural edit makes the observation of Arthur Pendelton's wakefulness feel less like a separate, lingering thought and more like a quick, integrated piece of environmental data, maintaining narrative momentum.
-
-**[Change 4 (replace)]**
-*   **Where / Beat:** Bi-fold Doors/Self-Reflection
-*   **What Changed:** Removed the line break/paragraph separation between the description of her appearance and the description of her gaze.
-*   **Narrative Effect:** Creates a seamless, powerful image. By combining the physical description (rigid posture, lace, satin) with the psychological description (cold, precise clarity), the edit ensures the reader processes her transformation as a single, unified event, maximizing the impact of her newfound self-possession.
-
-**[Change 5 (replace)]**
-*   **Where / Beat:** Kitchen/Post-Call Reflection
-*   **What Changed:** Streamlined the internal monologue, removing the lengthy description of the phone's "ghost vibration" and focusing the tension on the *act* of transport and the choice of communication.
-*   **Narrative Effect:** Sharpens the stakes. The original passage dwelt on the *feeling* of the danger; the revision focuses on the *action* and the *choice*. This shift moves the tension from abstract anxiety to calculated risk, making her decision to contact Artie Pendelton a deliberate, high-stakes move rather than an emotional reaction.
-
-**[Change 6 (delete)]**
-*   **Where / Beat:** Transition/Suburban Encounter
-*   **What Changed:** Deleted the entire paragraph detailing the "systematic exposure of the underlying rot" and the subtle shift in Karen Croft's eyes.
-*   **Narrative Effect:** Accelerates the pace and streamlines the focus. This cut removes a scene that served as a secondary confirmation of her change. By removing it, the narrative avoids lingering on small, peripheral social interactions, forcing the plot to move directly toward the central conflict.
-
-**[Change 7 (delete)]**
-*   **Where / Beat:** Master Bedroom/Pre-Action
-*   **What Changed:** Deleted the paragraph detailing the setting ("He dark master bedroom...") and the initial description of the bodysuit and the SSD drive.
-*   **Narrative Effect:** Eliminates redundant exposition. This cut is a classic example of "cutting the editorial pass"—removing descriptive padding that slows the action. The scene is now designed to start *in media res* (in the middle of the action), making the physical act of securing the data more immediate and urgent.
-
-**[Change 8 (insert)]**
-*   **Where / Beat:** Master Bedroom/Action Start
-*   **What Changed:** Inserted a new opening paragraph that re-establishes the setting and the physical state of the protagonist (bodysuit, SSD drive) immediately after the door clicks shut.
-*   **Narrative Effect:** Provides necessary grounding while maintaining speed. This insertion serves as a powerful narrative reset. It anchors the reader in the physical reality of the scene (the silk, the cold metal of the drive) immediately after the high-tension external event (the call/meeting), allowing the momentum built in Change 5 to translate into physical, tactile action.
+**Where / Beat:** The moment of transition/awakening.
+**What Changed:** The passive dissolution of her routine ("dissolved," "replacing the fog") was replaced with an active, violent fracturing ("did not dissolve; it fractured," "The static of her routine shattered," "as if a faulty circuit had been violently reset").
+**Narrative Effect:** This edit significantly raises the stakes and shifts the tone from melancholic introspection to sudden, volatile action. By replacing "dissolve" with "fractured," the internal shift is no longer a gentle realization but a violent break—a rupture. The circuit analogy grounds the abstract feeling of clarity in a mechanical, high-tension metaphor, immediately increasing the sense of urgency and precision in her new state of focus.
 
 ***
 
 ### Overall Narrative Shift
 
-The overall narrative shift is a decisive move from **Internal Reflection to External Action.** The edits consistently function to eliminate descriptive padding, emotional meandering, and secondary scene confirmations. By consolidating the panic/reset sequences (Changes 1, 5, 8) and ruthlessly cutting the editorial passes (Changes 6, 7), the narrative gains significant velocity. The protagonist's transformation is no longer a slow, psychological process; it is a rapid, physical, and calculated event. The reader is now positioned not as an observer of her change, but as a witness to her execution of a plan.
+The overall narrative shift moves the character's internal experience from passive resignation to active, high-tension emergence. The original text suggested a quiet, almost graceful shedding of routine; the revised text suggests a violent, necessary demolition. This tightening of the sensory and emotional language signals to the reader that the character is no longer merely contemplating change, but is undergoing a sudden, powerful, and potentially dangerous transformation.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->

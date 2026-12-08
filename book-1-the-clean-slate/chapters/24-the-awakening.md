@@ -15,7 +15,7 @@ At one-fifteen on Sunday morning, the kitchen of Number 4 The Wickets was a stud
 
 Gemma Lewis stood by the vast bi-fold doors, barefoot on the heated ivory porcelain tiles. She had shed the black cashmere wrap, wearing only the Madame Vionnet emerald silk plunge bodysuit. The twenty-two-momme satin pooled against her lower back, conforming to her hips, while the black Chantilly eyelash lace plunged down her sternum, holding her breasts with precise, measured tension.
 
-The silk was warm—infused with her own body heat, shifting against her skin with every measured breath. In this stillness, the low-dopamine inertia of eight years of suburban domesticity dissolved. A razor-sharp clarity settled over her, replacing the fog with a state of frictionless, high-precision focus.
+The silk was warm—infused with her own body heat, shifting against her skin with every measured breath. In this stillness, the low-dopamine inertia of eight years of suburban domesticity did not dissolve; it fractured. The static of her routine shattered, replaced by a sudden, high-precision focus, as if a faulty circuit had been violently reset.
 
 In her right hand, Gemma held an unpainted earthenware mug of smoky Lapsang Souchong tea. The rough ceramic was warm against her palm, while the aroma of pine smoke and cured leaf cut clean through the sterile citrus of the kitchen diffusers.
 
