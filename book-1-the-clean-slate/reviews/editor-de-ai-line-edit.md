@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 44
-completed_actions: 19
+open_actions: 43
+completed_actions: 20
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -342,7 +342,7 @@ The overall narrative shift across these edits is a deliberate move from **forma
 ### 1. Pacing and Redundancy (The Cognitive Crash)
 The sequence where Gemma experiences the system overload and retreats to the cupboard is repeated and overly drawn out. The two versions of the "buzzing" paragraph are redundant, slowing the critical moment of realization. The crash needs to be sharp, immediate, and visceral—a system failure, not a slow fade.
 
-- [ ] **Action:** Consolidate the panic/reset sequence. Cut the repetitive internal monologue and merge the two versions of the post-confrontation retreat into a single, powerful, sensory-driven paragraph.
+- [x] **Action:** Consolidate the panic/reset sequence. Cut the repetitive internal monologue and merge the two versions of the post-confrontation retreat into a single, powerful, sensory-driven paragraph.
 - [ ] **Action:** Tighten the description of the sensory overload. Instead of listing feelings, focus on how the *data* becomes corrupted (e.g., the numbers blur, the scent becomes overwhelming, the logic fails).
 
 ### 2. Knowledge Asymmetry & Climax Impact
