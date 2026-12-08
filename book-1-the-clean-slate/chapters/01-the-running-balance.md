@@ -62,12 +62,6 @@ Vance stood motionless, breathing shallow and rapid, his hands trembling slightl
 
 "I'm not playing," Gemma replied. "I'm doing my job. The audit starts Monday. We have this weekend to conduct a full stock check and compile our response to the Regional network. I suggest we begin now."
 
-She turned to the safe, her fingers already moving to enter the combination lock. She glanced past his shoulder at the wall-mounted desk calendar beside the dispensary door. Next Friday, 4:00 p.m., was circled in urgent, institutional red ink: Birmingham and Solihull Integrated Care Board (ICB) — Comprehensive Annual Clinical Governance & Controlled Drugs Inspection. Seven days. Seven days until the gauntlet.
-
-Gemma replied. "I'm doing my job. The audit starts Monday. We have this weekend to conduct a full stock check and compile our response to the Regional network. I suggest we begin now."
-
-She turned to the safe, her fingers already moving to enter the combination lock. She glanced past his shoulder at the wall-mounted desk calendar beside the dispensary door. Next Friday, 4:00 p.m., was circled in urgent, institutional red ink: Birmingham and Solihull Integrated Care Board (ICB) — Comprehensive Annual Clinical Governance & Controlled Drugs Inspection. Seven days. Seven days until the gauntlet.
-
 Beneath her high-necked clinical cardigan, she felt the snug, continuous pressure of her twenty-two-momme Madame Vionnet emerald silk bodysuit against her ribs. It wasn't a concession to vanity; it was a necessary physical imposition of structure. The smooth, taut fabric held her body captive, a sensory mooring, offering a proprioceptive grounding that was vital. It was the invisible, mechanical weight preventing her nervous system from dissolving into the subtle, humid chaos of the suburban veneer.
 
 To an outside observer, the Controlled Drugs Register was just ink on paper, a routine administrative task. But to Gemma, numbers were physical structures, a kind of fragile, meticulously constructed architecture that could crumble into systemic rot. Her neurodivergent mind had spent years trapped in a domestic fog—a dense, grey silt of careful scheduling, the silent choreography of polite pleasantries with neighbours on gravel drives, and the pervasive, stifling expectation of ‘not causing a scene.’ Yet the moment an anomaly appeared—a sequence that failed, an impossible date, an unaccounted-for gap in the ledger—the fog did not merely lift; it burned away. It was a sudden, crystalline clarity, sharp and cold, delivering a welcome jolt of purpose.

@@ -16,14 +16,14 @@ chapters_reviewed:
 - 19-the-airport-intercept
 - 23-the-laptop-breakthrough
 has_markup: true
-updated_at: '2026-12-08T07:49:31.647907+00:00'
+updated_at: '2026-12-08T07:51:34.635103+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/01-the-running-balance.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/01-the-running-balance-continuity-audit.diff.json
 applied: true
 quality_score: 94
 quality_score_before: 94
-added_words: 104
-removed_words: 156
+added_words: 0
+removed_words: 157
 ---
 
 # Editor Report: Continuity, Ground Rules & Secrets Audit
@@ -34,33 +34,25 @@ removed_words: 156
 
 <!-- CHAPTER:01-the-running-balance -->
 ### The Running Balance (`01-the-running-balance`)
-*Score:* 94 -> 94/100 · *Markup:* +104 / -156 words (4 passages) · *Status:* Applied · *Updated:* 2026-12-08 07:49 UTC
+*Score:* 94 -> 94/100 · *Markup:* +0 / -157 words (3 passages) · *Status:* Applied · *Updated:* 2026-12-08 07:51 UTC
 
 Processed Editor Action:
-- [x] `01-the-running-balance`: Remove Maria's line near the end of Chapter 1 saying *"DI Karen Croft from West Midlands Police is on her way. I spoke to her twenty minutes ago when I found the first printout"* — it contradicts Chapter 3 where Gemma urges calling DI Croft and Maria refuses.
+- [x] `01-the-running-balance`: Cut the unanchored orphan scene at the end of Chapter 1 where Arthur Cross is in the room pressing a wall panel to reveal a safe dialled to `19-52-84` full of Companies House files (belongs to a discarded draft and contradicts Cross's arc in Chapters 3–19).
 
 #### Narrative Effect of Markup
-## Narrative Effect of the Markup
+### Narrative Effect of the Markup
 
-### Change 1 (Deletion)
+**[Change 1 (delete)]**
 
-**Where / Beat:** Arrival at Number 4 / Establishing the setting
-**What Changed:** Removal of the description of the "carefully maintained lie" and the snippet of dialogue about "tidying up after them."
-**Narrative Effect:** This deletion tightens the opening by removing a moment of internalized, judgmental commentary. By cutting the domestic metaphor and the specific dialogue, the narrative immediately shifts from a commentary on social pretense to a focus on the physical reality of the investigation. The setting becomes less of a philosophical backdrop and more of a stage for the impending discovery, accelerating the pace.
-
-***
-
-### Change 2 (Replacement)
-
-**Where / Beat:** Transition to the present day / Establishing the morning atmosphere
-**What Changed:** Replacing a flashback detailing a hidden, tense object (the burner phone) with a detailed description of the mundane, predictable sounds and light of Sunday morning.
-**Narrative Effect:** This is a significant shift in pacing and tone. The original passage created immediate, high-stakes tension centered on a hidden, dangerous object. The replacement slows the momentum dramatically, replacing acute tension with oppressive normalcy. The mundane sounds (the boiler's *thump-click*) become a form of auditory dread, suggesting that the chaotic events of the past are now trapped within a perfect, unyielding routine. This move establishes a mood of melancholic, controlled dread rather than immediate action.
+**Where / Beat:** Initial setup; Character approaching the safe/dispensary area.
+**What Changed:** The detailed description of the wall-mounted calendar, including the specific date (Next Friday), the event (Clinical Governance & Controlled Drugs Inspection), and the internal countdown ("Seven days until the gauntlet").
+**Narrative Effect:** The removal significantly tightens the focus. By deleting the explicit countdown and the formal name of the inspection, the scene shifts from a high-stakes, externally pressured ticking clock to a more immediate, internalized moment of tension. The reader no longer receives a detailed exposition dump about the external threat; instead, the threat is implied by the action (going to the safe) and the dialogue, making the tension feel more organic and less like a plot device announcement.
 
 ***
 
-### Overall Narrative Shift
+**Overall Narrative Shift**
 
-Collectively, these edits move the narrative away from immediate, personalized psychological conflict and toward a more atmospheric, controlled sense of dread. The ghostwriter has prioritized establishing the oppressive weight of the setting—the perfect, yet flawed, domestic environment—over the rapid-fire internal conflict of the characters. The focus shifts from *what* the characters are hiding or judging to *how* the setting itself is actively suffocating them.
+The deletion of this passage streamlines the opening beat, transforming a moment of exposition into a more immediate, pressurized interaction. The original text used the calendar to establish the stakes of the external environment; the revised text trusts the reader to infer the gravity of the situation solely through the characters' actions and dialogue, resulting in a faster, more focused, and less overtly dramatic opening.
 <!-- /CHAPTER:01-the-running-balance -->
 
 <!-- CHAPTER:06-the-fall-at-wayside-drive -->
