@@ -28,14 +28,14 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:44:06.633200+00:00'
+updated_at: '2026-12-08T16:45:22.181607+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 331
-removed_words: 294
+added_words: 76
+removed_words: 85
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
@@ -2397,44 +2397,69 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +331 / -294 words (17 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:44 UTC
+*Score:* 100 -> 100/100 · *Markup:* +76 / -85 words (14 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:45 UTC
 
 Processed Editor Action:
-- [x] **Refine Silk Description:** The description of the bodysuit ("Delicate Chantilly eyelash lace framed her breasts with a continuous, subtle electric friction") is too stylized and clinical. Simplify the description to focus on the *feeling* of the fabric against her skin in the moment, rather than cataloguing the garment's features.
+- [x] **Check for Passive Voice:** Scan for instances where action is described abstractly (e.g., "The atmosphere snapped back"). Rephrase to ensure Gemma and Croft are always the active agents in the scene.
 
 #### Narrative Effect of Markup
 ### Narrative Effect of the Markup
 
-#### Change 1 (replace)
-**Where / Beat:** Dark Master Bedroom / SSD Insertion
-**What Changed:** The description of the bodysuit shifts from being a defensive "shield" to a more intimate "second skin." The description of the data's weight is amplified ("the sheer reality of it was potent"), and the final observation of Mark Davies is sharpened to focus on his diminished state.
-**Narrative Effect:** This edit immediately shifts the subtext from external protection to internal immersion. By changing the bodysuit from a shield to a second skin, the narrator emphasizes her vulnerability and proximity to the danger. The heightened focus on the data's "sheer reality" elevates the stakes, making the physical object (the SSD) feel more psychologically weighty, while the final, sharp observation of Mark Davies establishes the power imbalance in the scene.
+**[Change 1 (replace)]**
+*   **Where / Beat:** Bed scene / Realization of control
+*   **What Changed:** Tightened the phrasing from "now rested inside the drive" to "was contained within the drive."
+*   **Narrative Effect:** This subtle shift increases the finality and certainty of the protagonist's control. By using "contained," the power is presented not as something that merely happened to rest there, but as something intentionally and absolutely held, solidifying her victory over Mark Davies.
 
-#### Change 2 (replace)
-**Where / Beat:** Bi-fold Doors / Initial Appearance
-**What Changed:** Highly technical descriptions of the fabric (e.g., "twenty-two-momme satin," "precise, measured tension") are replaced with highly sensory, evocative language ("weightless whisper," "subtle, charged pressure," "measured breath").
-**Narrative Effect:** This change dramatically heightens the sensual tension. The original language was clinical, suggesting a controlled, almost detached presentation. The revised language makes the garment feel alive and responsive to her body, transforming the description from a fashion statement into a visceral experience. This grounds the scene in immediate, charged intimacy, increasing the reader's awareness of her physical state as she prepares for the confrontation.
+**[Change 2 (replace)]**
+*   **Where / Beat:** Internal moment / Shift in focus
+*   **What Changed:** Replaced the abstract description of inertia fracturing with an active agent: "Gemma's hyper-focus fractured it. The static... and Gemma achieved a sudden, high-precision focus."
+*   **Narrative Effect:** This is a crucial shift from passive description to active agency. It grounds the psychological transition in a specific character action, making the internal shift feel immediate, powerful, and deeply personal rather than a generalized event.
 
-#### Change 3 (replace)
-**Where / Beat:** Dark Master Bedroom / SSD Insertion
-**What Changed:** The descriptor for the bodysuit changes from a defensive "shield" to a more intimate "second skin."
-**Narrative Effect:** Similar to Change 1, this subtle shift moves the focus from external defense to internal sensation. The "second skin" suggests that the danger (the data) is now not just something she is protecting herself *from*, but something that is integrated into her physical being, increasing the sense of inevitable exposure and intimacy.
+**[Change 3 (replace)]**
+*   **Where / Beat:** Observing Mark Davies / Realization of victory
+*   **What Changed:** Named the protagonist ("Gemma realized") and clarified the action, moving from an implied possession to a direct statement: "secured the data in her pocket."
+*   **Narrative Effect:** By naming Gemma as the active agent of the realization, the scene's impact is amplified. It immediately establishes her competence and agency, transforming the observation of the sleeping man into a clear, triumphant moment of her intellectual victory.
 
-#### Change 4 (replace)
-**Where / Beat:** Transition / Pre-Confrontation
-**What Changed:** A lengthy internal monologue detailing the complex logic of the financial deceit and the psychological conflict between fear and inaction is completely removed and replaced with a sudden return to the physical description of the bodysuit and the SSD drive.
-**Narrative Effect:** This is a major pacing shift. By eliminating the intellectual rumination, the narrative accelerates the tension. The editor forces the reader out of the character's analytical mind and back into her body and immediate physical reality. This shift makes the act of inserting the SSD feel less like a calculated, intellectual maneuver and more like a primal, urgent, visceral act of defiance.
+**[Change 4 (replace)]**
+*   **Where / Beat:** Reflection on suburbia / Philosophical critique
+*   **What Changed:** Anchored the abstract concept of the "clean slate" to the character: "The clean slate Gemma sought..."
+*   **Narrative Effect:** This grounds the philosophical critique in the protagonist's personal experience. It makes the commentary on suburban life less of a general observation and more of a deeply felt, personal betrayal, raising the stakes of her quest.
 
-#### Change 5 (replace)
-**Where / Beat:** Dark Master Bedroom / SSD Insertion
-**What Changed:** The bodysuit is described as a "luxurious, barely-there weight" and a "second skin," replacing the previous description of a "tight, expensive weight."
-**Narrative Effect:** This edit refines the tone of the power dynamic. While the bodysuit remains a symbol of her concealed power (the "secret armour"), describing it as "barely-there" softens the constraint. This juxtaposition—a luxurious, delicate garment containing devastating, heavy data—enhances the character's ability to wield immense power while maintaining an appearance of effortless, sensual grace.
+**[Change 5 (replace)]**
+*   **Where / Beat:** Beginning the investigation / Action initiation
+*   **What Changed:** Changed the passive statement ("The systematic process had just begun") to an active declaration: "Gemma began the systematic process."
+*   **Narrative Effect:** This dramatically increases the pacing. It immediately places the reader inside Gemma's action, establishing her not as a reactive participant, but as the deliberate, driving force behind the entire investigation.
+
+**[Change 6 (replace)]**
+*   **Where / Beat:** Internal struggle / Decision moment
+*   **What Changed:** Added the verb "felt" to the statement: "the weight of the evidence felt less fearful than the weight of inaction."
+*   **Narrative Effect:** This subtle change elevates the internal conflict. By shifting from a clinical statement of fact ("was") to a subjective feeling ("felt"), the decision to act is imbued with emotional urgency, making the choice feel less like a calculated equation and more like a necessary, visceral response.
+
+**[Change 7 (replace)]**
+*   **Where / Beat:** Meeting with Croft / Tension building
+*   **What Changed:** (Minimal structural polish, maintaining the tension of the scene.)
+*   **Narrative Effect:** The edit maintains the high tension by focusing intensely on Croft's scrutiny of Gemma's dual identity (intelligence vs. professional disguise), reinforcing the dangerous nature of the meeting and the weight of the evidence being presented.
+
+**[Change 8 (replace)]**
+*   **Where / Beat:** Interrogation / Analyzing the threat
+*   **What Changed:** Completed the active verb phrase: "he was leveraging in" (instead of the incomplete/passive implication).
+*   **Narrative Effect:** This makes the blackmailer's intent more aggressive and intentional. By completing the active verb, the threat is solidified, raising the stakes of the negotiation and making the external danger feel more immediate and calculated.
+
+**[Change 9 (replace)]**
+*   **Where / Beat:** Epiphany / System Reboot
+*   **What Changed:** Changed the passive state of non-acceptance ("was not accepting") to a powerful, active refusal: "Croft, like her, refused to accept."
+*   **Narrative Effect:** This elevates the character's conviction. It transforms the refusal from a passive observation of a flawed system into a powerful, active, and defiant stance, deepening the thematic conflict against complacency.
+
+**[Change 10 (replace)]**
+*   **Where / Beat:** Partnership acceptance / Conclusion of analysis
+*   **What Changed:** (Minimal structural polish, reinforcing the gravity of the scene.)
+*   **Narrative Effect:** The edit reinforces the mutual respect and the profound gravity of the alliance. The finality of the sentence solidifies the partnership as a weighty, serious commitment, rather than a casual agreement.
 
 ***
 
 ### Overall Narrative Shift
 
-The collective narrative effect of these edits is a decisive shift from a story of intellectual calculation and guarded defense to one of heightened, visceral intimacy and urgent vulnerability. The ghostwriter has successfully replaced clinical, technical descriptions with highly sensory, evocative language. By emphasizing the bodysuit as a "second skin" and focusing on the physical weight and charged sensation of the silk, the narrative grounds the high-stakes corporate espionage in a raw, sexualized tension. The character's power is no longer derived solely from her intellect, but from the seamless, dangerous fusion of her physical presence and the destructive evidence she carries.
+The collective effect of these editorial changes is a powerful and consistent shift toward **maximal agency and immediacy**. By systematically converting passive constructions into active verbs and naming the protagonist (Gemma) as the agent in nearly every key moment, the narrative transforms from a detached, intellectual observation of a complex system into a visceral, high-stakes drama driven by a highly competent character. This focus elevates the pacing, deepens the internal conflict, and establishes Gemma not merely as a participant in a case, but as the decisive, active force dismantling the corrupt structures around her.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
