@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 40
-completed_actions: 23
+open_actions: 39
+completed_actions: 24
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -354,7 +354,7 @@ The reveal of Mark Davies is the narrative pivot. It is currently described with
 ### 3. UK Voice & Sensory Detail (Micro-Adjustments)
 The prose is strong, but a few phrases lean slightly toward generalized literary flair rather than grounded West Midlands realism.
 
-- [ ] **Action:** Review the phrase "escalating field of tension." Replace this with a more grounded, physical description of the space (e.g., "the weight of the silence," or "the charged air between them").
+- [x] **Action:** Review the phrase "escalating field of tension." Replace this with a more grounded, physical description of the space (e.g., "the weight of the silence," or "the charged air between them").
 - [ ] **Action:** Ensure the final description of the clinic's smell is consistent with the dossier—it should be aggressively *neutral* and *institutional*, not just "disinfectant."
 
 ***
