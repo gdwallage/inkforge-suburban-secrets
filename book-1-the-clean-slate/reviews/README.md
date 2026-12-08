@@ -15,7 +15,7 @@
 ## Editor Reports & Action Items
 | Editor Style | Status | Chapters Reviewed | Actions |
 | :--- | :--- | :---: | :--- |
-| [De-AI & Line-Edit (Sepia / Humanizer)](./editor-de-ai-line-edit.md) | open | 16 | **51** open / 10 done |
+| [De-AI & Line-Edit (Sepia / Humanizer)](./editor-de-ai-line-edit.md) | open | 17 | **51** open / 10 done |
 | [UK West Midlands Voice & Dialogue](./editor-uk-voice-polish.md) | open | 3 | **4** open / 0 done |
 | [Pacing, Tension & Scene Hooks](./editor-pacing-hooks.md) | open | 6 | **6** open / 0 done |
 | [Continuity, Ground Rules & Secrets Audit](./editor-continuity-audit.md) | open | 6 | **5** open / 6 done |
