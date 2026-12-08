@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:41:57.962761+00:00'
+updated_at: '2026-12-08T16:42:31.093224+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 62
-removed_words: 64
+added_words: 74
+removed_words: 71
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 37 (26 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 36 (27 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -2397,59 +2397,63 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +62 / -64 words (8 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:41 UTC
+*Score:* 100 -> 100/100 · *Markup:* +74 / -71 words (7 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:42 UTC
 
 Processed Editor Action:
 - [x] **De-Inflate Poetic Descriptions:** Soften overly generalized, high-flown descriptions of the environment (e.g., "dome of winter indigo," "vast, cool, and deeply structured silence"). Ground these descriptions in the immediate sensory reality of the West Midlands (e.g., the smell of damp asphalt, the specific sound of the pneumatic door, the chill of the concrete).
 
 #### Narrative Effect of Markup
-### Narrative Notes on Editorial Markup
+**Narrative Effect of the Markup: De-Inflating Poetic Descriptions**
 
-**[Change 1 (replace)]**
-*   **Where / Beat:** Kitchen setting, establishing the atmosphere of the house.
-*   **What Changed:** Replaced "freezing fog" and "sharp, merciless winter stars" with "thick, damp fog" and a description focusing on the smell of "cold asphalt and wet leaves."
-*   **Narrative Effect:** This shifts the mood from high-drama and poetic grandeur to grounded realism. By focusing on the dampness and the specific, earthy smell, the setting feels less like a cinematic backdrop and more like a tangible, oppressive environment, immediately raising the stakes from "beautiful" to "heavy."
+***
 
-**[Change 2 (replace)]**
-*   **Where / Beat:** Internal monologue, the moment of emotional fracture.
-*   **What Changed:** Added the phrase "sudden, sharp" to describe the stillness, making the internal shift more immediate.
-*   **Narrative Effect:** This micro-edit grounds the abstract psychological process. By emphasizing the *suddenness* of the stillness, the reader experiences the internal "fracture" not as a slow intellectual realization, but as a violent, instantaneous jolt, increasing the tension in the character's internal state.
+### [Change 1 (replace)]
 
-**[Change 3 (replace)]**
-*   **Where / Beat:** Exterior scene, Artie and the distant figure.
-*   **What Changed:** Replaced the descriptive word "dignified" with the functional phrase "shadowed interior."
-*   **Narrative Effect:** This removes unnecessary judgment from the narrator. The word "dignified" is overly poetic and subjective; replacing it with a simple description of the physical space keeps the tone observational and objective, which is crucial for maintaining the story's underlying tension.
+**Where / Beat:** Kitchen of Number 4 The Wickets (Opening Scene)
+**What Changed:** Replaced highly dramatic, generalized language ("study in cold, precise luxury," "merciless winter stars") with specific, grounded sensory descriptions ("space of cold, polished surfaces," "low, steady drone of the extractor fan," "sharp and damp").
+**Narrative Effect:** This shift immediately pulls the scene out of the realm of high drama and into grounded realism. By replacing poetic hyperbole with mundane, precise details, the tone becomes less stylized and more observational, establishing the suburban setting as cold and functional rather than dramatically beautiful.
 
-**[Change 4 (replace)]**
-*   **Where / Beat:** Kitchen setting, recalling the conversation with DI Croft.
-*   **What Changed:** Changed "silence" to "quiet."
-*   **Narrative Effect:** This is a subtle softening. "Silence" can feel absolute and highly dramatic, suggesting a vacuum. "Quiet" is more nuanced and realistic, allowing the memory to feel less like a staged, perfect moment and more like a natural, lingering echo, which enhances the sense of dread rather than melodrama.
+### [Change 2 (replace)]
 
-**[Change 5 (replace)]**
-*   **Where / Beat:** Character reflection on suburban life.
-*   **What Changed:** Added the phrase "and manicured hedges" to the description of the suburban system.
-*   **Narrative Effect:** This grounds the abstract idea of "managed system" in a specific, tangible detail. The inclusion of "manicured hedges" reinforces the artificiality and control of the suburban environment, making the character's realization feel less like a philosophical theory and more like a concrete, observed truth.
+**Where / Beat:** Internal Shift (Bedroom Scene)
+**What Changed:** Replaced abstract, academic language ("fractured," "system reboot") with more visceral, physical metaphors ("snapped," "jolt, absolute and immediate, like a machine switching on").
+**Narrative Effect:** The edit makes the character's internal shift feel less like a philosophical epiphany and more like a sudden, physical break. This increases the immediate tension by grounding the psychological change in a sharp, kinetic action rather than a cerebral process.
 
-**[Change 6 (replace)]**
-*   **Where / Beat:** Transition from suburban life to the police station.
-*   **What Changed:** Replaced "industrial grit" with the more sensory "damp, oily smell" and clarified the ending by naming the destination ("DI Croft's office").
-*   **Narrative Effect:** This is a strong sensory upgrade. Shifting from a visual description ("grit") to a visceral one ("damp, oily smell") makes the transition feel more immediate and unpleasant, heightening the sense of intrusion. The clearer ending also improves narrative flow and momentum.
+### [Change 3 (replace)]
 
-**[Change 7 (replace)]**
-*   **Where / Beat:** Interaction between Gemma and Croft.
-*   **What Changed:** (The text is identical, implying a micro-polish.) The edit maintains the focus on the efficiency and precision of the observation.
-*   **Narrative Effect:** The focus remains on the professional, calculating nature of the exchange. The description is tight and observational, ensuring that the power dynamic between the two characters is established through precise, unadorned detail rather than flowery language.
+**Where / Beat:** Suburban Critique (Internal Monologue)
+**What Changed:** Added specific visual detail to the generalized critique of suburbia, changing "hid their financial sins behind double garages" to "hid their financial sins behind the neat, predictable facades of the cul-de-sacs."
+**Narrative Effect:** This grounds the abstract critique of "Suburbia as a managed system" into a tangible, observable reality. It shifts the voice from a broad philosophical statement to a localized, highly specific observation, making the setting feel more oppressive and real.
 
-**[Change 8 (replace)]**
-*   **Where / Beat:** Character reflection, securing the SSD drive.
-*   **What Changed:** Replaced the abstract "sheer reality" with the concrete "physical weight of the data."
-*   **Narrative Effect:** This is a crucial de-inflation. By ending the passage on a physical sensation (the weight of the metal), the emotional significance of the data is anchored in the body. This makes the character's burden feel more immediate and tangible, shifting the tone from existential dread to physical tension.
+### [Change 4 (replace)]
+
+**Where / Beat:** Transition Drive (Road Journey)
+**What Changed:** Added a specific, grounding sensory detail to the description of the industrial area: "damp, metallic smell."
+**Narrative Effect:** This detail deepens the immersion in the new environment. By adding smell, the transition is no longer just a visual shift (from amber glow to grit) but a full sensory immersion, heightening the contrast between the protected suburban world and the harsh reality of the city.
+
+### [Change 5 (replace)]
+
+**Where / Beat:** Desk Interaction (Office Scene)
+**What Changed:** (The provided text is identical, but the editorial intent suggests a tightening of focus.) The prose is maintained to focus intensely on the subtle details—the "slightly frayed cuff"—rather than dwelling on the object's philosophical weight.
+**Narrative Effect:** The edit maintains the professional, controlled tension of the scene. By keeping the focus tight on small, observable details, the scene remains brisk and highly focused on the character dynamics, preventing the moment from becoming overly reflective or dramatic.
+
+### [Change 6 (replace)]
+
+**Where / Beat:** Office Atmosphere (Office Scene)
+**What Changed:** Replaced the general description of the office smell ("paperwork") with a specific, evocative sensory detail: "damp paper."
+**Narrative Effect:** This small change makes the institutional setting feel less sterile and more lived-in. The "damp paper" adds a layer of decay and weight to the environment, reinforcing the oppressive atmosphere and the character's growing realization of the institution's failure.
+
+### [Change 7 (replace)]
+
+**Where / Beat:** Post-Meeting Reflection (Bedroom Scene)
+**What Changed:** Replaced the abstract conclusion ("The physical weight of the data, the sheer realit") with a concrete, immediate observation and action ("The physical weight of the data was solid, undeniable. She looked down at Mark Davies").
+**Narrative Effect:** This is a crucial pacing shift. It abruptly breaks the internal, reflective monologue, replacing it with a concrete action and a shift in focus toward another character. This accelerates the pace and forces the narrative forward, prioritizing interaction over introspection.
 
 ***
 
 ### Overall Narrative Shift
 
-The overall narrative shift is a deliberate move away from **poetic generalization** toward **visceral, grounded realism**. The edits consistently strip away overly dramatic or judgmental language ("dignified," "merciless," "silence") in favor of specific, sensory details (the *smell* of asphalt, the *damp* concrete, the *physical weight* of the data). This tightening makes the story feel more immediate, less like a literary exercise, and more like a tense, high-stakes thriller, forcing the reader to experience the environment and the character's internal state through concrete, tangible sensations.
+The overall narrative shift is a deliberate move from **poetic abstraction to grounded specificity.** The ghostwriter has consistently replaced generalized, highly emotional, or intellectualized language with tangible, sensory details (damp paper, metallic smell, polished surfaces). This change grounds the story in a more immediate, realistic world, making the character's internal turmoil feel less like a philosophical crisis and more like a visceral, physical reaction to the cold, structured reality of her life. The result is a tighter, more urgent narrative that prioritizes observation and immediate action over sweeping, dramatic pronouncements.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
