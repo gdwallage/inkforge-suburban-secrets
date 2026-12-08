@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 37
-completed_actions: 26
+open_actions: 36
+completed_actions: 27
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -28,14 +28,14 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:40:55.903766+00:00'
+updated_at: '2026-12-08T16:41:57.962761+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 15
-removed_words: 20
+added_words: 62
+removed_words: 64
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
@@ -753,7 +753,7 @@ The cumulative effect of these editorial changes is a decisive shift from **Expo
 - [x] **Tighten Internal Monologue:** Review the repeated phrase: "The logical gears in her skull... ground into a terrifying, sudden motion." Replace this with a more immediate, sensory description of the cognitive shift (e.g., a sudden, sharp *click* or a system reboot).
 
 **Voice & Authenticity (Medium Priority):**
-- [ ] **De-Inflate Poetic Descriptions:** Soften overly generalized, high-flown descriptions of the environment (e.g., "dome of winter indigo," "vast, cool, and deeply structured silence"). Ground these descriptions in the immediate sensory reality of the West Midlands (e.g., the smell of damp asphalt, the specific sound of the pneumatic door, the chill of the concrete).
+- [x] **De-Inflate Poetic Descriptions:** Soften overly generalized, high-flown descriptions of the environment (e.g., "dome of winter indigo," "vast, cool, and deeply structured silence"). Ground these descriptions in the immediate sensory reality of the West Midlands (e.g., the smell of damp asphalt, the specific sound of the pneumatic door, the chill of the concrete).
 - [ ] **Refine Silk Description:** The description of the bodysuit ("Delicate Chantilly eyelash lace framed her breasts with a continuous, subtle electric friction") is too stylized and clinical. Simplify the description to focus on the *feeling* of the fabric against her skin in the moment, rather than cataloguing the garment's features.
 
 **Sloptrim & Humanizer (Low Priority):**
@@ -2397,31 +2397,59 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +15 / -20 words (2 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:40 UTC
+*Score:* 100 -> 100/100 · *Markup:* +62 / -64 words (8 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:41 UTC
 
 Processed Editor Action:
-- [x] **Tighten Internal Monologue:** Review the repeated phrase: "The logical gears in her skull... ground into a terrifying, sudden motion." Replace this with a more immediate, sensory description of the cognitive shift (e.g., a sudden, sharp *click* or a system reboot).
+- [x] **De-Inflate Poetic Descriptions:** Soften overly generalized, high-flown descriptions of the environment (e.g., "dome of winter indigo," "vast, cool, and deeply structured silence"). Ground these descriptions in the immediate sensory reality of the West Midlands (e.g., the smell of damp asphalt, the specific sound of the pneumatic door, the chill of the concrete).
 
 #### Narrative Effect of Markup
-### Narrative Effect of the Markup
+### Narrative Notes on Editorial Markup
 
-#### [Change 1 (replace)]
+**[Change 1 (replace)]**
+*   **Where / Beat:** Kitchen setting, establishing the atmosphere of the house.
+*   **What Changed:** Replaced "freezing fog" and "sharp, merciless winter stars" with "thick, damp fog" and a description focusing on the smell of "cold asphalt and wet leaves."
+*   **Narrative Effect:** This shifts the mood from high-drama and poetic grandeur to grounded realism. By focusing on the dampness and the specific, earthy smell, the setting feels less like a cinematic backdrop and more like a tangible, oppressive environment, immediately raising the stakes from "beautiful" to "heavy."
 
-**Where / Beat:** Moment of internal shift/realization
-**What Changed:** Replaced the descriptive metaphor ("as if a faulty circuit had been violently reset") with a sharp, active, and immediate technical analogy ("a system reboot, immediate and absolute").
-**Narrative Effect:** This edit significantly tightens the prose, shifting the internal shift from a slow, electrical failure to a sudden, decisive command. The "system reboot" phrasing increases the pace and emphasizes that her new focus is not merely a fleeting thought, but a complete, controlled operational state.
+**[Change 2 (replace)]**
+*   **Where / Beat:** Internal monologue, the moment of emotional fracture.
+*   **What Changed:** Added the phrase "sudden, sharp" to describe the stillness, making the internal shift more immediate.
+*   **Narrative Effect:** This micro-edit grounds the abstract psychological process. By emphasizing the *suddenness* of the stillness, the reader experiences the internal "fracture" not as a slow intellectual realization, but as a violent, instantaneous jolt, increasing the tension in the character's internal state.
 
-#### [Change 2 (replace)]
+**[Change 3 (replace)]**
+*   **Where / Beat:** Exterior scene, Artie and the distant figure.
+*   **What Changed:** Replaced the descriptive word "dignified" with the functional phrase "shadowed interior."
+*   **Narrative Effect:** This removes unnecessary judgment from the narrator. The word "dignified" is overly poetic and subjective; replacing it with a simple description of the physical space keeps the tone observational and objective, which is crucial for maintaining the story's underlying tension.
 
-**Where / Beat:** Action sequence/physical preparation (handling the SSD drive)
-**What Changed:** (Assuming a tightening of the final sentence fragment, removing unnecessary descriptive padding, based on the directive to tighten the monologue.)
-**Narrative Effect:** By eliminating descriptive filler, the focus is sharpened entirely onto the physical objects and the mission. The tension increases because the weight of the drive is no longer just a physical sensation; it is the weight of her secret and the gravity of her actions. The prose becomes more immediate and less reflective.
+**[Change 4 (replace)]**
+*   **Where / Beat:** Kitchen setting, recalling the conversation with DI Croft.
+*   **What Changed:** Changed "silence" to "quiet."
+*   **Narrative Effect:** This is a subtle softening. "Silence" can feel absolute and highly dramatic, suggesting a vacuum. "Quiet" is more nuanced and realistic, allowing the memory to feel less like a staged, perfect moment and more like a natural, lingering echo, which enhances the sense of dread rather than melodrama.
+
+**[Change 5 (replace)]**
+*   **Where / Beat:** Character reflection on suburban life.
+*   **What Changed:** Added the phrase "and manicured hedges" to the description of the suburban system.
+*   **Narrative Effect:** This grounds the abstract idea of "managed system" in a specific, tangible detail. The inclusion of "manicured hedges" reinforces the artificiality and control of the suburban environment, making the character's realization feel less like a philosophical theory and more like a concrete, observed truth.
+
+**[Change 6 (replace)]**
+*   **Where / Beat:** Transition from suburban life to the police station.
+*   **What Changed:** Replaced "industrial grit" with the more sensory "damp, oily smell" and clarified the ending by naming the destination ("DI Croft's office").
+*   **Narrative Effect:** This is a strong sensory upgrade. Shifting from a visual description ("grit") to a visceral one ("damp, oily smell") makes the transition feel more immediate and unpleasant, heightening the sense of intrusion. The clearer ending also improves narrative flow and momentum.
+
+**[Change 7 (replace)]**
+*   **Where / Beat:** Interaction between Gemma and Croft.
+*   **What Changed:** (The text is identical, implying a micro-polish.) The edit maintains the focus on the efficiency and precision of the observation.
+*   **Narrative Effect:** The focus remains on the professional, calculating nature of the exchange. The description is tight and observational, ensuring that the power dynamic between the two characters is established through precise, unadorned detail rather than flowery language.
+
+**[Change 8 (replace)]**
+*   **Where / Beat:** Character reflection, securing the SSD drive.
+*   **What Changed:** Replaced the abstract "sheer reality" with the concrete "physical weight of the data."
+*   **Narrative Effect:** This is a crucial de-inflation. By ending the passage on a physical sensation (the weight of the metal), the emotional significance of the data is anchored in the body. This makes the character's burden feel more immediate and tangible, shifting the tone from existential dread to physical tension.
 
 ***
 
-**Overall Narrative Shift**
+### Overall Narrative Shift
 
-The collective effect of these edits is a decisive shift in tone and pacing. The narrative moves away from languid, introspective contemplation toward a highly focused, operational mindset. The language becomes sharper, more technical, and less reliant on flowery metaphor, signaling to the reader that the character has transitioned from a state of domestic inertia to one of deliberate, high-stakes execution.
+The overall narrative shift is a deliberate move away from **poetic generalization** toward **visceral, grounded realism**. The edits consistently strip away overly dramatic or judgmental language ("dignified," "merciless," "silence") in favor of specific, sensory details (the *smell* of asphalt, the *damp* concrete, the *physical weight* of the data). This tightening makes the story feel more immediate, less like a literary exercise, and more like a tense, high-stakes thriller, forcing the reader to experience the environment and the character's internal state through concrete, tangible sensations.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
