@@ -10,7 +10,7 @@ open_actions: 0
 completed_actions: 0
 chapters_reviewed: []
 has_markup: false
-updated_at: '2026-12-08T01:50:53.977584+00:00'
+updated_at: '2026-12-08T01:54:24.341211+00:00'
 ---
 
 # Editor Report: Pacing, Tension & Scene Hooks
@@ -44,3 +44,11 @@ updated_at: '2026-12-08T01:50:53.977584+00:00'
 | **Arthur Cross** | Nervous embezzling surveyor | Murders Sterling with tyre lever; scrubs pantry; survives canal ambush, caught in damp trousers at Gate 54 | **Broken Prisoner:** Confesses on video; 20 years minimum, no bail |
 | **Chloe Bennett** | Exhausted 27-yr-old nurse trapped by Lumina Studios contract | Panic alerts Gemma in dispensary; NMC file extracted (Ch. 18); royalty theft uncovered (Ch. 23) | **Protected Survivor:** File in Gemma's hands, clinic role shielded; launches *Book 2: Camera Shy* |
 <!-- /CHAPTER:rewind-character-outcomes -->
+
+<!-- CHAPTER:stakes-motivator-psychology -->
+### Psychological Motivators to Kill, Steal & Cheat (Pacing & Tension Calibration)
+*Source:* `pgvector` Research Synthesis · *Updated:* 2026-12-08 01:54 UTC
+
+- **Existential Cliff (Why Vance & Cross Break):** Emphasize *institutional survival* (GMC erasure, CQC shutdown, bank de-risking as in *American Pain*) and *syndicate retaliation* over petty cash.
+- **Double Extortion (Mark & Lumina):** Mark isn't merely skimming; like double-extortion ransomware, he holds both Chloe's **NMC blackmail file** and her **royalties** hostage—making Gemma's Ch. 23 Touch ID heist feel morally urgent.
+<!-- /CHAPTER:stakes-motivator-psychology -->

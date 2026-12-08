@@ -6,7 +6,7 @@ style_label: Continuity, Ground Rules & Secrets Audit
 title: Continuity, Ground Rules & Secrets Audit — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 10
+open_actions: 14
 completed_actions: 0
 chapters_reviewed:
 - 01-the-running-balance
@@ -16,12 +16,12 @@ chapters_reviewed:
 - 19-the-airport-intercept
 - 23-the-laptop-breakthrough
 has_markup: false
-updated_at: '2026-12-08T01:50:53.977584+00:00'
+updated_at: '2026-12-08T01:54:24.341211+00:00'
 ---
 
 # Editor Report: Continuity, Ground Rules & Secrets Audit
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 10 (0 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 14 (0 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -74,3 +74,15 @@ Chapter 1 shows signs of two different draft versions being stitched together, c
 
 - [ ] `01-the-running-balance`: Strip the Ch. 1 plating-room orphan passage where Cross lectures Gemma & Maria that *"Mark Davies will get away with everything"* and names Hollis's Digbeth vape shops (spoils the slow-burn mystery of Ch. 2–14).
 <!-- /CHAPTER:rewind-audit-architecture -->
+
+<!-- CHAPTER:stakes-motivator-calibration -->
+### Vector-Informed Stakes & Motivator Calibration (Kill, Steal, Cheat)
+*Source:* `pgvector` Research Synthesis (*American Pain*, *Digital Project Practice for Banking*, *The Coffee Trader*, *True Hollywood Noir*) + Editorial Calibration · *Updated:* 2026-12-08 01:54 UTC
+
+Research vectors confirm that white-collar and domestic killers/embezzlers do not risk murder or life sentences for £3,000 pocket money—they act under **existential ruin** (GMC erasure, bank de-risking, syndicate retaliation), **double extortion** (data/reputation hostage), and **compounding multi-million-pound shortfalls** that began as "borrowing".
+
+- [ ] `15-the-red-herring-collapses`: Scale Dr. Vance's glovebox cash / blackmail exposure up from £3,000 to **£45,000+ cash drop (part of £320,000+ cumulative blackmail)** tied to a **£1.8M NHS ICB practice contract** and GMC erasure, so Croft's arrest of Vance carries real institutional weight.
+- [ ] `19-the-airport-intercept`: Scale Arthur Cross's embezzlement motive from £400k to a **£1.85M Digbeth/nominee escrow shortfall** owed to Hollis's syndicate—explaining why Cross murdered Sterling with a tyre lever rather than face syndicate execution.
+- [ ] `21-the-grateful-partner`: Upgrade Gemma's Executive Managing Director package from £3,000/month (£36k/yr) to **£12,000/month (£144k/yr) Isle of Man retainer + 15% clinic equity** (`21-the-grateful-partner` & `24-the-awakening`), giving her genuine financial sovereignty over Mark.
+- [ ] `23-the-laptop-breakthrough`: Calibrate the 72 nominee shell companies on `LEX-01` (18.2 GB SQLite ledger) to **£8.4M+ in annualised West Midlands laundering** and Mark's personal skim from `.lumina_media_escrow` (Chloe Bennett & talent royalties) to **£380,000+**.
+<!-- /CHAPTER:stakes-motivator-calibration -->

@@ -1,7 +1,7 @@
 # Reviews & Editorial Scorecard — The Clean Slate
 
 - **Average Reader Score:** _Pending_
-- **Total Open Editor Actions:** **12**
+- **Total Open Editor Actions:** **16**
 
 ## Reader Reviews & Scores
 | Reader Style | Status | Chapters Reviewed | Score |
@@ -18,5 +18,5 @@
 | [De-AI & Line-Edit (Sepia / Humanizer)](./editor-de-ai-line-edit.md) | open | 1 | **2** open / 0 done |
 | [UK West Midlands Voice & Dialogue](./editor-uk-voice-polish.md) | resolved | 0 | **0** open / 0 done |
 | [Pacing, Tension & Scene Hooks](./editor-pacing-hooks.md) | resolved | 0 | **0** open / 0 done |
-| [Continuity, Ground Rules & Secrets Audit](./editor-continuity-audit.md) | open | 6 | **10** open / 0 done |
+| [Continuity, Ground Rules & Secrets Audit](./editor-continuity-audit.md) | open | 6 | **14** open / 0 done |
 | [Ghost Editor: Dynamic Structure Reconciliation](./editor-reconcile-series.md) | resolved | 0 | **0** open / 0 done |
