@@ -6,7 +6,7 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 33
+open_actions: 37
 completed_actions: 5
 chapters_reviewed:
 - 23-the-laptop-breakthrough
@@ -21,20 +21,21 @@ chapters_reviewed:
 - 13-maria-s-discovery
 - 15-the-red-herring-collapses
 - 16-the-library-stakeout
+- 18-the-office-search
 has_markup: true
-updated_at: '2026-12-08T09:16:27.164883+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/17-croft-in-the-shadows.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/17-croft-in-the-shadows-de-ai-line-edit.diff.json
+updated_at: '2026-12-08T09:17:33.807590+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/18-the-office-search.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/18-the-office-search-de-ai-line-edit.diff.json
 applied: true
-quality_score: 88
-quality_score_before: 88
-added_words: 66
-removed_words: 345
+quality_score: 100
+quality_score_before: 100
+added_words: 84
+removed_words: 120
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 33 (5 done) · **Chapters Reviewed:** 12
+**Status:** Open Actions · **Open Actions:** 37 (5 done) · **Chapters Reviewed:** 13
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -373,7 +374,11 @@ The primary areas for refinement involve trimming minor instances of stylistic i
 *   **Refinement Note:** Ensure Croft's language remains grounded in the *physicality* of her experience—the smell of diesel, the scuffed boots, the relentless exhaustion—as this is more authentic than relying solely on dialect.
 
 **Pacing & Tension:**
-*   **Status:** Green. The scene builds perfectly: Atmosphere $ightarrow$ Standoff $ightarrow$ Physical Proximity $ightarrow$ Intellectual Duel $ightarrow$ Tactical Resolution. The climax (the raid/the deadline) is well-earned.
+*   **Status:** Green. The scene builds perfectly: Atmosphere $
+ightarrow$ Standoff $
+ightarrow$ Physical Proximity $
+ightarrow$ Intellectual Duel $
+ightarrow$ Tactical Resolution. The climax (the raid/the deadline) is well-earned.
 
 ### 🔪 Sloptrim & Humanizer Audit (AI Clichés & Redundancy)
 
@@ -1236,3 +1241,110 @@ The primary areas for refinement are the prose density (over-staging), the subtl
 
 The overall narrative shift across these edits moves the text away from a slightly over-explained, stylized AI prose toward a more grounded, efficient, and tense piece of professional thriller writing. The changes prioritize immediate sensory impact (e.g., "thud" over "resonance"), sharpen character authority (Croft's "uncompromising" tone), and tighten pacing by eliminating unnecessary exposition. The result is a narrative that feels less like a report and more like a tightly controlled, urgent moment of action.
 <!-- /CHAPTER:16-the-library-stakeout -->
+
+<!-- CHAPTER:18-the-office-search -->
+### The Office Search (`18-the-office-search`)
+*Score:* 100 -> 100/100 · *Markup:* +84 / -120 words (30 passages) · *Status:* Applied · *Updated:* 2026-12-08 09:17 UTC
+
+## Developmental & Continuity Editorial Audit: Chapter 18
+
+**Overall Assessment:**
+This chapter is structurally robust and maintains the high-tension, low-heat procedural tone required for the genre. The shift from the gritty, industrial architecture of the Jewellery Quarter to the manicured, paranoid affluence of The Wickets is handled with excellent pacing and sensory detail. The core conflict—the need to preserve analogue evidence against digital interception—is a brilliant narrative pivot that elevates the stakes beyond simple police procedure.
+
+The character voices (Gemma's crystalline logic, Maria's grounded intelligence, Artie's technical precision) are distinct and well-integrated.
+
+**Key Areas for Refinement:**
+The primary area for refinement is the *prose density* in the final sequence. While the intellectual exchange between Gemma and Arthur Pendelton is vital, the language occasionally drifts into overly academic, abstract territory. This tendency, while conveying the characters' high intelligence, risks sounding like a theoretical paper rather than a tense, lived-in scene of domestic noir. The prose needs to be tightened to prioritize the *immediacy* of the threat over the *theory* of the threat.
+
+---
+
+### 🔍 Specific Audit Findings
+
+#### 1. AI Clichés & Humanizer (Inflation/Staging)
+*   **Issue:** The narrative frequently uses abstract nouns and overly formalized descriptions of character states ("crystalline clarity," "terrifyingly elegant," "meticulously constructed stage"). This elevates the internal conflict to a philosophical level, which, while fitting Gemma's hyperfocus, diminishes the immediate, visceral tension of the scene.
+*   **Example:** The lengthy description of the drive out of the city centre ("The grit and hurried aggression of Digbeth’s warehouses dissolved into the pristine, hushed elegance of the Wickets.") is a strong thematic statement, but it slows the momentum just before the critical meeting.
+*   **Action:** Ground the internal states in physical sensations and practical observations. Replace abstract concepts with concrete, sensory details.
+
+#### 2. West Midlands Voice Authenticity & Tone
+*   **Issue:** The dialogue is strong, but the surrounding narration sometimes adopts a tone that is too "literary" and not grounded enough in the specific, understated tension of the West Midlands. The tone should be sharp, professional, and slightly muted—the chaos is contained, not celebrated.
+*   **Example:** The final exchange with Arthur is highly sophisticated, which is appropriate, but the descriptions of the environment (e.g., "The house was not ostentatious in a gaudy way, but in a deep, settled, powerful manner") are slightly too flowery for the understated, pragmatic nature of the setting.
+*   **Action:** Maintain the high intellectual level of the dialogue but ensure the descriptive language is lean and functional, focusing on the *weight* and *texture* of the environment (e.g., the coldness of the brick, the oppressive silence, the precision of the tailoring).
+
+#### 3. Knowledge-Asymmetry & Continuity
+*   **Issue:** None. The continuity is flawless. The transition from the police raid (Ch 17) to the private investigation (Ch 18) is seamless. The technical details (NMC Code Section 20, Chubb safe, SanDisk drive) are accurate and serve the plot perfectly.
+*   **Action:** None required.
+
+#### 4. Pacing
+*   **Issue:** The pacing is excellent in the first half (the search, the discovery). The pace slows significantly in the final 1/3 of the chapter as the characters engage in a lengthy, highly theoretical discussion about "institutional failures" and "vector analysis." This dialogue, while necessary for characterization, becomes expository and risks stalling the momentum before the next action beat.
+*   **Action:** Condense the theoretical exchanges. Let the *implication* of their knowledge drive the scene, rather than the detailed *explanation* of it.
+
+---
+
+### ✅ Concrete Action Items
+
+Please implement the following edits to tighten the prose, ground the tone, and maintain the razor-sharp pacing:
+
+- [ ] **Condense the Transition:** Shorten the descriptive passage immediately following the JQ/Wickets transition (where Gemma is in the taxi). Focus on the *feeling* of the shift—the sudden, oppressive quiet—rather than a detailed comparison of the two districts.
+- [ ] **Prune Theoretical Dialogue:** In the final exchange with Arthur Pendelton, reduce the number of sentences dedicated to defining the threat (e.g., the lengthy explanation of how the NCA tracks "flow" vs. "content"). Let Gemma and Arthur communicate the threat through *consequence* (ruined lives, systemic collapse) rather than *definition* (digital interception, compliance vulnerability).
+- [ ] **Increase Sensory Focus:** When describing The Wickets, replace generalized terms of affluence ("deep, settled, powerful manner") with specific, tactile details (e.g., the weight of the brick, the specific sound of the gravel, the precise cut of Arthur's coat).
+- [ ] **Refine Internal Monologue:** When Gemma is processing the discovery, ground her hyperfocus in a physical reaction. Instead of stating "Her AuDHD brain was in full, diagnostic command," show the physical manifestation of that clarity—a sudden stillness, a sharp intake of breath, a specific, focused movement.
+
+#### Narrative Effect of Markup
+## Editorial Narrative Notes: De-AI & Line-Edit Pass
+
+### [Change 1 (replace)]
+**Where / Beat:** Establishing shot of the Jewellery Quarter/Newhall Street
+**What Changed:** Minor word swaps ("washed" to "scrubbed," "reflecting" to "to catch," "gloom" to "gloom" [slight rephrasing]).
+**Narrative Effect:** The change from "washed" to "scrubbed" is a subtle shift in voice, injecting a slightly more active, industrial, and gritty tone into the description. "Slick like wet iron" is a more visceral and immediate sensory detail than "reflecting the amber wash," grounding the setting with a sharper, more tactile quality.
+
+### [Change 2 (replace)]
+**Where / Beat:** Maria and Gemma meeting at the fire escape
+**What Changed:** "holding" changed to "gripping"; "Yale latch" simplified to "Yale"; "didn't c" completed to "didn't check."
+**Narrative Effect:** Changing "holding" to "gripping" immediately heightens the tension and urgency of the moment. It suggests Maria is not merely carrying the keys, but that they are a crucial, heavy burden she is actively holding onto in a high-stakes environment. The completion of the sentence ("didn't check") provides necessary narrative closure and clarity to the immediate danger/flaw in the security setup.
+
+### [Change 3 (replace)]
+**Where / Beat:** Gemma using the penlight
+**What Changed:** "onto the floorboards" changed to "on the floorboards."
+**Narrative Effect:** This is a minimal stylistic tightening. Removing the preposition "onto" makes the action feel more immediate and less descriptive, speeding up the pace of the scene and keeping the focus tightly on the immediate task (searching).
+
+### [Change 4 (replace)]
+**Where / Beat:** Recognition of individuals
+**What Changed:** American spelling ("recognized") changed to British spelling ("recognised").
+**Narrative Effect:** This is a continuity and voice adjustment, ensuring the prose aligns with the established regional setting (Birmingham/UK). It reinforces the specific cultural and geographical grounding of the narrative.
+
+### [Change 5 (replace)]
+**Where / Beat:** Finding the flash drive
+**What Changed:** "labeled" changed to "labelled."
+**Narrative Effect:** Similar to Change 4, this is a subtle regional spelling adjustment, maintaining consistency in the established British voice and avoiding a jarring shift in dialect or style.
+
+### [Change 6 (replace)]
+**Where / Beat:** Disposal of the sulfur
+**What Changed:** American spelling ("sulfur") changed to British spelling ("sulphur").
+**Narrative Effect:** Another consistency edit. This ensures the technical vocabulary used in the scene aligns with the established UK setting, maintaining a cohesive narrative voice.
+
+### [Change 7 (replace)]
+**Where / Beat:** Gemma's realization of the situation
+**What Changed:** Significant structural and vocabulary changes: "striking her with a clarity that was almost painful" to "hitting her with a clarity that was almost painful"; "operational reality" to "reality"; "immense" to "massive"; "inherent reliance on systemic structures" to "reliance on systems"; "clashed violently" to "grated against"; and the introduction of the final, unfinished thought about the extraction phase.
+**Narrative Effect:** This is the most significant internal shift. The language is simplified and made more direct ("hitting" vs. "striking," "massive" vs. "immense"), which helps the emotional impact land faster. The shift from "clashed violently" to "grated against" softens the tone slightly, making the conflict feel less like a dramatic explosion and more like a grinding, frustrating reality. Crucially, the addition of the final, incomplete thought ("...the extraction phase was a proper nightm") creates a strong, immediate cliffhanger, injecting high-stakes tension into the internal monologue.
+
+### [Change 8 (replace)]
+**Where / Beat:** Arrival at the wealthy residence
+**What Changed:** "was not ostentatious in a gaudy way, but in a deep, settled, powerful manner—the kind of affluence that whispers o" changed to "wasn't ostentatious in a gaudy way, but in a deep, settled, powerful manner—the kind of affluence that whispers of."
+**Narrative Effect:** The contraction ("wasn't") makes the prose feel more conversational and immediate, pulling the reader closer to the characters' internal observation. The change from "whispers o" to "whispers of" provides a cleaner, more complete thought, allowing the description of the house's powerful affluence to land with greater weight and finality.
+
+### [Change 9 (replace)]
+**Where / Beat:** Arthur examining the flash drive
+**What Changed:** "The threat is not the physical loss, but the vector" changed to "The threat isn't the physical loss, but the vector."
+**Narrative Effect:** The contraction ("isn't") is a subtle stylistic choice that aligns with the slightly more natural, less academic cadence established in the previous edits. It makes Arthur's highly intellectual observation feel slightly more grounded and less like a quoted philosophical statement.
+
+### [Change 10 (replace)]
+**Where / Beat:** Arthur analyzing the drive's contents
+**What Changed:** "Arthur’s gaze did not waver, and the methodical scan... transitioned into a deep, almost clinical contemplation" changed to "Arthur’s gaze didn't waver as he methodically scanned... the review quickly shifting into a deep, almost clinical contemplation." Also, "chaos of human avarice" changed to "chaos of human greed," and "grave professional a" changed to "gra."
+**Narrative Effect:** This edit streamlines the action. By replacing the passive/formal "transitioned into" with the active "quickly shifting into," the pace accelerates, making Arthur's mental process feel faster and more urgent. Changing "avarice" to "greed" is a slight simplification that makes the language more accessible while retaining the meaning. The truncation at the end ("gra") serves as a powerful, abrupt cut-off, mirroring the sudden, high-pressure nature of the scene and forcing the reader to anticipate the conclusion of his thought.
+
+***
+
+### Overall Narrative Shift
+
+The collective impact of these edits is a successful shift from highly descriptive, slightly formal, and passive prose toward a voice that is more immediate, grounded, and urgent. The changes prioritize tightening action (e.g., "gripping" vs. "holding," streamlining sentence structure), increasing sensory impact (e.g., "scrubbed" vs. "washed"), and accelerating the pace. By introducing more contractions and slightly simplifying complex vocabulary, the narrative feels less like a polished literary description and more like the sharp, high-stakes internal monologue of a thriller—making the reader feel closer to the characters' immediate peril and intellectual strain.
+<!-- /CHAPTER:18-the-office-search -->
