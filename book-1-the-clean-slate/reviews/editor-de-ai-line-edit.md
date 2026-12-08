@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 51
-completed_actions: 11
+open_actions: 50
+completed_actions: 12
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -48,7 +48,7 @@ removed_words: 56
 ### Book-Wide Formatting & Paste Artifacts (Chapters 2, 3, 4, 5, 6, 9, 12, 21, 22, 23, 24)
 *Source:* Independent Full-Manuscript EPUB Review · *Updated:* 2026-12-08 01:50 UTC
 
-- [ ] Strip doubled chapter title headings printed back-to-back in the body text across **Chapters 2, 3, 4, 5, 6, 9, 12, 21, 22, 23, and 24** (`02-the-sunday-obligation` through `24-the-awakening`).
+- [x] Strip doubled chapter title headings printed back-to-back in the body text across **Chapters 2, 3, 4, 5, 6, 9, 12, 21, 22, 23, and 24** (`02-the-sunday-obligation` through `24-the-awakening`).
 <!-- /CHAPTER:book-wide-formatting -->
 
 <!-- CHAPTER:23-the-laptop-breakthrough -->
