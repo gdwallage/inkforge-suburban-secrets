@@ -12,13 +12,13 @@ active_secrets:
 
 # Chapter 19: The Airport Intercept
 
-The departure pier of Birmingham International Airport stretched like a sterile, neon-lit canyon of brushed steel, acoustic felt, and the cloying sweetness of overpriced duty-free perfume, swallowed by the sodden, industrial Warwickshire dark outside.
+The departure pier of Birmingham International Airport was a vast hall of brushed steel, acoustic felt, and the cloying sweetness of expensive duty-free perfume, swallowed by the sodden, industrial Warwickshire dark outside.
 
 At six-forty-five on Thursday evening, Flight EK038 to Dubai was on final boarding call at Gate 54.
 
 Beyond the towering sheets of double-glazed structural glass, a Boeing 777-300ER sat anchored on the drenched tarmac, its colossal Rolls-Royce Trent engines catching the amber runway guide-lights. Ground crews in neon-yellow foul-weather gear moved with practiced, hurried efficiency beneath the fuselage, hauling luggage containers against the persistent, drizzling rain that swept across the flat expanses of the Marston Green airfield. The sound was a low, metallic shushing, the sound of a massive machine breathing in the damp air.
 
-Inside the departure lounge, the air was thick with expensive cologne and the low murmur of privilege—business travellers sipping gin and tonics, affluent holidaymakers draped in cashmere travel sets. But in the far corner of the gate seating, three rows back, sat a man who looked like a carefully constructed forgery.
+Inside the departure lounge, the air was thick with expensive cologne and the low murmur of privilege—business travellers sipping gin and tonics, affluent holidaymakers draped in cashmere travel sets. But in the far corner of the gate seating, three rows back, sat a man who looked like a cheap, hastily assembled imitation.
 
 Arthur Cross was encased in a new charcoal overcoat, purchased three hours prior from the Marks & Spencer concession in the central concourse. The wool was crisp, the collar immaculate. His shoes were pristine Italian calfskin brogues, stiff and unnervingly squeaky whenever he shifted his weight on the polished terrazzo floor. Yet, beneath the veneer of fresh tailoring, the deeper truth clung to him: the trousers were damp, still carrying the faint, brackish smell of stagnant canal water and diesel-soaked reeds from the Minworth basin, a scent that had seeped into the wool and clung to the skin beneath the expensive lining. His hands, shoved deep into the coat pockets, were not relaxed. They were scored, the fingertips bearing small, painful shreds and abrasions from the rough, untreated sheet-piling of a forgotten yard near the river.
 
@@ -38,7 +38,7 @@ The voice did not emerge from the official, rehearsed cadence of an airline gate
 
 It cut through the ambient airport murmur—a low, dry, gravely Black Country rasp that sounded less like speech and more like iron boots grinding slowly over foundry slag.
 
-Cross froze mid-stride. The blood did not drain from his face; it felt, instead, as if it had been instantaneously suctioned out, leaving behind only the pale, stretched paper of his skin.
+Cross froze mid-stride. The blood didn't drain from his face; it felt as if it had been sucked out, leaving behind only the pale, stretched skin.
 
 He slowly, mechanically, turned his head to the left.
 
@@ -58,11 +58,11 @@ She took one deliberate step forward. The soft *thud* of her boot heel on the ca
 
 "The name I'm looking for, Mr. Cross, is Arthur Cross. And we've got a warrant signed off by the NCA regarding misappropriation of client funds from Sterling & Cross Commercial Property. Embezzlement, specifically. We're interested in the bonds, the keys, and every pound of it."
 
-The denial died in his throat. The crystalline panic of the man who thought he had built a perfect corporate shell shattered. He finally looked past her, toward the flight gate, the warmth and the escape that promised a clean slate, and saw only the cold, unyielding geometry of the black leather jacket and the silent, deadly authority of the woman staring him down.
+The denial died in his throat. The panic of the man who thought he had built a perfect corporate shell shattered. He finally looked past her, toward the flight gate, the warmth and the escape that promised a clean slate, and saw only the cold, unyielding black leather and the silent, deadly authority of the woman staring him down.
 
 "Cross. And we've got a warrant signed off by the NCA regarding misappropriation of client funds from Sterling & Cross Commercial Property. Embezzlement, specifically. We're interested in the bonds, the keys, and every pound of it."
 
-The denial died in his throat. The crystalline panic of the man who thought he had built a perfect corporate shell shattered. He finally looked past her, toward the flight gate, the warmth and the escape that promised a clean slate, and saw only the cold, unyielding geometry of the black leather jacket and the silent, deadly authority of the woman staring him down.
+The denial died in his throat. The panic of the man who thought he had built a perfect corporate shell shattered. He finally looked past her, toward the flight gate, the warmth and the escape that promised a clean slate, and saw only the cold, unyielding black leather and the silent, deadly authority of the woman staring him down.
 
 Croft let out a low, humorless chuckle that made two nearby business passengers, one in a Savile Row suit and another with a leather briefcase, step back in alarm. The sound was rough, like grit catching in a machine, utterly incongruous against the polished, filtered air of the international terminal.
 
@@ -86,7 +86,7 @@ She reached out, her gloved fingers gently, mockingly tapping the lapel of his b
 
 She nodded sharply to Henderson, who stood stiffly a few feet back, a uniformed wall of procedural readiness.
 
-Henderson stepped forward, unzipping the evidence folder. The sound of the zipper was loud in the hushed cavern of the concourse. He pulled out a high-resolution, full-colour photograph, placing it on the trolley between them.
+Henderson stepped forward, unzipping the evidence folder. The sound of the zipper was loud in the hushed concourse. He pulled out a high-resolution, full-colour photograph, placing it on the trolley between them.
 
 The image was stark: a heavy, hexagonal steel tyre lever, recovered from the passenger footwell of the submerged Mercedes. The angled pry-hook, designed for heavy-duty extraction, was stained with a dark brown, oxidized crust—the colour of old rust and stagnant water.
 
@@ -110,7 +110,7 @@ Snap. Clack.
 
 The steel speed-cuffs locked around Cross’s wrists with brutal, irreversible finality. The metal felt shockingly cold against the heat of his skin.
 
-Arthur Cross didn't fight the cuffs. He sagged, his shoulders collapsing under the weight of the weight of the charge. He looked less like a financial architect and more like a shattered man, the suburban veneer peeled away to reveal the raw, desperate nerve underneath. His hands, usually so meticulously manicured, were shredded and raw—a souvenir from Minworth sheet-piling, a testament to the brutal, grinding labour he’d tried to insulate himself from with bespoke suits and financial jargon. The faint, stale odour of the canal towpath, mingled with the industrial polish of his new M&S trench coat, clung to him, a scent of impossible compromises.
+Arthur Cross didn't fight the cuffs. He sagged, his shoulders collapsing under the weight of the charge. He looked less like a financial architect and more like a shattered man, the suburban veneer peeled away to reveal the raw, desperate nerve underneath. His hands, usually so meticulously manicured, were shredded and raw—a souvenir from Minworth sheet-piling, a testament to the brutal, grinding labour he’d tried to insulate himself from with bespoke suits and financial jargon. The faint, stale odour of the canal towpath, mingled with the industrial polish of his new M&S trench coat, clung to him, a scent of impossible compromises.
 
 "Arthur Cross," Henderson intoned, the sound flat and devoid of emotion, reading the card, the words formal and unforgiving. "I am arresting you on suspicion of the murder of Roger Sterling on Monday, November seventeenth..."
 
