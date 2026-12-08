@@ -126,7 +126,7 @@ She pulled her radio from her shoulder strap, the synthetic material of the jack
 
 "Sierra-One to Main Control," Croft commanded, her gravelly voice cutting through the regional dispatch network, slicing through the ambient din of baggage handlers and jet engines. "Send, Sierra-One."
 
-"Subject Arthur Cross is in tactical custody at Gate 54, Birmingham International. Full spontaneous confession to the homicide of Roger Sterling recorded on body-worn video. Murder weapon secured. Execute immediate section forty-seven release for Dr. Julian Vance at Perry Barr. Notify the Crown Prosecution Service: the primary suspect is secured."
+"Subject Arthur Cross is in tactical custody at Gate 54, Birmingham International. Full spontaneous confession to the homicide of Roger Sterling recorded on body-worn video. Murder weapon secured. I also have confirmation that the Mercedes was sunk and recovered after the boot release was manually popped, wiping the muck off the vehicle. Execute immediate section forty-seven release for Dr. Julian Vance at Perry Barr. Notify the Crown Prosecution Service: the primary suspect is secured."
 
 The sheer weight of that declaration—*homicide*, *spontaneous confession*, *secured*—hung in the stale airport air. It was a declaration of victory, ugly and absolute, delivered in the blunt, uncompromising language of the West Midlands.
 
