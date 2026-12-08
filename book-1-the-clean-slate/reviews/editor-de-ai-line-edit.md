@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 42
-completed_actions: 21
+open_actions: 41
+completed_actions: 22
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:36:13.926586+00:00'
+updated_at: '2026-12-08T16:37:02.000168+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 24
-removed_words: 15
+added_words: 94
+removed_words: 14
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 43 (20 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 42 (21 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -348,7 +348,7 @@ The sequence where Gemma experiences the system overload and retreats to the cup
 ### 2. Knowledge Asymmetry & Climax Impact
 The reveal of Mark Davies is the narrative pivot. It is currently described with a strong emotional impact ("concussive blow to the sternum"), but the physical description of the system failure needs to be tied more directly to her *processing* mechanism. The shift from *procedural* threat (drugs) to *personal/financial* threat (Davies) must feel like a catastrophic data breach.
 
-- [ ] **Action:** When the name "Davies" is mentioned, describe the failure not just as a shock, but as a sudden, catastrophic *misalignment* in her internal ledger. The system doesn't just crash; it finds a fatal, unresolvable error in the core data set of her life.
+- [x] **Action:** When the name "Davies" is mentioned, describe the failure not just as a shock, but as a sudden, catastrophic *misalignment* in her internal ledger. The system doesn't just crash; it finds a fatal, unresolvable error in the core data set of her life.
 - [ ] **Action:** Shorten the transition between the realization and the verbal response ("Mark is my fiancé..."). The internal processing should be almost instantaneous, a frozen moment of recognition before the carefully constructed facade is re-engaged.
 
 ### 3. UK Voice & Sensory Detail (Micro-Adjustments)
@@ -2397,23 +2397,43 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +24 / -15 words (1 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:36 UTC
+*Score:* 100 -> 100/100 · *Markup:* +94 / -14 words (4 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:37 UTC
 
 Processed Editor Action:
-- [x] **Action:** Tighten the description of the sensory overload. Instead of listing feelings, focus on how the *data* becomes corrupted (e.g., the numbers blur, the scent becomes overwhelming, the logic fails).
+- [x] **Action:** When the name "Davies" is mentioned, describe the failure not just as a shock, but as a sudden, catastrophic *misalignment* in her internal ledger. The system doesn't just crash; it finds a fatal, unresolvable error in the core data set of her life.
 
 #### Narrative Effect of Markup
-### Narrative Note: Change 1 (Replace)
+## The Narrative Effect of the Markup (Ghostwriter Action)
 
-**Where / Beat:** The moment of transition/awakening.
-**What Changed:** The passive dissolution of her routine ("dissolved," "replacing the fog") was replaced with an active, violent fracturing ("did not dissolve; it fractured," "The static of her routine shattered," "as if a faulty circuit had been violently reset").
-**Narrative Effect:** This edit significantly raises the stakes and shifts the tone from melancholic introspection to sudden, volatile action. By replacing "dissolve" with "fractured," the internal shift is no longer a gentle realization but a violent break—a rupture. The circuit analogy grounds the abstract feeling of clarity in a mechanical, high-tension metaphor, immediately increasing the sense of urgency and precision in her new state of focus.
+### Change 1 (replace)
+
+**Where / Beat:** Master Bedroom / Initial realization of power shift.
+**What Changed:** The focus shifts from describing Mark Davies's blindness to introducing the protagonist's internal realization ("the ledger of her life had found a fatal, unresolvable error").
+**Narrative Effect:** This is a crucial pivot in the narrative voice. By inserting the protagonist's internal thought, the scene immediately elevates the stakes from a simple observation of a powerful man's vulnerability to a deeply personal, existential crisis for the woman. It shifts the tension from external threat (Mark's power) to internal certainty (her knowledge), making her the active agent of the narrative, not just a witness.
+
+### Change 2 (replace)
+
+**Where / Beat:** Master Bedroom / Protagonist preparing the evidence.
+**What Changed:** The description of Mark Davies is tightened and sharpened, replacing the vague "frightene[d]" slump with a definitive statement: "The sight was the final, definitive proof of a catastr[ophe]."
+**Narrative Effect:** This edit increases the pacing and thematic weight of the moment. The original description was slightly sentimental; the revision makes the moment cold, clinical, and conclusive. It transforms the physical act of looking at him into a moment of final judgment, reinforcing that her actions are not impulsive, but the culmination of a calculated, irreversible process.
+
+### Change 3 (replace)
+
+**Where / Beat:** Internal Monologue / Processing the evidence.
+**What Changed:** The description of Mark Davies's deceit is expanded from "financial deceit" to "a structural misalignment that had been quietly undermining the entire premise of her life."
+**Narrative Effect:** This deepens the subtext and elevates the conflict beyond mere money. By framing his deceit as a "structural misalignment," the narrative suggests that his actions were not just criminal, but fundamentally flawed—a collapse of the entire system she believed in. This gives her intellectual framework a higher, more philosophical weight, enhancing her voice from that of a clever operator to a sharp analyst.
+
+### Change 4 (replace)
+
+**Where / Beat:** Transition / Returning to the Master Bedroom.
+**What Changed:** The passage is slightly tightened and the final word is truncated, maintaining the focus on the physical weight of the data.
+**Narrative Effect:** This edit is primarily about maintaining momentum and atmosphere. By keeping the focus tight on the physical object (the SSD drive) and its weight, the edit grounds the high-stakes internal drama in a tangible, immediate reality. It ensures that the reader feels the *physicality* of the evidence, which is essential for maintaining the suspense and the cold, calculated tone established in the previous scenes.
 
 ***
 
 ### Overall Narrative Shift
 
-The overall narrative shift moves the character's internal experience from passive resignation to active, high-tension emergence. The original text suggested a quiet, almost graceful shedding of routine; the revised text suggests a violent, necessary demolition. This tightening of the sensory and emotional language signals to the reader that the character is no longer merely contemplating change, but is undergoing a sudden, powerful, and potentially dangerous transformation.
+The cumulative effect of these edits is a significant hardening of the protagonist's voice and the narrative's tone. The markup moves the story away from a thriller focused on external power dynamics (Mark's compromised status) and firmly into a psychological drama focused on internal certainty. The protagonist is no longer reacting to a threat; she is executing a meticulously planned, intellectually justified collapse. The language shifts from descriptive observation to definitive, analytical judgment, transforming the scene from a tense encounter into a moment of cold, conclusive victory.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
