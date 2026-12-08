@@ -5,7 +5,7 @@ pov: Gemma Lewis
 tone: Domestic Thriller / Master Reveal
 heat_level: 1
 status: draft
-published: false
+published: true
 active_secrets:
 - SEC-04
 - SEC-06

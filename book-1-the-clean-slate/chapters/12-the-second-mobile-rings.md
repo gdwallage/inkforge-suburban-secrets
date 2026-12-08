@@ -5,7 +5,7 @@ pov: Gemma Lewis
 tone: Suspense / Syndicate Threat
 heat_level: 1
 status: draft
-published: false
+published: true
 active_secrets:
 - SEC-06
 ---

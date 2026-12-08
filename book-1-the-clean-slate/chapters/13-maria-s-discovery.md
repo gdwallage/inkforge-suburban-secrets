@@ -5,7 +5,7 @@ pov: Maria Campbell
 tone: Forensic Noir / Street Smarts
 heat_level: 1
 status: draft
-published: false
+published: true
 active_secrets:
 - SEC-03
 ---

@@ -5,7 +5,7 @@ book_number: 1
 title: The Clean Slate
 target_words: 88000
 status: draft
-published: false
+published: true
 adult_content: true
 blurb: Discrepancies in the Schedule 2 Controlled Drugs register and forty stolen
   FP10 prescription pads collide with the fatal staircase fall of property magnate

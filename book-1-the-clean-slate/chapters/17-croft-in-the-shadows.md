@@ -5,7 +5,7 @@ pov: Gemma Lewis
 tone: Charged / Erotic Tension
 heat_level: 2
 status: draft
-published: false
+published: true
 active_secrets:
 - SEC-03
 ---

@@ -5,7 +5,7 @@ pov: Gemma Lewis
 tone: Suburban Noir / Technical Alliance
 heat_level: 1
 status: draft
-published: false
+published: true
 active_secrets:
 - SEC-05
 - SEC-06

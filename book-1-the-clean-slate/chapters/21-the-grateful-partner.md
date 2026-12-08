@@ -5,7 +5,7 @@ pov: Gemma Lewis
 tone: Power Inversion / Independence
 heat_level: 1
 status: draft
-published: false
+published: true
 active_secrets:
 - SEC-02
 ---

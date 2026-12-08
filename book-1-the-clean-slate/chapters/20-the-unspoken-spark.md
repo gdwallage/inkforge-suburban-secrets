@@ -5,7 +5,7 @@ pov: Gemma Lewis
 tone: Sensual Tension / Noir
 heat_level: 2
 status: draft
-published: false
+published: true
 active_secrets:
 - SEC-03
 - SEC-06

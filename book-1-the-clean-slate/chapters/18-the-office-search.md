@@ -5,7 +5,7 @@ pov: Gemma Lewis
 tone: High-Stakes Caper
 heat_level: 1
 status: draft
-published: false
+published: true
 active_secrets:
 - SEC-02
 - SEC-04
