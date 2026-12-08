@@ -6,8 +6,8 @@ style_label: De-AI & Line-Edit (Sepia / Humanizer)
 title: De-AI & Line-Edit (Sepia / Humanizer) — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 38
-completed_actions: 25
+open_actions: 37
+completed_actions: 26
 chapters_reviewed:
 - 23-the-laptop-breakthrough
 - 08-the-interview-room-clash
@@ -750,7 +750,7 @@ The cumulative effect of these editorial changes is a decisive shift from **Expo
 
 **Structural & Flow (High Priority):**
 - [X] **Remove Repetition:** The entire second instance of the passage beginning "The scent of her filled the narrow corridor instantly..." and the subsequent repetition of the wrist-touch scene must be deleted. This is a critical copy-paste error.
-- [ ] **Tighten Internal Monologue:** Review the repeated phrase: "The logical gears in her skull... ground into a terrifying, sudden motion." Replace this with a more immediate, sensory description of the cognitive shift (e.g., a sudden, sharp *click* or a system reboot).
+- [x] **Tighten Internal Monologue:** Review the repeated phrase: "The logical gears in her skull... ground into a terrifying, sudden motion." Replace this with a more immediate, sensory description of the cognitive shift (e.g., a sudden, sharp *click* or a system reboot).
 
 **Voice & Authenticity (Medium Priority):**
 - [ ] **De-Inflate Poetic Descriptions:** Soften overly generalized, high-flown descriptions of the environment (e.g., "dome of winter indigo," "vast, cool, and deeply structured silence"). Ground these descriptions in the immediate sensory reality of the West Midlands (e.g., the smell of damp asphalt, the specific sound of the pneumatic door, the chill of the concrete).
