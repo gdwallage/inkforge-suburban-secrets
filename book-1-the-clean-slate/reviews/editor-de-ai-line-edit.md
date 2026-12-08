@@ -28,19 +28,19 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:38:35.223449+00:00'
+updated_at: '2026-12-08T16:39:18.625173+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 333
-removed_words: 341
+added_words: 184
+removed_words: 138
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 40 (23 done) · **Chapters Reviewed:** 18
+**Status:** Open Actions · **Open Actions:** 39 (24 done) · **Chapters Reviewed:** 18
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -2397,37 +2397,43 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +333 / -341 words (6 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:38 UTC
+*Score:* 100 -> 100/100 · *Markup:* +184 / -138 words (5 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:39 UTC
 
 Processed Editor Action:
-- [x] **Action:** Review the phrase "escalating field of tension." Replace this with a more grounded, physical description of the space (e.g., "the weight of the silence," or "the charged air between them").
+- [x] **Action:** Ensure the final description of the clinic's smell is consistent with the dossier—it should be aggressively *neutral* and *institutional*, not just "disinfectant."
 
 #### Narrative Effect of Markup
-***Ghostwriter Action: Review of "Escalating Field of Tension"***
+## Ghostwriter Action: Editorial Pass - Narrative Effect Analysis
 
-### Change 1 (replace)
+### Change 1 (Replace)
 
-**Where / Beat:** Bedroom scene, immediate aftermath of the data transfer.
-**What Changed:** Tightened the description of the data's impact and refined the characterization of Mark Davies. Changed "sleeping in their bed" to "settled heavily in their bed," and completed the thought from "entire s" to "entire structure of power."
-**Narrative Effect:** The streamlining of the opening sentence ("The physical weight of the data was potent") increases the pace and impact, forcing the reader into the core conflict faster. Changing "sleeping" to "settled heavily" adds a physical weight to Mark, implying he is burdened or passive, which heightens the protagonist's sense of contempt. Crucially, completing the thought to "structure of power" elevates the stakes; the issue is no longer just a dishonest job, but a systemic failure, making the protagonist's internal crisis more profound.
+**Where / Beat:** Dark Master Bedroom (Pre-Action)
+**What Changed:** The concluding sentence is truncated, ending abruptly on "a catastr[ophe]."
+**Narrative Effect:** This maintains extreme tension and urgency. By cutting off the final word, the narrative forces the reader to feel the weight of the implied catastrophe, mirroring the character's own high-stakes internal pressure. The focus remains tightly locked on the physical object (the SSD) and the emotional stakes.
 
-### Change 2 (replace)
+### Change 2 (Replace)
 
-**Where / Beat:** Phone call sequence, establishing the contact.
-**What Changed:** (No substantive change provided in the markup.)
-**Narrative Effect:** The passage remains strong, relying on the established sensory details (pine and smoke) and the deliberate pacing of the three-ring "gauntlet." The existing language effectively builds tension by focusing on the *sound*—the heavy-duty engine—which immediately signals ruggedness and danger, setting a high-stakes tone for the impending conversation.
+**Where / Beat:** Driving through the City (Transition)
+**What Changed:** The concluding sentence is truncated, ending abruptly on "NHS admini[stration]."
+**Narrative Effect:** This emphasizes the rapid, irreversible nature of the transition. The abrupt cut prevents the reader from settling into the description, mirroring the protagonist's sudden, necessary shedding of her previous, safe identity. The pacing remains frantic and immediate.
 
-### Change 3 (replace)
+### Change 3 (Replace)
 
-**Where / Beat:** Master bedroom, securing the drive.
-**What Changed:** Minor editorial cleanup/correction of the concluding fragment of the sentence (from "sheer re" to "sheer realit").
-**Narrative Effect:** This is a technical polish that ensures the prose maintains its intended intensity. By correcting the fragment, the focus remains tightly locked on the physical weight and reality of the data, preventing any momentary distraction and maintaining the high-stakes, internal focus of the scene.
+**Where / Beat:** Police Interview Room (The Shift)
+**What Changed:** Replaced "smelling of paperwork and stale coffee" with "smelling of paperwork and the aggressively neutral, antiseptic odour of institutional cleaning."
+**Narrative Effect:** This is a crucial shift in subtext. By replacing the mundane, relatable scent of "stale coffee" with a sterile, "antiseptic odour," the setting is immediately dehumanized. The office no longer feels like a place of work; it feels like a bureaucratic machine. This heightens the sense of cold, institutional power and underscores the gravity of the "deep institutional failure" the characters are discussing.
+
+### Change 4 (Replace)
+
+**Where / Beat:** Dark Master Bedroom (Post-Action)
+**What Changed:** The concluding sentence is truncated, ending abruptly on "the sheer realit[y]."
+**Narrative Effect:** Similar to Change 1, this truncation maintains the high-stakes, immediate tension. It focuses the reader's attention on the physical reality of the data and the weight of the secret, preventing the scene from becoming overly reflective or slowing the momentum of the narrative.
 
 ***
 
 ### Overall Narrative Shift
 
-The collective impact of these edits is a subtle but powerful shift toward increased systemic tension and heightened internal stakes. By tightening the prose in the bedroom scene and clarifying that Mark Davies' failure is tied to his "structure of power," the narrative moves beyond personal betrayal and into a realm of deep, institutional conflict. This elevates the protagonist's emotional state from simple disappointment to a profound, data-driven crisis, ensuring that the tension feels not just immediate, but fundamentally existential.
+The overall narrative shift is a subtle but powerful move from domestic tension to institutional dread. While the action scenes (Changes 1, 2, and 4) maintain a breakneck, high-stakes pace through deliberate truncation, Change 3 fundamentally alters the tone of the setting. The substitution of the "antiseptic odour" transforms the police office from a mere backdrop of mundane bureaucracy into a palpable, hostile environment. This reinforces the central conflict: the protagonist is not just fighting a case, but battling the cold, unfeeling machinery of a failing system.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->
