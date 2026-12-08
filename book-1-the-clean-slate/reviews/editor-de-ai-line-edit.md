@@ -28,14 +28,14 @@ chapters_reviewed:
 - 24-the-awakening
 - 02-the-sunday-obligation
 has_markup: true
-updated_at: '2026-12-08T16:45:49.915746+00:00'
+updated_at: '2026-12-08T16:46:35.715416+00:00'
 chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/24-the-awakening.md
 latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/24-the-awakening-de-ai-line-edit.diff.json
 applied: true
 quality_score: 100
 quality_score_before: 100
-added_words: 305
-removed_words: 419
+added_words: 68
+removed_words: 287
 ---
 
 # Editor Report: De-AI & Line-Edit (Sepia / Humanizer)
@@ -2397,49 +2397,37 @@ The overall editorial pass shifts the narrative from a highly descriptive, sligh
 
 <!-- CHAPTER:24-the-awakening -->
 ### The Awakening (`24-the-awakening`)
-*Score:* 100 -> 100/100 · *Markup:* +305 / -419 words (12 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:45 UTC
+*Score:* 100 -> 100/100 · *Markup:* +68 / -287 words (8 passages) · *Status:* Applied · *Updated:* 2026-12-08 16:46 UTC
 
 Processed Editor Action:
-- [x] **Check for Passive Voice:** Scan for instances where action is described abstractly (e.g., "The atmosphere snapped back"). Rephrase to ensure Gemma and Croft are always the active agents in the scene.
+- [x] **Tighten the Metaphoric Repetition:** The passage where Gemma processes the tolerance metaphor is repeated twice in quick succession. Consolidate this into a single, powerful paragraph to prevent the intellectual weight from feeling redundant.
 
 #### Narrative Effect of Markup
-### Narrative Effect of the Markup
+### Narrative Notes on Editorial Markup
 
-**Change 1 (replace)**
-*   **Where / Beat:** The internal shift/awakening moment.
-*   **What Changed:** Changed the focus from an abstract state ("inertia didn't just dissolve") to an active, personal action ("she shattered it").
-*   **Narrative Effect:** This edit immediately grounds the internal conflict in Gemma's agency. By making her the active agent who *shatters* the inertia, the scene gains immediate propulsion and confidence. It shifts the tone from passive realization to decisive action, signaling to the reader that Gemma is taking control of her narrative.
+**[Change 1 (replace)]**
 
-**Change 2 (replace)**
-*   **Where / Beat:** The moment of realization about Mark Davies' vulnerability.
-*   **What Changed:** Replaced the passive construction ("structure of power had been compromised") with a direct, active construction ("Gemma had compromised").
-*   **Narrative Effect:** This is a crucial strengthening of the protagonist's power. By naming Gemma as the active agent who *compromised* his power, the narrative shifts the focus from Mark's victimhood to Gemma's competence and strategic mastery. It elevates her from a domestic manager to a calculating, powerful force.
+*   **Where / Beat:** The moment of realization (in the bed with Mark Davies).
+*   **What Changed:** Changed "whose entire structure of power was contained within the drive" to "whose entire structure of power now rested inside the drive."
+*   **Narrative Effect:** This subtle shift moves the power dynamic from a static state (it *was* contained) to an active, present state (it *now rests*). It increases the immediate tension, emphasizing that the power is not merely stored, but is currently active and awaiting deployment. It tightens the metaphor by making the drive a more dynamic locus of threat.
 
-**Change 3 (replace)**
-*   **Where / Beat:** In the bedroom, preparing to leave.
-*   **What Changed:** *Note: This change appears to be a placeholder or a minor formatting issue in the provided text, as the content before and after is identical.* (Assuming the intent was to tighten phrasing or strengthen description, but based strictly on the text provided, there is no narrative change.)
-*   **Narrative Effect:** (N/A - No substantive change in the provided text.)
+**[Change 2 (delete)]**
 
-**Change 4 (replace)**
-*   **Where / Beat:** The transition from the domestic setting to the police station.
-*   **What Changed:** Replaced the generic, internal transition ("Gemma turned silently... walked toward the kitchen") with a highly sensory, active, and metaphorical journey ("Gemma drove the transition... the affluent veneer... peeled away").
-*   **Narrative Effect:** This change dramatically raises the stakes and shifts the scope of the story. The transition is no longer a simple walk; it is a violent, symbolic shedding of her old life. The use of sensory details (industrial grit, metallic smell) and strong verbs ("drove," "peeled away") transforms a simple scene change into a powerful character transformation, signaling the reader that the story is moving into a darker, more complex environment.
+*   **Where / Beat:** Transition/Pre-realization sequence (before the final look at Mark Davies).
+*   **What Changed:** Deleted a block of descriptive text detailing the protagonist's physical actions (slipping the drive into her robe pocket, the weight of the metal, the bodysuit description).
+*   **Narrative Effect:** This is a significant tightening of pacing. By removing the extended physical description of the drive and the robe, the scene accelerates directly toward the emotional climax. The focus shifts immediately from the physical mechanics of the data to the psychological impact of the data, making the final realization hit the reader with greater force and urgency.
 
-**Change 5 (replace)**
-*   **Where / Beat:** In the police office, processing the shift.
-*   **What Changed:** Replaced the slightly abstract description of the office's feeling ("felt suddenly dense") with a more immediate, active pressure ("pressed in on her").
-*   **Narrative Effect:** This subtle change increases the sense of claustrophobia and pressure. By having the environment *press* on her, the scene externalizes her internal tension. It makes the institutional setting feel hostile and overwhelming, heightening the tension before the partnership with Croft is solidified.
+**[Change 3 (replace)]**
 
-**Change 6 (replace)**
-*   **Where / Beat:** The moment of partnership realization with Croft.
-*   **What Changed:** Changed the passive ending ("The weight of the partnership settled") to a decisive, active conclusion ("The weight of the partnership forged").
-*   **Narrative Effect:** This concluding verb choice is vital. "Settled" suggests a passive acceptance; "forged" implies effort, conflict, and deliberate creation. It gives the partnership a dynamic, hard-won quality, immediately elevating the relationship from a mere coincidence to a powerful, active alliance that will drive the plot forward.
+*   **Where / Beat:** Post-encounter transition (walking back into the master bedroom).
+*   **What Changed:** Refined the description of the bodysuit's interaction with her ribs (from "pressed against" to "lay against") and tightened the description of the resulting tension.
+*   **Narrative Effect:** The change from "pressed against" to "lay against" softens the physical pressure, making the tension feel less like a physical constraint and more like an internal, sustained state of readiness. This subtle refinement enhances the "secret armour" metaphor, suggesting the tension is a deliberate, controlled aspect of her persona rather than a reactive physical discomfort.
 
 ***
 
 ### Overall Narrative Shift
 
-The cumulative effect of these editorial passes is a profound shift from a narrative of quiet, domestic inertia to one of decisive, active agency. By systematically eliminating passive voice and abstract description in favor of strong, active verbs and sensory metaphors, the text transforms Gemma from a quietly competent figure into a powerful, proactive protagonist. The edits successfully elevate the stakes, deepen the atmosphere of pressure, and ensure that every significant moment—whether it is shattering her routine, compromising a suspect, or forging an alliance—is driven by her own deliberate, forceful action.
+The collective editorial passes tighten the narrative by aggressively prioritizing psychological impact over physical description. The changes streamline the action, eliminating unnecessary physical staging (Change 2) to drive the reader toward the core conflict. Furthermore, the language is refined to make the metaphorical elements—the data, the drive, the tension—feel more immediate and active (Changes 1 and 3). The overall effect is a faster, more internalized, and more menacing tone; the protagonist's internal conflict is no longer merely observed, but is actively and urgently unfolding.
 <!-- /CHAPTER:24-the-awakening -->
 
 <!-- CHAPTER:02-the-sunday-obligation -->

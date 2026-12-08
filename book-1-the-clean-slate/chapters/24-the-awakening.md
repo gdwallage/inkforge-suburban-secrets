@@ -67,29 +67,13 @@ Not to initiate an arrest. Not to issue a threat.
 
 Croft was returning because the fire in Digbeth had only burned the surface, and Karen Croft recognized that the woman holding the real ledgers was not sitting in an interrogation chair, but standing in front of her.
 
-Gemma looked down at herself in the glass reflection of the bi-fold doors. The woman looking back at her was not the exhausted, accommodating NHS practice manager who had apologised for being late to the school run. She was structured. Her posture was rigid, her shoulders square, her chest framed by Chantilly lace and emerald satin. Her dark hazel eyes held a cold, precise clarity—the gaze of a system analyst who had successfully exited the domestic fog and identified the core vulnerabilities of the entire structure.
-
-The clean slate she had sought when she moved to Little Aston—the expectation of a safe, quiet, predictable suburban life—was a structural lie. It had never existed. Suburbia wasn't a sanctuary; it was a managed system, where men bartered lives for planning options and hid their financial sins behind the neat, predictable facades of the cul-de-sacs.
-
-She was no longer passive. She was operational.
-
-Gemma raised the mug to her lips and took one last sip of tea. The clean slate was gone.
-
-The systematic process had just begun.
+Gemma looked down at herself in the glass reflection of the bi-fold doors. The woman looking back at her was not the exhausted, accommodating NHS practice manager who had apologised for being late to the school run. She was structured. Her posture was rigid, her shoulders square, her chest framed by Chantilly lace and emerald satin. Her dark hazel eyes held a cold, precise clarity—the gaze of a system analyst who had successfully exited the domestic fog. The clean slate she had sought when she moved to Little Aston—the expectation of a safe, quiet, predictable suburban life—was a structural lie. It had never existed. Suburbia wasn't a sanctuary; it was a managed system, where men bartered lives for planning options and hid their financial sins behind the neat, predictable facades of the cul-de-sacs. She was no longer passive; she was operational.
 
 The decision to act was not an emotional reaction, but a cold, intricate calculation. The data in the LEX-01 drive was not just financial; it was behavioural. It detailed how Hollis shifted assets from shell companies—registered with a surprisingly compliant FCA-regulated IFA, Mark Davies's old firm—into local commercial property, then back into personal trusts, the whole sordid process cloaked under the veneer of "synergistic growth." She spent the next two minutes tracing the layers of obfuscation, mapping the financial flow with the relentless precision of a forensic accountant. The system had relied on the suburban assumption that people were predictably simple: that the wealth in the Wickets was either inherited or earned honestly. She knew that was a structural lie, and she had just located the central point of failure.
 
+Gemma raised the mug to her lips and took one last sip of tea. The systematic process had just begun.
+
 She found the number, a private, almost forgotten contact saved under a cryptic alias that matched the intensity of her memory: ‘Croft, K.’ She held the phone away from her ear, breathing shallowly, letting the scent of pine and smoke ground her before she made the call. The phone rang exactly three times—a deliberate, calculated gauntlet—before a deep, gravelly sound answered. It was the sound of a heavy-duty engine idling, of someone who had spent too many hours standing on hard concrete, of Black Country authority distilled into a single sound. "Croft. What is it?" she said, her own voice sounding sharper, drier than usual, honed by months of silent, domestic appeasement. There was a pregnant pause on the other end, the air between them thick and brittle with unspoken risk, long enough to allow the sheer scale of the danger to settle in the dead morning air.
-
-he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs, a secret armour. The tight, expensive fabric felt like a second skin. She slipped the heavy aluminium SSD drive into the pocket of her robe, her fingers wrapping around the cold metal. The physical weight of the data was potent. She looked down at Mark Davies, settled heavily in their bed. The sight was the final, definitive proof of a catastrophic misalignment in her internal ledger; she found the core data set of her life had an unresolvable error. He was a frightened, dishonest clerk whose entire structure of power now rested inside the drive in her robe pocket. Gemma turned silently on her bare feet, slipped through the bedroom door into the upstairs hallway, and walked toward the kitchen. The cool tile floor was a stark counterpoint to the sudden, internal heat of her resolve. Her domestic cage—her engagement, her lie—was over.
-
-And the real game was about to begin.
-
-he dark master bedroom. Beneath the cashmere robe, the emerald silk plunge bodysuit pressed against her ribs. The fabric felt like a second skin, a smooth, insistent pressure—a secret armour.
-
-She slipped the heavy aluminium SSD drive into the pocket of her robe, her fingers wrapping around the cold metal. The physical weight of the data, the sheer reality of it, was potent.
-
-She looked down at Mark Davies sleeping in their bed.
 
 Gemma drove the transition from the manicured, sleepy cul-de-sac to the bureaucratic, grime-stained heart of the West Midlands Police. She left the soft, amber glow of the Wickets behind as the affluent veneer of Oakridge Green peeled away, replaced by the industrial grit and the damp, metallic smell of the surrounding estates and the brutalist architecture of the city’s transport hubs. Shedding the protective layers of the NHS administrator, she arrived at DI Croft’s office, which was exactly as Gemma had anticipated: functional, Spartan, smelling of stale paper, over-brewed instant coffee, and the sharp, neutral tang of industrial cleaning agents. Karen Croft, sitting behind a cluttered oak desk, looked like a piece of hardened iron polished by decades of uncompromising truth. Her copper hair seemed to capture the weak afternoon light, and her gaze was immediate and assessing, not searching for deceit, but appraising competence. When she gestured for Gemma to sit, the movement was economical, the physical embodiment of her lack of patience for theatre or small talk.
 
