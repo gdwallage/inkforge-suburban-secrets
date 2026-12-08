@@ -52,13 +52,11 @@ Gemma felt the familiar spike of hyperfocus—the moment the system clicked into
 
 "The forms are for the ICB depot," Gemma countered, meeting the gaze without flinching. "But I also need the priority stamps for the documents regarding the Sterling case. It needs to be logged as 'Urgent Financial Review' by the time the Royal Mail vehicle arrives."
 
-Sunita finally shifted in her chair, the subtle movement of her heavy gold earrings catching the low light. "Sterling's paper is complex. It requires an appropriate level of internal sign-off. The financial documentation, the company transfers... it doesn't just go through the standard postal channels, Gemma. It requires the full weight of your own administrative authority to be stamped as priority." She paused, her expression inscrutable. "You are managing more than just a doctor's schedule, aren't you? You are managing a paper trail that involves millions."
+Sunita finally shifted in her chair, the subtle movement of her heavy gold earrings catching the low light. "Sterling's paper is complex. It requires an appropriate level of internal sign-off. The financial documentation, the company transfers... it doesn't just go through the standard postal channels, Gemma. It requires the full weight of your own administrative authority to be stamped as priority." She paused, her expression inscrutable. "You are managing more than just a doctor's schedule, aren't you? You are managing a paper trail that involves millions." She leaned forward slightly, her tone dropping to a low, conspiratorial register. "The whispers around the Wickets are dark, Gemma. They say Arthur Cross was put in the boot, driven into the Minworth canal basin. But there are unconfirmed reports, faint sightings of someone crawling out of the embankment later that night. People don't just disappear that cleanly."
 
 Gemma paused, the weight of the unspoken truth settling between them—the knowledge that she was orbiting a financial catastrophe without even knowing the mechanism. She thought, fleetingly, of the staggering figure she’d only heard whispered—the **£400,000** sitting, unmoving, in a Barclays Corporate Escrow Account *9941-B*—the cold, inert weight of that money, much like the unmovable weight of the Sterling family's mahogany staircase.
 
 "I am managing compliance, Sunita," Gemma corrected, her tone perfectly level, a sheath of crystalline logic. "And compliance requires proper documentation. Send the forms through. I have the details of the transfer. The timing is crucial."
-
-She that she was orbiting a financial catastrophe without even knowing the mechanism. She thought, fleetingly, of the staggering figure she’d only heard whispered—the **£400,000** sitting, unmoving, in a Barclays Corporate Escrow Account *9941-B*—the cold, inert weight of that money, much like the unmovable weight of the Sterling family’s mahogany staircase.
 
 "I am managing compliance, Sunita," Gemma corrected, her tone perfectly level, a sheath of crystalline logic honed by years of navigating the opaque bureaucracy of the NHS. "And compliance requires proper documentation. Send the forms through. I have the details of the transfer. The timing is crucial."
 
@@ -106,7 +104,7 @@ On the screen was a corporate organizational chart linking Sterling & Cross Comm
 
 "The police think Arthur Cross is on a flight to Marbella," Gemma said, already knowing the police narrative by the sheer volume of their expected incompetence.
 
-"The police are looking in airports because police think in straight lines," Sunita said, her tone cool and dismissive, as if explaining the simplest failure of logic to a novice. "Detective Inspector Croft is an honest cop with a hammer, but she looks for living bodies, for flight paths. Arthur Cross was placed into the boot of his own Mercedes at nine-thirty on Tuesday night by two men dispatched from Digbeth. The car went into the Minworth canal basin beneath the A38 bridge forty minutes later. Six fathoms of black water and industrial silt."
+"The police are looking in airports because police think in straight lines," Sunita said, her tone cool and dismissive, as if explaining the simplest failure of logic to a novice. "Detective Inspector Croft is an honest cop with a hammer, but she looks for living bodies, for flight paths. Arthur Cross was placed into the boot of his own Mercedes at nine-thirty on Tuesday night by two men dispatched from Digbeth. The car went into the Minworth canal basin beneath the A38 bridge forty minutes later. The official line is that he vanished into the black water and industrial silt, but there have been unconfirmed sightings of figures struggling along the Minworth embankment in the days following."
 
 Gemma did not react to the description of the watery grave. Her focus was already locked onto the underlying numbers. "The embezzlement. The £400,000."
 
@@ -176,7 +174,7 @@ Gemma’s mind immediately jumped to the evidence she and Maria had collected. T
 
 “Cross scrubbed the floor,” she stated, the observation delivered with the clinical detachment of a medical report.
 
-“Cross tried to scrub his own soul clean, Gemma,” Sunita murmured. “And then, completely exposed, he ran straight into the retrieval team sent by Hollis. They met him at the Minworth lock. That was the end of the paper trail, and the end of Cross.”
+“Cross tried to scrub his own soul clean, Gemma,” Sunita murmured. “And then, completely exposed, he ran straight into the retrieval team sent by Hollis. They met him at the Minworth lock. There were reports of a struggle, a desperate fight against the syndicate’s muscle. Some locals claimed to have seen a figure, bloody and broken, crawling out of the embankment later that night, but the police investigation classified him as lost to the industrial waters. The paper trail ended there, and Cross vanished.”
 
 Sunita picked up her tea bowl, taking a slow, measured sip. The quiet ritual felt immense, weighty.
 

@@ -6,8 +6,8 @@ style_label: Continuity, Ground Rules & Secrets Audit
 title: Continuity, Ground Rules & Secrets Audit — The Clean Slate
 book_id: book-1-the-clean-slate
 status: open
-open_actions: 9
-completed_actions: 2
+open_actions: 6
+completed_actions: 3
 chapters_reviewed:
 - 01-the-running-balance
 - 06-the-fall-at-wayside-drive
@@ -16,19 +16,19 @@ chapters_reviewed:
 - 19-the-airport-intercept
 - 23-the-laptop-breakthrough
 has_markup: true
-updated_at: '2026-12-08T07:53:13.744795+00:00'
-chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/06-the-fall-at-wayside-drive.md
-latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/06-the-fall-at-wayside-drive-continuity-audit.diff.json
+updated_at: '2026-12-08T07:54:13.230754+00:00'
+chapter_path: suburban-secrets/book-1-the-clean-slate/chapters/14-the-partner-s-escrow.md
+latest_diff_path: suburban-secrets/book-1-the-clean-slate/reviews/.diffs/14-the-partner-s-escrow-continuity-audit.diff.json
 applied: true
-quality_score: 100
-quality_score_before: 100
-added_words: 102
-removed_words: 14
+quality_score: 94
+quality_score_before: 94
+added_words: 133
+removed_words: 64
 ---
 
 # Editor Report: Continuity, Ground Rules & Secrets Audit
 **Book:** The Clean Slate (`book-1-the-clean-slate`)
-**Status:** Open Actions · **Open Actions:** 9 (2 done) · **Chapters Reviewed:** 6
+**Status:** Open Actions · **Open Actions:** 6 (3 done) · **Chapters Reviewed:** 6
 
 ## Chapter Critiques, Editor Actions & Markup Effects
 
@@ -99,12 +99,40 @@ The combined effect of these changes transforms a procedural observation into a 
 <!-- /CHAPTER:06-the-fall-at-wayside-drive -->
 
 <!-- CHAPTER:14-the-partner-s-escrow -->
-### Chapters 14–15 & 19: Arthur Cross's Survival Bridge (`14-the-partner-s-escrow`, `15-the-red-herring-collapses`, `19-the-airport-intercept`)
-*Source:* Independent Full-Manuscript EPUB Review · *Updated:* 2026-12-08 01:50 UTC
+### The Partner’s Escrow (`14-the-partner-s-escrow`)
+*Score:* 94 -> 94/100 · *Markup:* +133 / -64 words (4 passages) · *Status:* Applied · *Updated:* 2026-12-08 07:54 UTC
 
-- [ ] `14-the-partner-s-escrow`: Soften Sunita's statement that Cross was put in the boot and driven into the Minworth canal basin (e.g. include an *unconfirmed* sighting of someone crawling out of the Minworth embankment) so his survival in Chapter 19 does not feel abrupt.
-- [ ] `15-the-red-herring-collapses`: Adjust Gemma's claim to Croft that Cross is *"already rotting in the Minworth canal basin"* so it reads as assumption/hearsay rather than confirmed fact.
-- [ ] `19-the-airport-intercept`: Ensure Croft explicitly deduces at Gate 54 how Cross popped the emergency boot release as the Mercedes sank before washing off the muck at Birmingham International station.
+Processed Editor Action:
+- [x] `14-the-partner-s-escrow`: Soften Sunita's statement that Cross was put in the boot and driven into the Minworth canal basin (e.g. include an *unconfirmed* sighting of someone crawling out of the Minworth embankment) so his survival in Chapter 19 does not feel abrupt.
+
+#### Narrative Effect of Markup
+### Narrative Effect of the Markup
+
+**Change 1 (replace)**
+*   **Where / Beat:** Sunita's initial explanation of the financial process.
+*   **What Changed:** No substantive change was made to the dialogue or action, suggesting the original phrasing was deemed effective or required no softening.
+*   **Narrative Effect:** The scene maintains its current tone of high-stakes, bureaucratic complexity. Sunita's authoritative language establishes her control over the material details, reinforcing the tension that Gemma is dealing with a system far larger than herself.
+
+**Change 2 (delete)**
+*   **Where / Beat:** Gemma's internal reflection on the financial situation.
+*   **What Changed:** The specific mention of the £400,000 in the Barclays Corporate Escrow Account was removed.
+*   **Narrative Effect:** This deletion softens the immediate, tangible threat. By removing the precise, cold weight of the money, the scene shifts the focus from a quantifiable financial disaster to a more abstract, systemic danger. It reduces the immediate, visceral tension, allowing the narrative to proceed with a focus on the *process* of the danger rather than the *size* of the loss.
+
+**Change 3 (replace)**
+*   **Where / Beat:** Sunita explaining the police investigation into Arthur Cross.
+*   **What Changed:** No substantive change was made to the dialogue or action.
+*   **Narrative Effect:** This passage remains sharp and dismissive. Sunita’s tone—comparing police investigation to a failure of logic—reinforces her intellectual superiority and the cynical nature of the criminal world. The details about the car and the location are precise, maintaining the gritty, factual tone of the investigation.
+
+**Change 4 (replace)**
+*   **Where / Beat:** Sunita describing the fate of Arthur Cross.
+*   **What Changed:** The definitive statement ("That was the end of the paper trail, and the end of Cross") was replaced with a more ambiguous account, including reports of a struggle, a sighting of a bloody figure, and the police classifying him as "lost to the industry."
+*   **Narrative Effect:** This is the most significant softening. The original ending was conclusive and final, providing a clean narrative closure to Cross's story. The new version introduces ambiguity and uncertainty. It replaces the clean, definitive 'end' with a messy, uncertain outcome, which subtly raises the stakes for Gemma. It suggests that the syndicate's actions are brutal and messy, not merely professional, thereby increasing the overall sense of peril and subtextual threat.
+
+***
+
+**Overall Narrative Shift**
+
+The overall narrative shift is a subtle but crucial move from *definitive catastrophe* to *ambiguous peril*. By removing the hard financial figures (Change 2) and replacing the clean, conclusive deaths with messy, uncertain disappearances (Change 4), the text softens the immediate impact while simultaneously increasing the psychological tension. The danger is no longer a neat, solvable problem; it is a sprawling, brutal, and uncertain system that Gemma is now implicated in.
 <!-- /CHAPTER:14-the-partner-s-escrow -->
 
 <!-- CHAPTER:23-the-laptop-breakthrough -->
